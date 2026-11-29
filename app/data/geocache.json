@@ -356,6 +356,7 @@
 "lat": 48.15024,
 "lng": 11.51815
 },
+"artists’ choice, münchen": null,
 "aspekte galerie der mvhs im gasteig hp8, münchen": null,
 "aspekte galerie im einstein 28, münchen": null,
 "assoluto ristorante & vineria, münchen": null,
@@ -1138,6 +1139,11 @@
 "lat": 48.1306,
 "lng": 11.57275
 },
+"fraunhoferstraße 9, 80469 münchen": {
+"address": "Gaststätte Fraunhofer, 9, Fraunhoferstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.13072,
+"lng": 11.57261
+},
 "freddie-mercury straße 5, 80797 münchen": {
 "address": "EIT Urban Mobility Innovation Hub Central, 5, Freddie-Mercury-Straße, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80797, Deutschland",
 "lat": 48.157,
@@ -1459,6 +1465,7 @@
 "lng": 11.57955
 },
 "hauptbahnhof münchen gl. 27-36": null,
+"hauptbahnhof, münchen, al, münchen": null,
 "haus der bayerischen wirtschaft, münchen": {
 "address": "Haus der Bayerischen Wirtschaft, 5, Max-Joseph-Straße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14311,
@@ -1531,6 +1538,11 @@
 "lng": 11.56951
 },
 "hidden backroom of prygoshin, münchen": null,
+"hildegardstraße 1, 80539 münchen": {
+"address": "Münchner Kammerspiele | Werkraum, 1, Hildegardstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
+"lat": 48.13767,
+"lng": 11.58188
+},
 "hirmer tagesbar, münchen": null,
 "historisches kolleg kaulbachstraße 15, 80539 münchen": null,
 "hochbrüchenstrasse. 3, munich, munich": null,
@@ -1588,6 +1600,11 @@
 "lng": 11.56866
 },
 "ibz internationales begegnungszentrum amalienstraße 38, 80539 münchen": null,
+"ickstattstraße 22, 80469 münchen": {
+"address": "22, Ickstattstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.12812,
+"lng": 11.57265
+},
 "icm – international congress center messe münchen": null,
 "ihk für münchen und oberbayern": null,
 "im dazwischen, münchen": null,
@@ -2086,6 +2103,7 @@
 "lat": 48.12264,
 "lng": 11.54574
 },
+"lindwurmstraße 189, 80337 münchen, germany, münchen, by, münchen": null,
 "lindwurmstraße 35, 80337 münchen": {
 "address": "Hotel Cocoon, 35, Lindwurmstraße, Am Alten Südlichen Friedhof, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
 "lat": 48.13091,
@@ -2311,6 +2329,11 @@
 "lat": 48.18037,
 "lng": 11.48367
 },
+"mercado amigo, münchen": {
+"address": "Mercado Amigo, Ledererstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13764,
+"lng": 11.57797
+},
 "messe münchen": {
 "address": "Messe München, Am Messesee, Messestadt Riem, Trudering-Riem, München, Bayern, 81829, Deutschland",
 "lat": 48.13642,
@@ -2450,6 +2473,7 @@
 "muffathalle —fr 19.03., münchen": null,
 "muffathalle —fr 21.01., münchen": null,
 "muffathalle —fr 26.02., münchen": null,
+"muffathalle —fr 28.05., münchen": null,
 "muffathalle —fr 29.01., münchen": null,
 "muffathalle —mi 02.12., münchen": null,
 "muffathalle —mi 03.03., münchen": null,
@@ -2615,6 +2639,11 @@
 "address": "Obere Grasstraße, Feldmüllersiedlung, Obergiesing, Obergiesing-Fasangarten, München, Bayern, 81541, Deutschland",
 "lat": 48.11668,
 "lng": 11.58045
+},
+"münchen-pasing": {
+"address": "München-Pasing, Josef-Felder-Straße, Neupasing, Pasing, Pasing-Obermenzing, München, Bayern, 81241, Deutschland",
+"lat": 48.14996,
+"lng": 11.46177
 },
 "münchen-schwanthalerhöhe": {
 "address": "Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
@@ -3706,6 +3735,7 @@
 },
 "tba münchen": null,
 "tbd, münchen, münchen": null,
+"teamtheater salon, münchen": null,
 "teatro, münchen": {
 "address": "teatro, 10, Graf-zu-Castell-Straße, Riem, Trudering-Riem, München, Bayern, 81829, Deutschland",
 "lat": 48.1351,
