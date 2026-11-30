@@ -270,6 +270,7 @@
 "ampere —sa 27.02., münchen": null,
 "ampere —sa 27.11. 19:30, münchen": null,
 "ampere —sa 27.11., münchen": null,
+"ampere —sa 29.05., münchen": null,
 "ampere —sa 30.01. 19:30, münchen": null,
 "ampere —sa 30.01., münchen": null,
 "ampere —so 02.05., münchen": null,
@@ -374,6 +375,7 @@
 "atelier julia zimmermann, münchen": null,
 "atelier julkia zimmermann, münchen": null,
 "atelier kevo, münchen": null,
+"atelier kruse x wolfberger, münchen": null,
 "atelier mark + mieze, münchen": null,
 "atelier tonga, münchen": null,
 "atelierhaus baumstrasse, münchen": null,
@@ -814,6 +816,7 @@
 "colibris buchhandlung, münchen": null,
 "color the system, münchen": null,
 "comedy für freunde club, münchen": null,
+"conceptkitchen münchen": null,
 "corleone, münchen": {
 "address": "Corleone, 7, Sendlinger-Tor-Platz, Am Alten Südlichen Friedhof, Klinikviertel, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
 "lat": 48.13383,
@@ -864,6 +867,7 @@
 "lat": 48.15069,
 "lng": 11.55916
 },
+"dachterrasse, infozentrum am marienhof, münchen": null,
 "daily bites, münchen": null,
 "daily matcha, münchen": {
 "address": "Daily Matcha, 20, Leopoldstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
@@ -1999,6 +2003,11 @@
 "lat": 48.14198,
 "lng": 11.51592
 },
+"landschaftstraße 7, 80331 münchen": {
+"address": "Zweite Stammstrecke München, 7, Landschaftstraße, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13836,
+"lng": 11.57662
+},
 "landwehrstr. 44, münchen, münchen": {
 "address": "44, Landwehrstraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
 "lat": 48.13647,
@@ -3127,6 +3136,11 @@
 "lat": 48.13273,
 "lng": 11.60326
 },
+"prinz eugen buch, münchen": {
+"address": "Prinz Eugen Buch, 3, Eugen-Jochum-Straße, Prinz-Eugen-Park, Priel, Oberföhring, Bogenhausen, München, Bayern, 81927, Deutschland",
+"lat": 48.16289,
+"lng": 11.63008
+},
 "prinz myshkin, münchen": {
 "address": "Prinz Myshkin, 2, Hackenstraße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13593,
@@ -3442,6 +3456,11 @@
 "address": "5, Schwindstraße, Maßmannbergl, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80798, Deutschland",
 "lat": 48.15231,
 "lng": 11.5626
+},
+"sedanstraße 26, 81667 münchen": {
+"address": "26, Sedanstraße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81667, Deutschland",
+"lat": 48.12916,
+"lng": 11.59894
 },
 "seestraße 13, 80802 münchen": {
 "address": "Center for Advanced Studies LMU, 13, Seestraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",

@@ -8,6 +8,15 @@
 "ts": 1795757490,
 "venue": null
 },
+"https://aktienclubmuenchen.de/termin/2027-04-13-finden-sie-mit-ranking-systemen-und-algorithmen-die-besten-aktien/": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "2027-04-13 Finden Sie mit Ranking Systemen und Algorithmen die besten Aktien - Aktienclub München",
+"ts": 1796017085,
+"venue": null
+},
 "https://aktienclubmuenchen.de/termin/acm-afm-stammtisch-10-12-2026-2/": {
 "address": null,
 "cost": null,
@@ -1355,6 +1364,15 @@
 "ts": 1795843417,
 "venue": "Dallmayr Coffee Club"
 },
+"https://rausgegangen.de/events/aperitivo-233/": {
+"address": "Dienerstraße 12, 80331 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Aperitivo im Dallmayr Coffee Club am 03.12.2026 in München",
+"ts": 1796017094,
+"venue": "Dallmayr Coffee Club"
+},
 "https://rausgegangen.de/events/apsilon-30/": {
 "address": "Zellstraße 4, 81667 München",
 "cost": "kostenlos",
@@ -1434,6 +1452,15 @@
 "lng": null,
 "pagetitle": "Ausstellung: \"bewegt\"  – Zeichnungen von Harald Krüger  17. Oktober 2026 bis 5. Februar 2027 am 23.11.2026 in München",
 "ts": 1795412355,
+"venue": "MVHS in Neuhausen"
+},
+"https://rausgegangen.de/events/ausstellung-bewegt-zeichnungen-von-harald-kruger-17-oktober--32/": {
+"address": "Nymphenburger Straße 171 b, 80634 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Ausstellung: \"bewegt\"  – Zeichnungen von Harald Krüger  17. Oktober 2026 bis 5. Februar 2027 am 30.11.2026 in München",
+"ts": 1796017094,
 "venue": "MVHS in Neuhausen"
 },
 "https://rausgegangen.de/events/ausstellung-bunt-auf-bunt-3/": {
@@ -1523,6 +1550,15 @@
 "lng": null,
 "pagetitle": "Ausstellung: Rebellinnen – Frauen verändern die Welt 10. November 2026 bis 31. Januar 2027 am 27.11.2026 in München",
 "ts": 1795757501,
+"venue": "MVHS in Allach-Untermenzing"
+},
+"https://rausgegangen.de/events/ausstellung-rebellinnen-frauen-verandern-die-welt-10-novembe-14/": {
+"address": "Oertelplatz 11, 80999 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Ausstellung: Rebellinnen – Frauen verändern die Welt 10. November 2026 bis 31. Januar 2027 am 30.11.2026 in München",
+"ts": 1796017091,
 "venue": "MVHS in Allach-Untermenzing"
 },
 "https://rausgegangen.de/events/ausstellung-rebellinnen-frauen-verandern-die-welt-10-novembe-2/": {
@@ -1658,6 +1694,15 @@
 "lng": null,
 "pagetitle": "beisl Comedy | Open Mic | Stand-Up Comedy Show am 18.11.2026 in München",
 "ts": 1794892643,
+"venue": "beisl bar & café"
+},
+"https://rausgegangen.de/events/beisl-comedy-open-mic-stand-up-comedy-show-3/": {
+"address": "Utzschneiderstraße 8, 80469 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "beisl Comedy | Open Mic | Stand-Up Comedy Show am 02.12.2026 in München",
+"ts": 1796017094,
 "venue": "beisl bar & café"
 },
 "https://rausgegangen.de/events/belle-sebastian-13/": {
@@ -1934,6 +1979,15 @@
 "lng": null,
 "pagetitle": "Besichtigung Marstallmuseum mit Museum \"Nymphenburger Porzellan\" am 29.11.2026 in München",
 "ts": 1795930099,
+"venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
+},
+"https://rausgegangen.de/events/besichtigung-marstallmuseum-mit-museum-nymphenburger-porzell-859/": {
+"address": "Schloß Nymphenburg 208, 80638 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Besichtigung Marstallmuseum mit Museum \"Nymphenburger Porzellan\" am 30.11.2026 in München",
+"ts": 1796017094,
 "venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
 },
 "https://rausgegangen.de/events/billie-bird-soledad-tour-2026-2/": {
@@ -2438,6 +2492,15 @@
 "ts": 1794808286,
 "venue": "Färberei"
 },
+"https://rausgegangen.de/events/community-nahen-52/": {
+"address": "Claude-Lorrain-Str. 25, 81543 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Community Nähen am 01.12.2026 in München",
+"ts": 1796017094,
+"venue": "Färberei"
+},
 "https://rausgegangen.de/events/contact-festival-5/": {
 "address": "Lilienthalallee 29, 80939 München",
 "cost": "kostenlos",
@@ -2587,6 +2650,15 @@
 "pagetitle": "Demokratie-Fitness am 25.11.2026 in München",
 "ts": 1795584607,
 "venue": "FLUX"
+},
+"https://rausgegangen.de/events/der-berlinale-eroffnungsfilm-no-good-men-auf-kinotour-mit-re-15/": {
+"address": "Rottmannstraße 15, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Der Berlinale Eröffnungsfilm NO GOOD MEN auf Kinotour mit Regisseurin Shahrbanoo Sadat am 09.12.2026 in München",
+"ts": 1796017094,
+"venue": "Neues Rottmann"
 },
 "https://rausgegangen.de/events/devils-brew-live-blues-bs-0/": {
 "address": "Herzog-Heinrich-Straße 38, 80336 München",
@@ -2801,6 +2873,15 @@
 "ts": 1795412355,
 "venue": "Haus der Eigenarbeit (HEI)"
 },
+"https://rausgegangen.de/events/einfuhrung-in-die-kunst-des-holzschnitzens-2/": {
+"address": "Wörthstraße 42, 81667 München",
+"cost": "270.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Einführung in die Kunst des Holzschnitzens am 30.11.2026 in München",
+"ts": 1796017094,
+"venue": "Haus der Eigenarbeit (HEI)"
+},
 "https://rausgegangen.de/events/emphasis-quartett-live-0/": {
 "address": "Herzog-Heinrich-Straße 38, 80336 München",
 "cost": "kostenlos",
@@ -2925,6 +3006,15 @@
 "lng": null,
 "pagetitle": "Escape the City München: Die vermisste Opernsängerin mit echtem Spielpaket am 30.11.2026 in München",
 "ts": 1795930103,
+"venue": null
+},
+"https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-111/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796017095,
 "venue": null
 },
 "https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-82/": {
@@ -3530,6 +3620,15 @@
 "ts": 1795584606,
 "venue": "Nationaltheater München - Bayerische Staatsoper"
 },
+"https://rausgegangen.de/events/fuhrung-durch-das-nationaltheater-68/": {
+"address": "Max-Joseph-Platz 2, 80539 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "FÜHRUNG DURCH DAS NATIONALTHEATER am 04.12.2026 in München",
+"ts": 1796017089,
+"venue": "Nationaltheater München - Bayerische Staatsoper"
+},
 "https://rausgegangen.de/events/gaga-comedy-5/": {
 "address": "Müllerstraße 41, 80469 München",
 "cost": "kostenlos",
@@ -3851,6 +3950,15 @@
 "ts": 1795930101,
 "venue": "Odeonsplatz"
 },
+"https://rausgegangen.de/events/geschichte-live-erleben-mit-historischer-stadtfuhrung-munche-212/": {
+"address": "Odeonsplatz 1, 80539 München",
+"cost": "25.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Geschichte live erleben mit historischer Stadtführung München am 30.11.2026 in München",
+"ts": 1796017095,
+"venue": "Odeonsplatz"
+},
 "https://rausgegangen.de/events/ginas-christmas-comedy-show-live-3/": {
 "address": "Schwanthalerstraße 13, 80336 München",
 "cost": "42.00 €",
@@ -3901,6 +4009,15 @@
 "pagetitle": "GLITSH #7 - Reihe für Performative Texte am 14.11.2026 in München",
 "ts": 1793715554,
 "venue": "PATHOS theater"
+},
+"https://rausgegangen.de/events/glueboys-live-2026-0/": {
+"address": "Reitknechtstraße 6, 80639 München",
+"cost": "36.50 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Glueboys - LIVE 2026 am 01.12.2026 in München",
+"ts": 1796017088,
+"venue": "BACKSTAGE Kultur- und Veranstaltungszentrum"
 },
 "https://rausgegangen.de/events/go-sing-choir-in-der-backstage-arena-munchen-1511-0/": {
 "address": "Reitknechtstraße 6, 80639 München",
@@ -3990,6 +4107,15 @@
 "lng": null,
 "pagetitle": "GUIDED TOUR OF THE NATIONAL THEATER am 22.11.2026 in München",
 "ts": 1795152194,
+"venue": "Nationaltheater München - Bayerische Staatsoper"
+},
+"https://rausgegangen.de/events/guided-tour-of-the-national-theater-6/": {
+"address": "Max-Joseph-Platz 2, 80539 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "GUIDED TOUR OF THE NATIONAL THEATER am 04.12.2026 in München",
+"ts": 1796017090,
 "venue": "Nationaltheater München - Bayerische Staatsoper"
 },
 "https://rausgegangen.de/events/hadrshift-0/": {
@@ -4294,6 +4420,15 @@
 "ts": 1795930103,
 "venue": null
 },
+"https://rausgegangen.de/events/hippes-historisches-munchen-schwabing-stadtfuhrung-mit-deine-1048/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796017095,
+"venue": null
+},
 "https://rausgegangen.de/events/historischer-rundgang-im-ehemaligen-zwangsarbeiterinnenlager-2/": {
 "address": "Ehrenbürgstraße 9, 81249 München",
 "cost": "kostenlos",
@@ -4382,6 +4517,15 @@
 "lng": null,
 "pagetitle": "HULLIS - Comedy. Dinner. Show. am 03.11.2026 in München",
 "ts": 1793715521,
+"venue": "HULLIS Die Dinnershow"
+},
+"https://rausgegangen.de/events/hullis-comedy-dinner-show-59/": {
+"address": "Sigmund-Riefler-Bogen, 81829 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "HULLIS - Comedy. Dinner. Show. am 02.12.2026 in München",
+"ts": 1796017094,
 "venue": "HULLIS Die Dinnershow"
 },
 "https://rausgegangen.de/events/hullis-comedy-dinner-show-6/": {
@@ -4561,6 +4705,15 @@
 "lat": null,
 "lng": null,
 "ts": 1793548622,
+"venue": "Wirtshaus zum Isartal"
+},
+"https://rausgegangen.de/events/jazz-kids-munchen-new-orleans-jazz-blues-lebendig-authentisc-6/": {
+"address": "Brudermühlstraße 2, 81371 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Jazz Kids München – New Orleans Jazz & Blues – lebendig, authentisch, heute am 01.12.2026 in München",
+"ts": 1796017088,
 "venue": "Wirtshaus zum Isartal"
 },
 "https://rausgegangen.de/events/jazzprojekt-jam-session-9/": {
@@ -4792,6 +4945,15 @@
 "lng": null,
 "pagetitle": "Kindertheater in München - Kleines Theater im Pförtnerhaus am 25.11.2026 in München",
 "ts": 1795412360,
+"venue": "Kleines Theater im Pförtnerhaus"
+},
+"https://rausgegangen.de/events/kindertheater-in-munchen-kleines-theater-im-pfortnerhaus-108/": {
+"address": "Oberföhringer Straße 156, 81925 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Kindertheater in München - Kleines Theater im Pförtnerhaus am 02.12.2026 in München",
+"ts": 1796017095,
 "venue": "Kleines Theater im Pförtnerhaus"
 },
 "https://rausgegangen.de/events/kindertheater-in-munchen-kleines-theater-im-pfortnerhaus-505/": {
@@ -5208,6 +5370,15 @@
 "ts": 1795930101,
 "venue": "Krimi-Trail München Maxvorstadt"
 },
+"https://rausgegangen.de/events/krimi-trail-munchen-maxvorstadt-spektakularer-kunstraub-245/": {
+"address": "Königsplatz, 80333 München",
+"cost": "7.80 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Krimi-Trail München Maxvorstadt: Spektakulärer Kunstraub am 30.11.2026 in München",
+"ts": 1796017094,
+"venue": "Krimi-Trail München Maxvorstadt"
+},
 "https://rausgegangen.de/events/kuku-schrapnell-liest-gender-punks-0/": {
 "address": "Hans-Preißinger-Straße 8, 81379 München",
 "cost": "6.00 €",
@@ -5475,6 +5646,15 @@
 "ts": 1795930101,
 "venue": "Altstadt München"
 },
+"https://rausgegangen.de/events/kulinarische-stadtfuhrung-kultur-kulinarik-neu-entdecken-175/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796017095,
+"venue": null
+},
 "https://rausgegangen.de/events/kunstharz-jesmonite-basic-workshop-in-munchen-4/": {
 "address": "Miesbacher Straße 3, 81547 München",
 "cost": "49.00 €",
@@ -5705,6 +5885,15 @@
 "pagetitle": "»Mein privates Glück« Eine Lesung mit Michael Köhlmeier am 16.11.2026 in München",
 "ts": 1794633204,
 "venue": "Literaturhaus München"
+},
+"https://rausgegangen.de/events/merry-musical-28/": {
+"address": "Schwanthalerstraße 13, 80336 München",
+"cost": "36.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Merry Musical am 01.12.2026 in München",
+"ts": 1796017088,
+"venue": "Kulturbühne Silbersaal"
 },
 "https://rausgegangen.de/events/metal-wood-wire-uber-das-verschwinden-und-wieder-auftauchen-0/": {
 "address": "Dachauer Straße 114a, 80636 München",
@@ -6463,6 +6652,15 @@
 "ts": 1794979405,
 "venue": "The Jungle Comedy Club"
 },
+"https://rausgegangen.de/events/secco-day-club-a-very-secco-christmas-powered-by-daenz-0/": {
+"address": "Landsberger Straße 212, 80687 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "SECCO DAY CLUB – A VERY SECCO CHRISTMAS powered by daenz am 05.12.2026 in München",
+"ts": 1796017088,
+"venue": "lieberscholli - space for art, club and culture"
+},
 "https://rausgegangen.de/events/secco-day-club-double-trouble-edition-powered-by-daenz-0/": {
 "address": "Landsberger Straße 212, 80687 München",
 "cost": "kostenlos",
@@ -7014,6 +7212,15 @@
 "ts": 1795584607,
 "venue": "THE ART SESSION im Kunstlabor 2 (Raum 323, 3.OG)"
 },
+"https://rausgegangen.de/events/the-art-session-betreutes-atelier-fur-expressive-portratmale-16/": {
+"address": "Dachauer Straße 90, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "The Art Session - betreutes Atelier für expressive Porträtmalerei in München am 01.12.2026 in München",
+"ts": 1796017094,
+"venue": "THE ART SESSION im Kunstlabor 2 (Raum 323, 3.OG)"
+},
 "https://rausgegangen.de/events/the-close-up-die-munchner-philharmoniker-portraits-von-co-me-26/": {
 "address": "Hans-Preißinger-Straße 8, 81379 München",
 "cost": "kostenlos",
@@ -7211,6 +7418,15 @@
 "ts": 1795930100,
 "venue": "Haus der Kunst"
 },
+"https://rausgegangen.de/events/tune-installation-miriam-adefris-a-hundred-vast-proximities-119/": {
+"address": "Prinzregentenstraße 1, 80538 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "TUNE Installation",
+"ts": 1796017094,
+"venue": "Haus der Kunst"
+},
 "https://rausgegangen.de/events/tune-installation-miriam-adefris-a-hundred-vast-proximities-94/": {
 "address": "Prinzregentenstraße 1, 80538 München",
 "cost": "kostenlos",
@@ -7344,6 +7560,15 @@
 "ts": 1794719742,
 "venue": "Architekturmuseum der TUM in der Pinakothek der Moderne"
 },
+"https://rausgegangen.de/events/warst-du-auch-art-it-kunst-weihnachtsmarkt-0/": {
+"address": "Sedanstraße 26, 81667 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "„WARST DU AUCH ART-IG?“ - KUNST-WEIHNACHTSMARKT am 05.12.2026 in München",
+"ts": 1796017088,
+"venue": "Atelier KRUSE X WOLFBERGER"
+},
 "https://rausgegangen.de/events/was-ist-leben-philosophie-meets-wissenschaft-0/": {
 "address": "Schwanthalerstraße 91, 80336 München",
 "cost": "kostenlos",
@@ -7466,6 +7691,15 @@
 "lng": null,
 "pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 29.11.2026 in München",
 "ts": 1795930098,
+"venue": "Chinesischer Turm"
+},
+"https://rausgegangen.de/events/weihnachtsmarkt-am-chinesischen-turm-9/": {
+"address": "Englischer Garten 3, 80538 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 02.12.2026 in München",
+"ts": 1796017088,
 "venue": "Chinesischer Turm"
 },
 "https://rausgegangen.de/events/werde-wie-du-bist-autorenlesung-uber-authentizitat-charisma--0/": {
@@ -7734,6 +7968,15 @@
 "pagetitle": "Wiener Blues – The Loneliest Man in Town am 19.11.2026 in München",
 "ts": 1795066144,
 "venue": "City Kinos"
+},
+"https://rausgegangen.de/events/winter-rooftop-am-marienhof-pop-up-christmas-weekend-1-0/": {
+"address": "Landschaftstraße 7, 80331 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Winter Rooftop am Marienhof - Pop Up Christmas am 03.12.2026 in München",
+"ts": 1796017094,
+"venue": "Dachterrasse, Infozentrum am Marienhof"
 },
 "https://rausgegangen.de/events/workshop-live-visual-performance-and-introduction-to-touchde-0/": {
 "address": null,
@@ -9964,6 +10207,15 @@
 "ts": 1795595681,
 "venue": null
 },
+"https://www.backstage.eu/event/87fc571c-99d0-474d-ad58-a24cfc22684f": {
+"address": null,
+"cost": "ab 25.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Website",
+"ts": 1796017087,
+"venue": null
+},
 "https://www.backstage.eu/event/90d39d6b-4890-4eab-9783-90e2092ea305": {
 "address": null,
 "cost": "ab 49.99 €",
@@ -10122,6 +10374,15 @@
 "lng": null,
 "pagetitle": "Website",
 "ts": 1794808261,
+"venue": null
+},
+"https://www.backstage.eu/event/df0f555a-0a9c-41bd-aca7-0aa6308ffce0": {
+"address": null,
+"cost": "ab 48.45 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Website",
+"ts": 1796017087,
 "venue": null
 },
 "https://www.backstage.eu/event/dfc86994-94ee-449a-8035-b6a80d596c79": {
@@ -12118,7 +12379,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Health ’n’ Harmony im Bergson: Yoga zu Live-Musik  -  Bergson",
-"ts": 1794633212,
+"ts": 1796017095,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/health-n-harmony-14-januar-2027": {
@@ -12190,7 +12451,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Neues Album „Timbre“ – hilde live im Bergson",
-"ts": 1794719744,
+"ts": 1796017095,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/humorkonzert-07-februar-2027": {
@@ -12244,7 +12505,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Jazz Dinner im Bergson – Musik und Genuss in der Barbastelle  -  Bergson",
-"ts": 1794633212,
+"ts": 1796017095,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/jazz-dinner-in-der-barbastelle-13-februar-2027": {
@@ -14177,6 +14438,15 @@
 "ts": 1793715558,
 "venue": "Silbersaal"
 },
+"https://www.deutsches-theater.de/tour-de-france-29052027/": {
+"address": null,
+"cost": "20,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "TOUR DE FRANCE – Die Party mit französischer und frankophoner Musik",
+"ts": 1796017095,
+"venue": "Silbersaal"
+},
 "https://www.deutsches-theater.de/trio-sfera/": {
 "address": null,
 "cost": "32,00 €",
@@ -15626,6 +15896,15 @@
 "lat": null,
 "lng": null,
 "ts": 1793548606,
+"venue": "Gasteig HP8"
+},
+"https://www.gasteig.de/festivals/tanz-den-gasteig/": {
+"address": "München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Tanz den Gasteig - Gasteig München",
+"ts": 1796017087,
 "venue": "Gasteig HP8"
 },
 "https://www.gasteig.de/veranstaltungen/ausstellung-tapetenwechsel-oder-dichtung-und-wahrheit-15-oktober-bis-20-dezember-2026/": {
@@ -20632,6 +20911,15 @@
 "ts": 1795238221,
 "venue": null
 },
+"https://www.meetup.com/friending-around-munich/events/317532856/": {
+"address": "Lindwurmstraße 189, 80337 München, Germany, München, BY, München",
+"cost": "150.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Karaoke House Party, Fri, Dec 4, 2026, 7:00 PM",
+"ts": 1796017087,
+"venue": "The Wunder House Munich"
+},
 "https://www.meetup.com/friending-around-munich/events/317536559/": {
 "address": "Sendlinger-Tor-Platz 11, 80336 München-Altstadt-Lehel, Germany, München, BY, München",
 "cost": "6.99 €",
@@ -20860,6 +21148,15 @@
 "lng": null,
 "pagetitle": "Friday Board Games, Fri, Nov 20, 2026, 6:30 PM",
 "ts": 1794892636,
+"venue": null
+},
+"https://www.meetup.com/munich-social-gaming/events/315320438/": {
+"address": "Neuschwansteinpl. 12, München, BY, München",
+"cost": "150.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Friday Board Games, Fri, Dec 4, 2026, 6:30 PM",
+"ts": 1796017087,
 "venue": null
 },
 "https://www.meetup.com/munich-social-gaming/events/317366020/": {
@@ -24089,6 +24386,15 @@
 "ts": 1795930098,
 "venue": "Muffathalle"
 },
+"https://www.muffatwerk.de/de/events/popcorn-melodies-2027-05-07": {
+"address": "Zellstraße 4, 81667 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Popcorn Melodies · 07.05.2027 · Muffatcafé – Muffatwerk",
+"ts": 1796017087,
+"venue": "Muffatcafé"
+},
 "https://www.muffatwerk.de/de/events/queenz-of-piano-2027-01-15": {
 "address": "Zellstraße 4, 81667 München",
 "cost": "50 €",
@@ -26960,6 +27266,15 @@
 "ts": 1793548377,
 "venue": null
 },
+"https://www.petrakellystiftung.de/de/afar/event/die-berge-sind-nicht-nur-kulisse-wer-traegt-den-tourismus-im-alpenraum": {
+"address": "ImpulsRaum Rathausplatz 15, 82467 GARMISCH-PARTENKIRCHEN",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "| Petra-Kelly-Stiftung",
+"ts": 1796017085,
+"venue": null
+},
 "https://www.petrakellystiftung.de/de/afar/event/die-usa-zwischen-demokratie-und-diktatur": {
 "address": "Raum E.01 Burgstraße 1-3, 90403 NÜRNBERG",
 "cost": "kostenlos",
@@ -27682,6 +27997,15 @@
 "ts": 1794979425,
 "venue": null
 },
+"https://www.songkick.com/concerts/42461451-gregorian-at-kleine-olympiahalle?utm_medium=organic&utm_source=microformat": {
+"address": "80809 Munich",
+"cost": "99.80 €",
+"lat": 48.18009,
+"lng": 11.54975,
+"pagetitle": "Gregorian at Kleine Olympiahalle (05 Dec 2026)",
+"ts": 1796017087,
+"venue": "Kleine Olympiahalle"
+},
 "https://www.songkick.com/concerts/42487894-pinhead-at-club-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
 "cost": "29.24 €",
@@ -27735,6 +28059,15 @@
 "pagetitle": "Heaven 17 at Technikum (im Werksviertel Mitte) (10 Nov 2026)",
 "ts": 1793942397,
 "venue": "Technikum (im Werksviertel Mitte)"
+},
+"https://www.songkick.com/concerts/42798702-bummelkasten-at-tonhalle-kultfabrik?utm_medium=organic&utm_source=microformat": {
+"address": "Grafinger Strasse 6, 81671 Munich",
+"cost": "27.40 €",
+"lat": 48.12375,
+"lng": 11.60761,
+"pagetitle": "Bummelkasten at Tonhalle - Kultfabrik (05 Dec 2026)",
+"ts": 1796017087,
+"venue": "Tonhalle - Kultfabrik"
 },
 "https://www.songkick.com/concerts/42801651-hardkiss-at-werk-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
@@ -28043,6 +28376,15 @@
 "pagetitle": "Trilok Gurtu at Wolf-ferrari-haus (14 Nov 2026)",
 "ts": 1794287695,
 "venue": "Wolf-ferrari-haus"
+},
+"https://www.songkick.com/concerts/42959572-extrabreit-at-strom?utm_medium=organic&utm_source=microformat": {
+"address": "Lindwurmstraße 88, 80337 Munich",
+"cost": "54.85 €",
+"lat": 48.12496,
+"lng": 11.54866,
+"pagetitle": "Extrabreit at Strom (05 Dec 2026)",
+"ts": 1796017087,
+"venue": "Strom"
 },
 "https://www.songkick.com/concerts/42959677-glueboys-at-werk-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
@@ -28649,6 +28991,15 @@
 "ts": 1793548593,
 "venue": "Werk, Backstage"
 },
+"https://www.songkick.com/concerts/43174463-haller-at-club-backstage?utm_medium=organic&utm_source=microformat": {
+"address": "Reitknechtstrasse 6, 80639 Munich",
+"cost": "34.95 €",
+"lat": 48.14498,
+"lng": 11.52191,
+"pagetitle": "Haller at Club, Backstage (05 Dec 2026)",
+"ts": 1796017087,
+"venue": "Club, Backstage"
+},
 "https://www.songkick.com/concerts/43174875-erra-at-muffathalle?utm_medium=organic&utm_source=microformat": {
 "address": "Zellstr. 4, 81667 Munich",
 "cost": "53.30 €",
@@ -28915,6 +29266,15 @@
 "pagetitle": "Leap at Muffathalle (22 Nov 2026)",
 "ts": 1794892636,
 "venue": "Muffathalle"
+},
+"https://www.songkick.com/concerts/43223758-green-lung-at-werk-backstage?utm_medium=organic&utm_source=microformat": {
+"address": "Reitknechtstrasse 6, 80639 Munich",
+"cost": "39.90 €",
+"lat": 48.14491,
+"lng": 11.52166,
+"pagetitle": "Green Lung at Werk, Backstage (05 Dec 2026)",
+"ts": 1796017087,
+"venue": "Werk, Backstage"
 },
 "https://www.songkick.com/concerts/43225686-meena-cryle-at-veranstaltungsforum-furstenfeld?utm_medium=organic&utm_source=microformat": {
 "address": "Fürstenfeld 12, 82256 Fürstenfeldbruck",
@@ -29198,6 +29558,15 @@
 "lng": 11.60983,
 "ts": 1793548593,
 "venue": "Kesselhaus"
+},
+"https://www.songkick.com/concerts/43269164-chloe-slater-at-rote-sonne?utm_medium=organic&utm_source=microformat": {
+"address": "Maximiliansplatz 5, 80333 Munich",
+"cost": "29.45 €",
+"lat": 48.14227,
+"lng": 11.57034,
+"pagetitle": "chloe slater at Rote Sonne (05 Dec 2026)",
+"ts": 1796017087,
+"venue": "Rote Sonne"
 },
 "https://www.songkick.com/concerts/43271098-razorlight-at-technikum?utm_medium=organic&utm_source=microformat": {
 "address": "Speicherstraße 26, 81671 Munich",
@@ -29488,6 +29857,15 @@
 "lng": 11.56794,
 "pagetitle": "Spike Fuck at Milla Live-Club (12 Nov 2026)",
 "ts": 1794114753,
+"venue": "Milla Live-Club"
+},
+"https://www.songkick.com/concerts/43339217-efeu-at-milla-liveclub?utm_medium=organic&utm_source=microformat": {
+"address": "Holzstraße 28, 80469 Munich",
+"cost": "24.90 €",
+"lat": 48.12887,
+"lng": 11.56794,
+"pagetitle": "EFEU at Milla Live-Club (05 Dec 2026)",
+"ts": 1796017087,
 "venue": "Milla Live-Club"
 },
 "https://www.songkick.com/concerts/43343177-flump-toulouse-at-milla-club?utm_medium=organic&utm_source=microformat": {
@@ -30614,6 +30992,15 @@
 "ts": 1795238220,
 "venue": "Lindenkeller Freising"
 },
+"https://www.tum.de/aktuelles/veranstaltungen/details/design-fuer-politische-entscheidungen": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Design für politische Entscheidungen",
+"ts": 1796017087,
+"venue": "Munich Design Institute, Campus Garching"
+},
 "https://www.tum.de/aktuelles/veranstaltungen/details/dies-academicus-2026": {
 "address": "Arcisstr. 21, 80333 München",
 "cost": null,
@@ -30910,6 +31297,15 @@
 "lng": null,
 "pagetitle": "TUM IDEAward",
 "ts": 1795498022,
+"venue": "Stammgelände München"
+},
+"https://www.tum.de/aktuelles/veranstaltungen/details/tum-speakers-series-rise-of-the-machines-sci-fi-or-not": {
+"address": "Arcisstr. 21, 80333 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "TUM Speakers Series: Rise of the Machines – Sci-Fi or Not?",
+"ts": 1796017087,
 "venue": "Stammgelände München"
 },
 "https://www.tum.de/aktuelles/veranstaltungen/details/tum-tanzt-hip-hop-crew-up": {
@@ -31391,6 +31787,24 @@
 "lng": null,
 "pagetitle": "Unterfahrt Jam Session Programminfo",
 "ts": 1795930098,
+"venue": null
+},
+"https://www.unterfahrt.de/programm-detail.php?dateID=11718": {
+"address": null,
+"cost": "20 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Unterfahrt EBE-Jazz Big Band Programminfo",
+"ts": 1796017087,
+"venue": null
+},
+"https://www.unterfahrt.de/programm-detail.php?dateID=11719": {
+"address": null,
+"cost": "30 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Unterfahrt Ethan Iverson / Greg Osby Programminfo",
+"ts": 1796017087,
 "venue": null
 },
 "https://www.unterfahrt.de/programm-detail.php?dateID=14382": {
