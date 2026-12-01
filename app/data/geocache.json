@@ -13,6 +13,11 @@
 "lat": 48.08711,
 "lng": 11.6396
 },
+"10.15 uhr, münchen": {
+"address": "Irma-Uhrbach-Straße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81739, Deutschland",
+"lat": 48.08711,
+"lng": 11.6396
+},
 "15.00 uhr, münchen": {
 "address": "Irma-Uhrbach-Straße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81739, Deutschland",
 "lat": 48.08711,
@@ -183,6 +188,11 @@
 "lng": 11.60749
 },
 "am kartoffelgarten 14, 81671 münchen, germany, münchen, by, münchen": null,
+"am kartoffelgarten 14, münchen": {
+"address": "14, Am Kartoffelgarten, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
+"lat": 48.12341,
+"lng": 11.60749
+},
 "am klopferspitz 19a, 82152 martinsried": {
 "address": "Innovations- und Gründerzentrum Biotechnologie (IZB), 19a, Am Klopferspitz, Martinsried, Planegg, Landkreis München, Bayern, 82152, Deutschland",
 "lat": 48.10759,
@@ -234,6 +244,7 @@
 "ampere —fr 11.12. 21:30, münchen": null,
 "ampere —fr 11.12., münchen": null,
 "ampere —fr 12.02., münchen": null,
+"ampere —fr 15.01., münchen": null,
 "ampere —fr 16.04. 19:30, münchen": null,
 "ampere —fr 16.04., münchen": null,
 "ampere —fr 19.02. 19:30, münchen": null,
@@ -287,6 +298,7 @@
 "ampere —so 20.12., münchen": null,
 "ampere —so 21.03., münchen": null,
 "ampere —so 29.11., münchen": null,
+"ampere —so 30.05., münchen": null,
 "ampere, münchen": {
 "address": "Ampere im Muffatwerk, 4, Zellstraße, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81667, Deutschland",
 "lat": 48.13289,
@@ -1400,6 +1412,7 @@
 "lat": 48.16234,
 "lng": 11.59054
 },
+"halle 2 - das gebrauchtwarenkaufhaus der stadt münchen": null,
 "halle 6, münchen": {
 "address": "Halle 6, 112d, Dachauer Straße, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
 "lat": 48.1588,
@@ -1852,6 +1865,11 @@
 "lng": 11.53348
 },
 "kreativ labor stiftung pfennigparade, münchen": null,
+"kreativ münchen": {
+"address": "Marktplatz Kreativ Labor, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
+"lat": 48.1594,
+"lng": 11.54912
+},
 "kreativ raum, münchen": null,
 "kreativgarage studio ackermann, münchen": null,
 "kreativstudio münchen gmbh": null,
@@ -1993,6 +2011,7 @@
 },
 "laikey teehaus munich social circle": null,
 "laim_up, münchen": null,
+"lamunt store & community place münchen": null,
 "landsberger straße 163, 80687 münchen": {
 "address": "McFit, 163, Landsberger Straße, Neu-Friedenheim, Friedenheim, Laim, München, Bayern, 80687, Deutschland",
 "lat": 48.13912,
@@ -2320,6 +2339,11 @@
 "address": "Rote Sonne, 5, Maximiliansplatz, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14218,
 "lng": 11.57014
+},
+"maximilianstr. 26-28, 80539 münchen": {
+"address": "Maximilianstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
+"lat": 48.13938,
+"lng": 11.57857
 },
 "maximilianstraße 38, 80539 münchen": {
 "address": "38, Maximilianstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
@@ -3126,6 +3150,7 @@
 "lng": 11.59071
 },
 "praxisräume hebammengemeinschaft, münchen": null,
+"presseclub münchen e.v. marienplatz 22, 80331 münchen": null,
 "preysingstraße 18, 81667 münchen": {
 "address": "18, Preysingstraße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81667, Deutschland",
 "lat": 48.13213,
@@ -3256,6 +3281,11 @@
 "address": "Städtische Carl-von-Linde Realschule München, 26, Ridlerstraße, Theresienhöhe, Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
 "lat": 48.13212,
 "lng": 11.53694
+},
+"rindermarkt 10, 80331 münchen": {
+"address": "Ruffinihaus, 10, Rindermarkt, Angerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13625,
+"lng": 11.57344
 },
 "rio filmpalast, münchen": {
 "address": "Rio Filmpalast, 46, Rosenheimer Straße, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81669, Deutschland",
@@ -3503,6 +3533,7 @@
 "lat": 48.13346,
 "lng": 11.56686
 },
+"sendlinger-tor-platz 1, 80336 münchen, germany, münchen, by, münchen": null,
 "sendlinger-tor-platz 11, 80336 münchen-altstadt-lehel, germany, münchen, by, münchen": null,
 "senefelderstraße 5, 80336 münchen-ludwigsvorstadt-isarvorstadt, germany, münchen, by, münchen": null,
 "servetstraße 1, 80999 münchen": {
@@ -3716,6 +3747,7 @@
 },
 "sv münchen west e.v.": null,
 "sylvie eder jewelry, münchen": null,
+"t29 – dance space, münchen": null,
 "tal 24, 80331 münchen": {
 "address": "Haus Im Tal, 24, Tal, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13575,
@@ -4033,6 +4065,11 @@
 "lat": 48.12337,
 "lng": 11.60753
 },
+"werk1.4, münchen": {
+"address": "WERK1.4, Elisabeth-Bergner-Straße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
+"lat": 48.12333,
+"lng": 11.60756
+},
 "werk3studio, münchen": null,
 "werk7 theater, münchen": null,
 "werk7, münchen": null,
@@ -4166,6 +4203,12 @@
 "lat": 48.15783,
 "lng": 11.55013
 },
+"zunfthaus, münchen": {
+"address": "Zunfthaus, 76, Thalkirchner Straße, Am Alten Südlichen Friedhof, Dreimühlen, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
+"lat": 48.12622,
+"lng": 11.56247
+},
+"zur schönen aussicht, münchen": null,
 "zwischen dings, münchen": null,
 "zwischennutzung \"karli17\", münchen": null,
 "ägäis, münchen": {
