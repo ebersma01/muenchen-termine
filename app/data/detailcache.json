@@ -355,7 +355,7 @@
 "lat": 48.1599958,
 "lng": 11.5912871,
 "pagetitle": "500 Jahre Sacco di Roma - Katholische Akademie in Bayern",
-"ts": 1794808237,
+"ts": 1796192933,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/akademien-im-netz-3/": {
@@ -373,7 +373,16 @@
 "lat": 48.1599958,
 "lng": 11.5912871,
 "pagetitle": "Algorithmen und Gerechtigkeit - Katholische Akademie in Bayern",
-"ts": 1794808238,
+"ts": 1796192933,
+"venue": "Katholische Akademie in Bayern"
+},
+"https://kath-akademie-bayern.de/veranstaltung/augenblicke-2027/": {
+"address": "Mandlstraße 23, 80802 München",
+"cost": "kostenlos",
+"lat": 48.1599958,
+"lng": 11.5912871,
+"pagetitle": "Augenblicke 2027 - Katholische Akademie in Bayern",
+"ts": 1796192933,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/bitten-um-schutz/": {
@@ -381,8 +390,17 @@
 "cost": null,
 "lat": 48.1599958,
 "lng": 11.5912871,
-"pagetitle": "\"Bitten um Schutz\" - Katholische Akademie in Bayern",
-"ts": 1794845769,
+"pagetitle": "Bitten um Schutz - Katholische Akademie in Bayern",
+"ts": 1796192933,
+"venue": "Katholische Akademie in Bayern"
+},
+"https://kath-akademie-bayern.de/veranstaltung/der-verborgene-paulus/": {
+"address": "Mandlstraße 23, 80802 München",
+"cost": "10.00 €",
+"lat": 48.1599958,
+"lng": 11.5912871,
+"pagetitle": "Der verborgene Paulus - Katholische Akademie in Bayern",
+"ts": 1796192933,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/die-katholische-kirche-und-die-radikale-rechte/": {
@@ -426,7 +444,7 @@
 "lat": 48.1599958,
 "lng": 11.5912871,
 "pagetitle": "Künstliche Intelligenz – Governance, Transparenz und Verantwortung - Katholische Akademie in Bayern",
-"ts": 1794808237,
+"ts": 1796192929,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/literatur-im-gespraech-winkels/": {
@@ -444,7 +462,7 @@
 "lat": 48.1599958,
 "lng": 11.5912871,
 "pagetitle": "Nicht vom Himmel gefallen! Wie das Alte Testament entstand (I) - Katholische Akademie in Bayern",
-"ts": 1794808237,
+"ts": 1796192933,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/nobel-slam/": {
@@ -453,7 +471,7 @@
 "lat": 48.1599958,
 "lng": 11.5912871,
 "pagetitle": "\"Nobel-Slam\": Ideen, die die Welt nach vorne bringen! - Katholische Akademie in Bayern",
-"ts": 1794808237,
+"ts": 1796192929,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/nora-bossong-im-gespraech-mit-kardinal-marx/": {
@@ -464,13 +482,22 @@
 "ts": 1793548372,
 "venue": null
 },
+"https://kath-akademie-bayern.de/veranstaltung/paulus-im-portait/": {
+"address": "Mandlstraße 23, 80802 München",
+"cost": "10.00 €",
+"lat": 48.1599958,
+"lng": 11.5912871,
+"pagetitle": "Paulus im Portait - Katholische Akademie in Bayern",
+"ts": 1796192933,
+"venue": "Katholische Akademie in Bayern"
+},
 "https://kath-akademie-bayern.de/veranstaltung/paulus/": {
 "address": "Mandlstraße 23, 80802 München",
 "cost": "95.00 €",
 "lat": 48.1599958,
 "lng": 11.5912871,
 "pagetitle": "Paulus - Katholische Akademie in Bayern",
-"ts": 1794808238,
+"ts": 1796192933,
 "venue": "Katholische Akademie in Bayern"
 },
 "https://kath-akademie-bayern.de/veranstaltung/schluesseltechnologie-quantencomputing/": {
@@ -532,7 +559,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "",
-"ts": 1794979404,
+"ts": 1796192933,
 "venue": null
 },
 "https://maps.app.goo.gl/zs25QRzNZLUGLNw77": {
@@ -653,7 +680,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1028": {
@@ -662,7 +689,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1031": {
@@ -671,7 +698,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979438,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1032": {
@@ -680,7 +707,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979441,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1033": {
@@ -689,7 +716,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979441,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1034": {
@@ -698,7 +725,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979441,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1036": {
@@ -707,7 +734,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1037": {
@@ -716,7 +743,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1038": {
@@ -725,7 +752,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1039": {
@@ -734,7 +761,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1041": {
@@ -779,7 +806,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979438,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=1076": {
@@ -986,7 +1013,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://pathos-muenchen.de/global/php/ics-download.php?objid=941": {
@@ -1255,6 +1282,15 @@
 "lng": null,
 "pagetitle": "ANAGRAM RUN CLUB am 28.11.2026 in München",
 "ts": 1795584607,
+"venue": "ANAGRAM - HAUS IM TAL"
+},
+"https://rausgegangen.de/events/anagram-run-club-23/": {
+"address": "Tal 24, 80331 München",
+"cost": "5.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "ANAGRAM RUN CLUB am 05.12.2026 in München",
+"ts": 1796192940,
 "venue": "ANAGRAM - HAUS IM TAL"
 },
 "https://rausgegangen.de/events/anna-bartling-club-27-10/": {
@@ -1579,6 +1615,15 @@
 "ts": 1796107357,
 "venue": "MVHS in Allach-Untermenzing"
 },
+"https://rausgegangen.de/events/ausstellung-rebellinnen-frauen-verandern-die-welt-10-novembe-16/": {
+"address": "Oertelplatz 11, 80999 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Ausstellung: Rebellinnen – Frauen verändern die Welt 10. November 2026 bis 31. Januar 2027 am 02.12.2026 in München",
+"ts": 1796192938,
+"venue": "MVHS in Allach-Untermenzing"
+},
 "https://rausgegangen.de/events/ausstellung-rebellinnen-frauen-verandern-die-welt-10-novembe-2/": {
 "address": "Oertelplatz 11, 80999 München",
 "cost": "kostenlos",
@@ -1722,6 +1767,15 @@
 "pagetitle": "beisl Comedy | Open Mic | Stand-Up Comedy Show am 02.12.2026 in München",
 "ts": 1796017094,
 "venue": "beisl bar & café"
+},
+"https://rausgegangen.de/events/bell-book-candle-club-tour-exclusive-0/": {
+"address": "Atelierstraße 16, 81671 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Bell Book & Candle - Club Tour \"EXCLUSIVE\" am 03.12.2026 in München",
+"ts": 1796192938,
+"venue": "Sugar Shack"
 },
 "https://rausgegangen.de/events/belle-sebastian-13/": {
 "address": "Zellstraße 4, 81667 München",
@@ -2017,6 +2071,15 @@
 "ts": 1796107359,
 "venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
 },
+"https://rausgegangen.de/events/besichtigung-marstallmuseum-mit-museum-nymphenburger-porzell-861/": {
+"address": "Schloß Nymphenburg 208, 80638 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Besichtigung Marstallmuseum mit Museum \"Nymphenburger Porzellan\" am 02.12.2026 in München",
+"ts": 1796192939,
+"venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
+},
 "https://rausgegangen.de/events/billie-bird-soledad-tour-2026-2/": {
 "address": "Holzstraße 28, 80469 München",
 "cost": "24.00 €",
@@ -2139,7 +2202,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://rausgegangen.de/events/breath-beats-brunch-breathwork-tanz-und-brunch-am-samstagmor-0/": {
@@ -2159,6 +2222,15 @@
 "lng": null,
 "ts": 1795152197,
 "venue": null
+},
+"https://rausgegangen.de/events/buhne-frei-fur-ideen-2027-0/": {
+"address": "Blodigstraße 4, 80933 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Bühne frei für Ideen 2027 am 04.12.2026 in München",
+"ts": 1796192939,
+"venue": "Stadtteilkultur 2411 e.V."
 },
 "https://rausgegangen.de/events/candle-science-i-zwischen-schmelzpunkt-und-tomatenduft-willk-4/": {
 "address": "Schwanthalerstraße 143, 80339 München",
@@ -2499,7 +2571,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Comedy für Freunde - Stand-Up Show am 12.02.2026 in München",
-"ts": 1794287696,
+"ts": 1796192938,
 "venue": "Comedy für Freunde Club"
 },
 "https://rausgegangen.de/events/comedy-kills-das-open-mic-fur-stand-up-comedy-im-glockenbach-219/": {
@@ -2570,7 +2642,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Contact Festival am 05.12.2026 in München",
-"ts": 1794979410,
+"ts": 1796192939,
 "venue": "Zenith"
 },
 "https://rausgegangen.de/events/cordoba78-muss-ich-unbedingt-verpassen-tour-2026-8/": {
@@ -2636,13 +2708,13 @@
 "venue": "DAILY BITES"
 },
 "https://rausgegangen.de/events/dance-of-drauganna-0/": {
-"address": null,
-"cost": null,
-"failed": true,
+"address": "Dachauer Str. 110d, 80636 München",
+"cost": "kostenlos",
 "lat": null,
 "lng": null,
-"ts": 1794979437,
-"venue": null
+"pagetitle": "Dance of Drauganna am 15.12.2026 in München",
+"ts": 1796192964,
+"venue": "PATHOS theater"
 },
 "https://rausgegangen.de/events/dance-of-drauganna-0/ ": {
 "address": null,
@@ -3087,6 +3159,15 @@
 "lng": null,
 "pagetitle": "Escape the City München: Die vermisste Opernsängerin mit echtem Spielpaket am 02.12.2026 in München",
 "ts": 1796107362,
+"venue": null
+},
+"https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-113/": {
+"address": "Max-Joseph-Platz, 80539 München",
+"cost": "79.90 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Escape the City München: Die vermisste Opernsängerin mit echtem Spielpaket am 03.12.2026 in München",
+"ts": 1796192948,
 "venue": null
 },
 "https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-82/": {
@@ -4040,6 +4121,15 @@
 "ts": 1796107359,
 "venue": "Odeonsplatz"
 },
+"https://rausgegangen.de/events/geschichte-live-erleben-mit-historischer-stadtfuhrung-munche-214/": {
+"address": "Odeonsplatz 1, 80539 München",
+"cost": "25.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Geschichte live erleben mit historischer Stadtführung München am 02.12.2026 in München",
+"ts": 1796192940,
+"venue": "Odeonsplatz"
+},
 "https://rausgegangen.de/events/ginas-christmas-comedy-show-live-3/": {
 "address": "Schwanthalerstraße 13, 80336 München",
 "cost": "42.00 €",
@@ -4205,7 +4295,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Hardshift am 04.12.2026 in München",
-"ts": 1794979410,
+"ts": 1796192939,
 "venue": "Zenith"
 },
 "https://rausgegangen.de/events/hami-hasun-aus-der-asche-unserer-angst-0/": {
@@ -4535,6 +4625,15 @@
 "lng": null,
 "pagetitle": "Hippes & historisches München Schwabing - Stadtführung mit deinem Smartphone am 02.12.2026 in München",
 "ts": 1796107362,
+"venue": "München, Schleißheimer Straße"
+},
+"https://rausgegangen.de/events/hippes-historisches-munchen-schwabing-stadtfuhrung-mit-deine-1050/": {
+"address": "Schleißheimer Straße 144, 80797 München",
+"cost": "15.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Hippes & historisches München Schwabing - Stadtführung mit deinem Smartphone am 03.12.2026 in München",
+"ts": 1796192948,
 "venue": "München, Schleißheimer Straße"
 },
 "https://rausgegangen.de/events/historischer-rundgang-im-ehemaligen-zwangsarbeiterinnenlager-2/": {
@@ -5505,6 +5604,15 @@
 "ts": 1796107359,
 "venue": "Krimi-Trail München Maxvorstadt"
 },
+"https://rausgegangen.de/events/krimi-trail-munchen-maxvorstadt-spektakularer-kunstraub-247/": {
+"address": "Königsplatz, 80333 München",
+"cost": "7.80 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Krimi-Trail München Maxvorstadt: Spektakulärer Kunstraub am 02.12.2026 in München",
+"ts": 1796192939,
+"venue": "Krimi-Trail München Maxvorstadt"
+},
 "https://rausgegangen.de/events/kuku-schrapnell-liest-gender-punks-0/": {
 "address": "Hans-Preißinger-Straße 8, 81379 München",
 "cost": "6.00 €",
@@ -5790,6 +5898,15 @@
 "ts": 1796107359,
 "venue": "Altstadt München"
 },
+"https://rausgegangen.de/events/kulinarische-stadtfuhrung-kultur-kulinarik-neu-entdecken-177/": {
+"address": "Konigsplatz 1, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Kulinarische Stadtführung - Kultur & Kulinarik neu entdecken am 02.12.2026 in München",
+"ts": 1796192940,
+"venue": "Altstadt München"
+},
 "https://rausgegangen.de/events/kunstharz-jesmonite-basic-workshop-in-munchen-4/": {
 "address": "Miesbacher Straße 3, 81547 München",
 "cost": "49.00 €",
@@ -5814,7 +5931,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1794979438,
+"ts": 1796192964,
 "venue": null
 },
 "https://rausgegangen.de/events/lbt-live-jazz-album-recording-0/": {
@@ -6037,6 +6154,15 @@
 "lng": null,
 "pagetitle": "Merry Musical am 01.12.2026 in München",
 "ts": 1796017088,
+"venue": "Kulturbühne Silbersaal"
+},
+"https://rausgegangen.de/events/merry-musical-29/": {
+"address": "Schwanthalerstraße 13, 80336 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Merry Musical am 02.12.2026 in München",
+"ts": 1796192938,
 "venue": "Kulturbühne Silbersaal"
 },
 "https://rausgegangen.de/events/metal-wood-wire-uber-das-verschwinden-und-wieder-auftauchen-0/": {
@@ -6635,6 +6761,15 @@
 "ts": 1794633200,
 "venue": "Neue Ziegelei - Zentrum für Soziales und Kultur"
 },
+"https://rausgegangen.de/events/rnbpaint-spachtel-technik-munchen-0/": {
+"address": "Rumfordstraße 2, 80469 München",
+"cost": "49.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "rnb&paint: Spachtel-Technik – München am 02.12.2026 in München",
+"ts": 1796192939,
+"venue": "Lewis Barclub"
+},
 "https://rausgegangen.de/events/rock-im-garten-0/": {
 "address": "Arnulfstraße 251, 80639 München",
 "cost": "kostenlos",
@@ -7214,6 +7349,15 @@
 "ts": 1795066144,
 "venue": "LUISE Kulturzentrum"
 },
+"https://rausgegangen.de/events/tanzkurse-zur-munchner-redoute-1/": {
+"address": "Ruth-Drexel-Straße, 81927 München",
+"cost": "16.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Tanzkurse zur Münchner Redoute am 20.01.2027 in München",
+"ts": 1796192939,
+"venue": "Neue Ziegelei - Zentrum für Soziales und Kultur"
+},
 "https://rausgegangen.de/events/tanztreff-milbertshofen-18/": {
 "address": "Curt Mezger Platz 1, 80809 München",
 "cost": "kostenlos",
@@ -7381,6 +7525,15 @@
 "lng": null,
 "pagetitle": "The Art Session - betreutes Atelier für expressive Porträtmalerei in München am 01.12.2026 in München",
 "ts": 1796017094,
+"venue": "THE ART SESSION im Kunstlabor 2 (Raum 323, 3.OG)"
+},
+"https://rausgegangen.de/events/the-art-session-betreutes-atelier-fur-expressive-portratmale-17/": {
+"address": "Dachauer Straße 90, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "The Art Session - betreutes Atelier für expressive Porträtmalerei in München am 02.12.2026 in München",
+"ts": 1796192939,
 "venue": "THE ART SESSION im Kunstlabor 2 (Raum 323, 3.OG)"
 },
 "https://rausgegangen.de/events/the-close-up-die-munchner-philharmoniker-portraits-von-co-me-26/": {
@@ -7801,6 +7954,15 @@
 "ts": 1795324731,
 "venue": "Lenbachhaus und Kunstbau"
 },
+"https://rausgegangen.de/events/we-love-90s-party-munchen-1/": {
+"address": "Lindwurmstraße 88, 80337 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "WE LOVE 90s PARTY - München am 05.12.2026 in München",
+"ts": 1796192938,
+"venue": "STROM"
+},
 "https://rausgegangen.de/events/weiherer-bitte-kommen-brauche-geld-der-liedermacher-und-kaba-0/": {
 "address": "Rosenkavalierplatz 16, 81925 München",
 "cost": "20.00 €",
@@ -7863,6 +8025,15 @@
 "pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 02.12.2026 in München",
 "ts": 1796017088,
 "venue": "Chinesischer Turm"
+},
+"https://rausgegangen.de/events/weihnachtsmarkt-im-olympiadorf-0/": {
+"address": "Helene-Mayer-Ring, 80809 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Weihnachtsmarkt mit Live Musik im Olympiadorf am 03.12.2026 in München",
+"ts": 1796192939,
+"venue": "Olympiadorf"
 },
 "https://rausgegangen.de/events/werde-wie-du-bist-autorenlesung-uber-authentizitat-charisma--0/": {
 "address": "Pelkovenstraße 145, 80992 München",
@@ -8385,7 +8556,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "FUCHSTEUFELSWILD Ticketshop",
-"ts": 1794979441,
+"ts": 1796192964,
 "venue": null
 },
 "https://t.rausgegangen.de/tickets/shop/p-goldclit": {
@@ -8403,7 +8574,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "IS THAT ALL THERE IS Ticketshop",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://t.rausgegangen.de/tickets/shop/p-kein-tanz-kein-fest": {
@@ -8430,7 +8601,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Matea, Otto und die Buchstaben Ticketshop",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://t.rausgegangen.de/tickets/shop/p-triggerland ": {
@@ -8444,11 +8615,11 @@
 },
 "https://t.rausgegangen.de/tickets/shop/p-wg-gesucht": {
 "address": null,
-"cost": "ab 8,00 €",
+"cost": "ab 5,00 €",
 "lat": null,
 "lng": null,
 "pagetitle": "WG GESUCHT! Ticketshop",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://t.rausgegangen.de/tickets/shop/p-wurdest-du-lieber-1": {
@@ -8466,7 +8637,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Aus heiterem Himmel – HochX Theater und Live Art",
-"ts": 1794979432,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/bergentrueckung-great-acceleration/": {
@@ -8529,7 +8700,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Prinzessin kommt um vier – HochX Theater und Live Art",
-"ts": 1794979432,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/ersatzverwandte/2026-12-19/": {
@@ -8538,7 +8709,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ersatzverwandte – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/ersatzverwandte/2026-12-20/": {
@@ -8547,7 +8718,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ersatzverwandte – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/ersatzverwandte/2026-12-21/": {
@@ -8556,7 +8727,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ersatzverwandte – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/im-glueck-3/": {
@@ -8565,7 +8736,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Im Glück – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/kinder-comic-festival/": {
@@ -8583,7 +8754,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "LIX #33 mit Pierre Jarawan, Kaleb Erdmann und Rinah Lang – HochX Theater und Live Art",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/meg-die-vergessliche-katze/2026-12-15/2/": {
@@ -8592,7 +8763,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Meg, die vergessliche Katze – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/mein-leben-als-ameise-2/": {
@@ -8601,7 +8772,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mein Leben als Ameise – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/obaysch-oder-die-verrueckte-geschichte-vom-ersten-nilpferd-in-europa/2026-11-20/": {
@@ -8673,7 +8844,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "real! – HochX Theater und Live Art",
-"ts": 1794979437,
+"ts": 1796192964,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/real/2026-12-12/": {
@@ -8682,7 +8853,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "real! – HochX Theater und Live Art",
-"ts": 1794979431,
+"ts": 1796192958,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/tanzwald-2/2027-02-17/": {
@@ -8745,7 +8916,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Zimtsterne und Pfeffernüsse – HochX Theater und Live Art",
-"ts": 1794979432,
+"ts": 1796192958,
 "venue": null
 },
 "https://theaterakademie.de/de/theater/programm/absolvent-innenvorsprechen-schauspiel-2026": {
@@ -8860,7 +9031,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ein heißes Herz",
-"ts": 1794979460,
+"ts": 1796192974,
 "venue": null
 },
 "https://tickets.annonci.de/vlun/herz/677/": {
@@ -8869,7 +9040,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ein heißes Herz",
-"ts": 1794979460,
+"ts": 1796192974,
 "venue": null
 },
 "https://tickets.annonci.de/vlun/sitz/684/": {
@@ -9021,7 +9192,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Fashion. Bruce Gilden & Martin Parr &bull; Versicherungskammer Kulturstiftung",
-"ts": 1794979404,
+"ts": 1796192934,
 "venue": null
 },
 "https://versicherungskammer-kulturstiftung.de/en/kunstfoyer/preview/ragnar-axelsson_greenland/": {
@@ -9270,6 +9441,15 @@
 "lng": null,
 "pagetitle": "Möglichkeiten in den USA oder Kanada: Auslandsaufenthalte von A wie Au Pair bis W wie Work & Travel",
 "ts": 1795584603,
+"venue": null
+},
+"https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/2026-12-04-call-for-applications-winter-school-on-trade-and-security-2026?appointment=1449": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796192928,
 "venue": null
 },
 "https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/2026-12-04-digital-disinformation-and-democratic-erosion": {
@@ -11074,7 +11254,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "bayme vbm Training: ERA-Eingruppierung – Vertiefung für HR",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Mit-Tarifbindung/Eingruppierung-nach-dem-ERA-TV-digital-1-5.jsp": {
@@ -11254,6 +11434,15 @@
 "ts": 1795757492,
 "venue": null
 },
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Tarif/M-E-Tarifpolitik-Tarifrunden/Tarifrunde-2026/Webinar-zum-Tarifabschluss-2026.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Webinar zum Tarifabschluss 2026",
+"ts": 1796192928,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Transformation/KI-Digitalisierung/Smart-Factory/Mit-Kuenstlicher-Intelligenz-Prozesse-effektiv-gestalten-5.jsp": {
 "address": null,
 "cost": null,
@@ -11355,7 +11544,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Jetzt anmelden zum bayme vbm Treffpunkt Arbeitsrecht Schwaben",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/Treffpunkt-Arbeitsrecht-Schwaben-5.jsp": {
@@ -12625,6 +12814,24 @@
 "ts": 1795066162,
 "venue": "Bergson Kunstkraftwerk"
 },
+"https://www.bergson.com/event/health-n-harmony-31-januar-2027": {
+"address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Mit Yoga Flow Dance in Bewegung kommen und den Alltag loslassen  -  Bergson",
+"ts": 1796192978,
+"venue": "Bergson Kunstkraftwerk"
+},
+"https://www.bergson.com/event/health-n-harmony-7": {
+"address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Mit Yoga Flow Dance in Bewegung kommen und den Alltag loslassen  -  Bergson",
+"ts": 1796192978,
+"venue": "Bergson Kunstkraftwerk"
+},
 "https://www.bergson.com/event/health-n-harmony-festival-22-november-2026": {
 "address": "Am Bergson Kunstkraftwerk 2, 81245 München",
 "cost": "44 €",
@@ -13658,6 +13865,15 @@
 "ts": 1795595681,
 "venue": "Online"
 },
+"https://www.chinaforumbayern.de/veranstaltung/ebner-stolz-cross-border-data-cyber-security-ai-in-china/": {
+"address": null,
+"cost": null,
+"lat": 51.165691,
+"lng": 10.451526,
+"pagetitle": "Ebner Stolz: Cross-Border Data, Cyber Security & AI in China - Chinaforum Bayern",
+"ts": 1796192979,
+"venue": "Online"
+},
 "https://www.chinaforumbayern.de/veranstaltung/ti-communication-china-interkulturelles-business-training-fuer-fach-und-fuehrungskraefte/": {
 "address": null,
 "cost": null,
@@ -13823,7 +14039,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Alexander Klaws – A very special Musical Christmas",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/amare/": {
@@ -13832,7 +14048,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Amaré",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/andreas-gabalier/": {
@@ -13850,7 +14066,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Astor und Schmidbauer",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/ball-der-nationen/": {
@@ -13859,7 +14075,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ball der Nationen",
-"ts": 1794979445,
+"ts": 1796192964,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/ball-der-sterne/": {
@@ -13868,7 +14084,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ball der Sterne 2027",
-"ts": 1794979445,
+"ts": 1796192964,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/ballsaison/": {
@@ -13877,7 +14093,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ballsaison 2027",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": null
 },
 "https://www.deutsches-theater.de/balltotal/": {
@@ -13886,7 +14102,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "ball total 2027",
-"ts": 1794979445,
+"ts": 1796192964,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/beni-weber/": {
@@ -13895,7 +14111,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Beni Weber – Live Tour 2026",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/black-week-2026/": {
@@ -13913,7 +14129,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Blechschaden mit Bob Ross",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/blue-man-group/": {
@@ -13922,7 +14138,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Blue Man Group",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/chaka-the-music-of-chaka-khan/": {
@@ -13931,7 +14147,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "CHAKA – The Music of Chaka Khan",
-"ts": 1794979445,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/chris-hopkins-swinging-christmas/": {
@@ -13940,7 +14156,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Chris Hopkins‘ Swinging Christmas",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/cinderella-das-musical-wo-drueckt-der-schuh/": {
@@ -13967,7 +14183,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Da Watschnbaum",
-"ts": 1794979447,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/das-az-sofa/": {
@@ -14057,7 +14273,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der König der Löwen – Live in Concert",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/der-letzte-koenig-von-bayern/": {
@@ -14066,7 +14282,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der letzte König von Bayern – Das Musical",
-"ts": 1794979448,
+"ts": 1796192966,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/der-muenchner-live-tour-2027/": {
@@ -14102,7 +14318,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Nacht der Musicals",
-"ts": 1794979448,
+"ts": 1796192967,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/die-orchesterprobe-von-karl-valentin/": {
@@ -14111,7 +14327,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Orchesterprobe von Karl Valentin",
-"ts": 1794979449,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/die-paepstin-das-musical/": {
@@ -14120,7 +14336,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Päpstin – Das Musical",
-"ts": 1794979404,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/dignity/": {
@@ -14138,7 +14354,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "dIRE sTRATS A Tribute to the Legendary Dire Straits",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/disney-der-gloeckner-von-notre-dame/": {
@@ -14156,7 +14372,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Drei Haselnüsse für Aschenbrödel",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/eine-stimme-viele-saiten/": {
@@ -14165,7 +14381,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Eine Stimme – viele Saiten",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/franziska-wanninger/": {
@@ -14174,7 +14390,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Franziska Wanninger – Wenn du wen brauchst ruf mich nicht an",
-"ts": 1794979449,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/furzipups-der-knatterdrache/": {
@@ -14192,7 +14408,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gala-Nacht des deutschen Fußballs",
-"ts": 1794979445,
+"ts": 1796192964,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/gina-und-glinda-tour27/": {
@@ -14201,7 +14417,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gina & Glinda Tour ´27",
-"ts": 1794979447,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/ginas-christmas-comedy-show/": {
@@ -14228,7 +14444,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Günther Grauer 30 Jahre singender Wirt – Mein musikalisches Leben",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/hello-again/": {
@@ -14237,7 +14453,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Hello! Again?",
-"ts": 1794979447,
+"ts": 1796192965,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/helmut-schleich/": {
@@ -14246,7 +14462,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Helmut Schleich Live 2027",
-"ts": 1794979448,
+"ts": 1796192966,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/herzklopfen/": {
@@ -14255,7 +14471,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Herzklopfen",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/himmel-nochmal/": {
@@ -14273,7 +14489,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "HITS, FLIRTS & ANDERE UN-AN-NEHM-LICH-KEITEN!",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/hokus-pokus/": {
@@ -14282,7 +14498,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Hokus Pokus – die Zauberkunst im Fokus!",
-"ts": 1794979449,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/ich-liebe-das-leben/": {
@@ -14309,7 +14525,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Konzertante Aneignung – Eine musikalische Frechheit",
-"ts": 1794979448,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/lieb-mich-heiss-an-kalten-tagen/": {
@@ -14318,7 +14534,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lieb mich heiß an kalten Tagen",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/magic-maxl-zaubern-verboten/": {
@@ -14345,7 +14561,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mamma Mia!",
-"ts": 1794979449,
+"ts": 1796192933,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/martin-schmid-swingtime/": {
@@ -14354,7 +14570,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Martin Schmid: Swingtime",
-"ts": 1794979447,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/maskenball-der-tiere/": {
@@ -14363,7 +14579,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Maskenball der Tiere",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/mathias-landtwing-quartett/": {
@@ -14372,7 +14588,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mathias Landtwing Quartett",
-"ts": 1794979446,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/merry-jazzmas/": {
@@ -14381,7 +14597,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Merry Jazzmas!",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/merry-musical/": {
@@ -14390,7 +14606,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Merry Musical",
-"ts": 1794979442,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/midnight-cabaret/": {
@@ -14399,7 +14615,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Midnight Cabaret",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/mord-in-bayern/": {
@@ -14408,7 +14624,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "TRUE CRIME LIVE – MORD IN BAYERN",
-"ts": 1794979447,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/muencher-jazzsalon-art-blakey/": {
@@ -14417,7 +14633,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Münchner Jazzsalon – Art Blakey",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/muencher-jazzsalon-stan-getz/": {
@@ -14426,7 +14642,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Münchner Jazzsalon – Stan Getz",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/muenchner-jazzsalon-john-coltrane/": {
@@ -14453,7 +14669,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Notenlos – Dein Wunschmusical",
-"ts": 1794979447,
+"ts": 1796192966,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/oehle-jahre-wieder/": {
@@ -14462,7 +14678,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Oehl Adventskonzert „Oehle Jahre wieder“",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/oide-wiesn-buergerball/": {
@@ -14471,7 +14687,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Oide Wiesn Bürgerball",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/one-night-stand/": {
@@ -14480,7 +14696,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "One Night Stand",
-"ts": 1794979448,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/only-hits/": {
@@ -14489,7 +14705,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lisa Wahlandt & Band – Only Hits!",
-"ts": 1794979446,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/operation-schneeschmelze/": {
@@ -14507,7 +14723,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Oskar Maria Graf",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/pasion-de-baile/": {
@@ -14516,7 +14732,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Pasión de Baile",
-"ts": 1794979445,
+"ts": 1796192964,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/peter-alexander/": {
@@ -14534,7 +14750,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Rapunzel",
-"ts": 1794979448,
+"ts": 1796192966,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/riedel-singt-kaestner/": {
@@ -14543,7 +14759,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Riedel singt Kästner",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/rock-the-ballet/": {
@@ -14579,7 +14795,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sisters in Crime",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/sky-du-mont/": {
@@ -14597,7 +14813,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Solaire and its Fusion Project",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/songs-and-stories-live/": {
@@ -14606,7 +14822,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "SONGS & STORIES LIVE – DIE GRÖSSTEN HITS UND IHRE GESCHICHTE",
-"ts": 1794979447,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/sophie-wegener-encontros-e-despedidas/": {
@@ -14615,7 +14831,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sophie Wegener – Encontros e despedidas",
-"ts": 1794979446,
+"ts": 1796192965,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/strings-on-fire/": {
@@ -14624,7 +14840,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Strings on Fire",
-"ts": 1794979449,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/the-cat-stevens-tribute/": {
@@ -14633,7 +14849,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Cat Stevens Tribute",
-"ts": 1794979447,
+"ts": 1796192966,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/the-greatest-show-2027/": {
@@ -14642,7 +14858,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "This is the Greatest Show! 2027",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/the-leading-ladies/": {
@@ -14687,7 +14903,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "TRIO SFERA „Verschwiegene Lieder“",
-"ts": 1794979452,
+"ts": 1796192967,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/variete-burlesque-2027/": {
@@ -14705,7 +14921,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Varieté Burlesque",
-"ts": 1794979444,
+"ts": 1796192964,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/vickys-shit-show/": {
@@ -14788,6 +15004,33 @@
 "ts": 1793548367,
 "venue": null
 },
+"https://www.eatutzing.de/veranstaltung/2-kammerkonzert-des-symphonieorchesters-des-br-10/": {
+"address": null,
+"cost": "125,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "2. Kammerkonzert des Symphonieorchesters des BR - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": null
+},
+"https://www.eatutzing.de/veranstaltung/alles-wird-gut/": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Alles wird gut - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": null
+},
+"https://www.eatutzing.de/veranstaltung/christine-eixenberger-volle-kontrolle/": {
+"address": "Schlossstraße 2+4, 82327 Tutzing",
+"cost": "25 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Volle Kontrolle - Christine Eixenberger - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": "Kontakt"
+},
 "https://www.eatutzing.de/veranstaltung/demokratie-im-kindergarten-2/": {
 "address": null,
 "cost": null,
@@ -14849,6 +15092,24 @@
 "ts": 1795757492,
 "venue": null
 },
+"https://www.eatutzing.de/veranstaltung/film-des-monats-la-bola-negra/": {
+"address": "Wittelsbacherstraße 10, 82319 Starnberg",
+"cost": "11,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Film des Monats – La Bola Negra - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": "Kontakt"
+},
+"https://www.eatutzing.de/veranstaltung/generation-krise-generation-zukunft-2/": {
+"address": null,
+"cost": "50,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Generation Krise? Generation Zukunft! - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": null
+},
 "https://www.eatutzing.de/veranstaltung/generationengespraeche-was-und-verbindet/": {
 "address": "Schlossstraße 2+4, 82327 Tutzing",
 "cost": "kostenlos",
@@ -14856,6 +15117,24 @@
 "lng": null,
 "pagetitle": "Generationengespräche - Was uns verbindet - Evangelische Akademie Tutzing",
 "ts": 1796107334,
+"venue": "Kontakt"
+},
+"https://www.eatutzing.de/veranstaltung/gestaltwandel-des-antisemitismus/": {
+"address": "Schlossstraße 2+4, 82327 Tutzing",
+"cost": "35,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Gestaltwandel des Antisemitismus - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": "Kontakt"
+},
+"https://www.eatutzing.de/veranstaltung/hannah-arendt-martin-heidegger-die-geschichte-einer-philosophischen-liebe/": {
+"address": "Schlossstraße 2+4, 82327 Tutzing",
+"cost": "80,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Hannah Arendt & Martin Heidegger: Die Geschichte einer (philosophischen) Liebe - Evangelische Akademie Tutzing",
+"ts": 1796192929,
 "venue": "Kontakt"
 },
 "https://www.eatutzing.de/veranstaltung/herbsttagung-des-politischen-clubs-2/": {
@@ -14908,6 +15187,15 @@
 "pagetitle": "Muslimische Teilhabe in der Kommune - Evangelische Akademie Tutzing",
 "ts": 1794808233,
 "venue": null
+},
+"https://www.eatutzing.de/veranstaltung/provenienzforschung-staerken/": {
+"address": "Schlossstraße 2+4, 82327 Tutzing",
+"cost": "85,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Provenienzforschung stärken! - Evangelische Akademie Tutzing",
+"ts": 1796192929,
+"venue": "Kontakt"
 },
 "https://www.eatutzing.de/veranstaltung/psychologie-trifft-politik-zugehoerigkeit/": {
 "address": null,
@@ -15033,6 +15321,15 @@
 "pagetitle": "Vortrag über Online-Banking - Kreisstadt Erding",
 "ts": 1794202098,
 "venue": "Haus der Begegnung"
+},
+"https://www.erding.de/veranstaltungen-detail/weihnachtlich-dekoriertes-museum": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Weihnachtlich dekoriertes Museum - Kreisstadt Erding",
+"ts": 1796192948,
+"venue": "Museum Franz Xaver Stahl"
 },
 "https://www.feierwerk.de/konzert-kulturprogramm/detail/02-12-2026_lynnic-und-itsarius": {
 "address": null,
@@ -15249,7 +15546,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979461,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/0d350f4c-44bf-4664-96be-e12910c98552": {
@@ -15258,7 +15555,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/0d7747ac-8ac0-402e-acce-f65b74d265fb": {
@@ -15267,7 +15564,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/13a3d74a-492e-49c2-a059-0ae15bcf0146": {
@@ -15303,7 +15600,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/1dc28d87-e993-4cab-9c75-d25e38529c06": {
@@ -15312,7 +15609,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/280532d7-f439-4cd6-90fd-e728a310e9d1": {
@@ -15330,7 +15627,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/2e9f90a2-61c6-4854-a8e2-41186578f385": {
@@ -15366,7 +15663,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979460,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/369736db-ba0d-4753-907c-af7bbcebdd91": {
@@ -15375,7 +15672,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/37201b56-23eb-44da-9155-44d768cb8333": {
@@ -15384,7 +15681,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/375aa3cd-d761-4fce-9800-37dca0fddd17": {
@@ -15420,7 +15717,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/4d16c8a5-c0a1-44e4-ae10-c94a6de2605f": {
@@ -15438,7 +15735,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979465,
+"ts": 1796192978,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/52d51806-4b4c-418c-a2d4-aa6c5a940b2b": {
@@ -15447,7 +15744,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/541907f5-08ce-4d90-a3d2-442ee5a91224": {
@@ -15456,7 +15753,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/556369e6-ed84-43b9-a6f0-abb4f240a507": {
@@ -15465,7 +15762,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/59232f06-a05e-480e-bb6f-b6e46b0f1828": {
@@ -15474,7 +15771,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979461,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/59391fa1-a617-4464-a7ce-431cf67bbc3c": {
@@ -15492,7 +15789,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/5aeb51d5-30cf-4758-a36a-091e7e51c84a": {
@@ -15501,7 +15798,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/5b8815b5-7ed7-4ec9-ac8e-27651922bb3c": {
@@ -15519,7 +15816,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979461,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/60dc6480-f23c-4ce2-914c-47b64a57eeb3": {
@@ -15537,7 +15834,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/64a6acab-bab0-4f6d-8a51-649013613b31": {
@@ -15564,7 +15861,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/69d9051a-6cee-4229-a069-ea42baed2161": {
@@ -15582,7 +15879,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/7906eb3a-ebd1-49f7-9349-0637f81ca287": {
@@ -15609,7 +15906,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/843bb197-3f47-4235-96c8-bc34043006a6": {
@@ -15618,7 +15915,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/84b6b72a-84d3-46e2-9aca-d9afc9e8d198": {
@@ -15663,7 +15960,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/945bd492-7aa2-4b69-830d-1b9a77f6ee17": {
@@ -15672,7 +15969,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/954e83ce-6dad-45c3-846c-ab248ac10295": {
@@ -15690,7 +15987,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979465,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/9c08a347-7884-45a2-bea3-c31d2b9f8cbe": {
@@ -15708,7 +16005,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/9e38234d-5d47-4b05-a5c7-869ac0e27f0a": {
@@ -15735,16 +16032,16 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979461,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/adc8cdf2-f19f-4c63-8536-c04acd3496b4": {
 "address": "Fraunhoferstr. 9, 80469 München",
-"cost": null,
+"cost": "kostenlos",
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/b1f34fe4-64ee-4749-aa6a-67b090a3bede": {
@@ -15753,7 +16050,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979461,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/b435edc3-e4aa-4335-aad4-19be17ebffe9": {
@@ -15771,7 +16068,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/b905b0f3-01ca-48ca-b61b-08ea4482e20b": {
@@ -15789,7 +16086,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979465,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/ba265611-b7c5-436a-9faf-4187b4902ac7": {
@@ -15834,7 +16131,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/bef36a99-c44e-43c2-83d9-595da77168ef": {
@@ -15879,7 +16176,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/cbaf3062-a8a6-4dcb-b916-c63c8d0ad6b1": {
@@ -15942,7 +16239,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/de0809b6-8079-4b31-9655-52b31d8f471d": {
@@ -15951,7 +16248,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/e09f29f8-016c-4959-98be-524f992ce775": {
@@ -16014,7 +16311,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979464,
+"ts": 1796192977,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/f0933b3e-d1d3-4cdc-9fcb-ba600d18bba7": {
@@ -16023,7 +16320,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192976,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/f1af8291-7f55-4724-b4da-ec990806047f": {
@@ -16059,7 +16356,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979463,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/fab2ef9d-8948-4d1f-ba47-efb3005cd2da": {
@@ -16068,7 +16365,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979465,
+"ts": 1796192978,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/fbb7e447-4e79-43db-8ff1-b86e3faa01fe": {
@@ -16095,7 +16392,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1794979462,
+"ts": 1796192975,
 "venue": null
 },
 "https://www.gasteig.de/festivals/14-chinesisches-filmfest-muenchen/": {
@@ -16341,7 +16638,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Diane Severin Nguyen. Powerless",
-"ts": 1794979404,
+"ts": 1796192933,
 "venue": null
 },
 "https://www.hausderkunst.de/en/eintauchen/steina-playback": {
@@ -17135,7 +17432,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gerhard Polt",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/1000016/gerhard-polt.html": {
@@ -17162,7 +17459,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Heilige Nacht – Ludwig Thoma",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/2216/a-weihnachtsgschicht.html": {
@@ -17171,7 +17468,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "A Weihnachtsgschicht",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/4218/helmut-schleich-–-live-2027.html": {
@@ -17180,7 +17477,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Helmut Schleich – Live 2027",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/4797/the-soul-queens-und-der-zacken-aus-der-krone.html": {
@@ -17189,7 +17486,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "THE SOUL QUEENS-UND DER ZACKEN AUS DER KRONE",
-"ts": 1794979459,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5171/mei-schee,-scho-wieda-weihnacht-n.html": {
@@ -17198,7 +17495,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mei schee, scho wieda Weihnacht'n",
-"ts": 1794979454,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5575/the-firebirds-burlesque-show-2027.html": {
@@ -17207,7 +17504,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Firebirds Burlesque Show 2027",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5576/the-firebirds-burlesque-show-2027.html": {
@@ -17216,7 +17513,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Firebirds Burlesque Show 2027",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5577/the-firebirds-burlesque-show-2027.html": {
@@ -17225,7 +17522,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Firebirds Burlesque Show 2027",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5582/gerhard-polt.html": {
@@ -17243,7 +17540,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gerhard Polt",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5633/wolfgang-krebs-–-bayern-liebt-dich.html": {
@@ -17270,7 +17567,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Eisi Gulp - Tagebuch eine Komikers II -Sturm und Drang",
-"ts": 1794979457,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5637/eisi-gulp-tagebuch-eine-komikers-ii-sturm-und-drang.html": {
@@ -17279,7 +17576,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Eisi Gulp - Tagebuch eine Komikers II -Sturm und Drang",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5647/carmen-geschöpf-der-leidenschaft.html": {
@@ -17288,7 +17585,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Carmen - Geschöpf der Leidenschaft",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5648/carmen-geschöpf-der-leidenschaft.html": {
@@ -17306,7 +17603,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die BR- Brettl-Spitzen – LIVE in Starbesetzung",
-"ts": 1794979454,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5651/italia-con-amore.html": {
@@ -17315,7 +17612,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Italia con Amore",
-"ts": 1794979454,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5652/italia-con-amore.html": {
@@ -17324,7 +17621,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Italia con Amore",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5655/susi-oder-so-–-kaiserin-von-österreich.html": {
@@ -17333,7 +17630,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Susi oder so – Kaiserin von Österreich",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5656/susi-oder-so-–-kaiserin-von-österreich.html": {
@@ -17342,7 +17639,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Susi oder so – Kaiserin von Österreich",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5658/willy-astor-„reimart-und-lachkunde“-prädikat-wortvoll.html": {
@@ -17351,7 +17648,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "WILLY ASTOR „Reimart und Lachkunde“ Prädikat Wortvoll",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5659/„und-sonntags-regnets-sowieso“-erich-kästner-und-edmund-nick.html": {
@@ -17360,7 +17657,16 @@
 "lat": null,
 "lng": null,
 "pagetitle": "„und Sonntags regnets sowieso“ Erich Kästner und Edmund Nick",
-"ts": 1794979457,
+"ts": 1796192971,
+"venue": null
+},
+"https://www.komoedie-muenchen.de/spielplan-tickets/5661/50s-show.html": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "50s Show",
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5662/carmen-geschöpf-der-leidenschaft.html": {
@@ -17378,7 +17684,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "50s Show",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5669/mensch-otto-live.html": {
@@ -17441,7 +17747,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979454,
+"ts": 1796192967,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5690/und-es-gibt-ihn-doch.html": {
@@ -17450,7 +17756,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979454,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5691/und-es-gibt-ihn-doch.html": {
@@ -17459,7 +17765,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979454,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5692/und-es-gibt-ihn-doch.html": {
@@ -17468,7 +17774,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979454,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5693/und-es-gibt-ihn-doch.html": {
@@ -17477,7 +17783,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5694/und-es-gibt-ihn-doch.html": {
@@ -17486,7 +17792,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5695/und-es-gibt-ihn-doch.html": {
@@ -17495,7 +17801,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5696/und-es-gibt-ihn-doch.html": {
@@ -17504,7 +17810,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192969,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5697/und-es-gibt-ihn-doch.html": {
@@ -17513,7 +17819,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5698/und-es-gibt-ihn-doch.html": {
@@ -17522,7 +17828,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5699/und-es-gibt-ihn-doch.html": {
@@ -17531,7 +17837,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5700/und-es-gibt-ihn-doch.html": {
@@ -17540,7 +17846,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5701/und-es-gibt-ihn-doch.html": {
@@ -17549,7 +17855,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5702/und-es-gibt-ihn-doch.html": {
@@ -17558,7 +17864,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5703/und-es-gibt-ihn-doch.html": {
@@ -17567,7 +17873,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5704/und-es-gibt-ihn-doch.html": {
@@ -17576,7 +17882,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5705/und-es-gibt-ihn-doch.html": {
@@ -17585,7 +17891,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5706/und-es-gibt-ihn-doch.html": {
@@ -17594,7 +17900,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5707/und-es-gibt-ihn-doch.html": {
@@ -17603,7 +17909,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5708/und-es-gibt-ihn-doch.html": {
@@ -17612,7 +17918,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5709/und-es-gibt-ihn-doch.html": {
@@ -17621,7 +17927,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5710/und-es-gibt-ihn-doch.html": {
@@ -17630,7 +17936,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5711/und-es-gibt-ihn-doch.html": {
@@ -17639,7 +17945,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5712/und-es-gibt-ihn-doch.html": {
@@ -17648,7 +17954,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5713/und-es-gibt-ihn-doch.html": {
@@ -17657,7 +17963,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5763/der-boandlkramerkongress-brandner-kaspar-teil-3.html": {
@@ -17801,7 +18107,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stille Nacht im Amtsgericht",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5779/stille-nacht-im-amtsgericht.html": {
@@ -17810,7 +18116,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stille Nacht im Amtsgericht",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5780/stille-nacht-im-amtsgericht.html": {
@@ -17819,7 +18125,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stille Nacht im Amtsgericht",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5783/kur-royal.html": {
@@ -17828,7 +18134,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5784/kur-royal.html": {
@@ -17837,7 +18143,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5785/kur-royal.html": {
@@ -17846,7 +18152,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5786/kur-royal.html": {
@@ -17855,7 +18161,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5787/kur-royal.html": {
@@ -17864,7 +18170,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5788/kur-royal.html": {
@@ -17873,7 +18179,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5789/kur-royal.html": {
@@ -17882,7 +18188,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5790/kur-royal.html": {
@@ -17891,7 +18197,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5791/kur-royal.html": {
@@ -17900,7 +18206,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979456,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5792/kur-royal.html": {
@@ -17909,7 +18215,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5793/kur-royal.html": {
@@ -17918,7 +18224,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5794/kur-royal.html": {
@@ -17927,7 +18233,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5795/kur-royal.html": {
@@ -17936,7 +18242,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5796/kur-royal.html": {
@@ -17945,7 +18251,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5797/kur-royal.html": {
@@ -17954,7 +18260,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5798/kur-royal.html": {
@@ -17963,7 +18269,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5799/kur-royal.html": {
@@ -17972,7 +18278,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5800/kur-royal.html": {
@@ -17981,7 +18287,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979456,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5801/kur-royal.html": {
@@ -17990,7 +18296,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5802/kur-royal.html": {
@@ -17999,7 +18305,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5803/kur-royal.html": {
@@ -18008,7 +18314,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5804/1h22-vor-dem-ende.html": {
@@ -18017,7 +18323,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5805/1h22-vor-dem-ende.html": {
@@ -18026,7 +18332,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5806/1h22-vor-dem-ende.html": {
@@ -18035,7 +18341,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5807/1h22-vor-dem-ende.html": {
@@ -18044,7 +18350,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5808/1h22-vor-dem-ende.html": {
@@ -18053,7 +18359,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5809/1h22-vor-dem-ende.html": {
@@ -18062,7 +18368,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5810/1h22-vor-dem-ende.html": {
@@ -18071,7 +18377,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5811/1h22-vor-dem-ende.html": {
@@ -18080,7 +18386,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5812/1h22-vor-dem-ende.html": {
@@ -18089,7 +18395,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5813/1h22-vor-dem-ende.html": {
@@ -18098,7 +18404,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5814/1h22-vor-dem-ende.html": {
@@ -18107,7 +18413,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5815/1h22-vor-dem-ende.html": {
@@ -18116,7 +18422,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5816/1h22-vor-dem-ende.html": {
@@ -18125,7 +18431,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5817/1h22-vor-dem-ende.html": {
@@ -18134,7 +18440,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5818/1h22-vor-dem-ende.html": {
@@ -18143,7 +18449,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5819/1h22-vor-dem-ende.html": {
@@ -18152,7 +18458,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5820/1h22-vor-dem-ende.html": {
@@ -18161,7 +18467,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5821/1h22-vor-dem-ende.html": {
@@ -18170,7 +18476,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5822/1h22-vor-dem-ende.html": {
@@ -18179,7 +18485,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5823/1h22-vor-dem-ende.html": {
@@ -18188,7 +18494,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5824/1h22-vor-dem-ende.html": {
@@ -18197,7 +18503,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5825/1h22-vor-dem-ende.html": {
@@ -18206,7 +18512,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5826/1h22-vor-dem-ende.html": {
@@ -18215,7 +18521,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192973,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5827/1h22-vor-dem-ende.html": {
@@ -18224,7 +18530,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5828/1h22-vor-dem-ende.html": {
@@ -18233,7 +18539,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5829/1h22-vor-dem-ende.html": {
@@ -18242,7 +18548,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5830/1h22-vor-dem-ende.html": {
@@ -18251,7 +18557,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5831/1h22-vor-dem-ende.html": {
@@ -18260,7 +18566,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5832/1h22-vor-dem-ende.html": {
@@ -18269,7 +18575,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5833/1h22-vor-dem-ende.html": {
@@ -18287,7 +18593,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5835/1h22-vor-dem-ende.html": {
@@ -18296,7 +18602,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5836/1h22-vor-dem-ende.html": {
@@ -18305,7 +18611,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979459,
+"ts": 1796192974,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5875/und-es-gibt-ihn-doch.html": {
@@ -18314,7 +18620,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5876/und-es-gibt-ihn-doch.html": {
@@ -18323,7 +18629,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5877/und-es-gibt-ihn-doch.html": {
@@ -18332,7 +18638,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5879/und-es-gibt-ihn-doch.html": {
@@ -18341,7 +18647,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Und es gibt Ihn doch",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5881/stille-nacht-im-amtsgericht.html": {
@@ -18350,7 +18656,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stille Nacht im Amtsgericht",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5882/stille-nacht-im-amtsgericht.html": {
@@ -18359,7 +18665,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stille Nacht im Amtsgericht",
-"ts": 1794979455,
+"ts": 1796192970,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5884/kur-royal.html": {
@@ -18368,7 +18674,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5885/kur-royal.html": {
@@ -18377,7 +18683,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5886/kur-royal.html": {
@@ -18386,7 +18692,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5887/kur-royal.html": {
@@ -18395,7 +18701,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5888/kur-royal.html": {
@@ -18404,7 +18710,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5889/kur-royal.html": {
@@ -18413,7 +18719,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5890/kur-royal.html": {
@@ -18422,7 +18728,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5891/kur-royal.html": {
@@ -18431,7 +18737,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5892/kur-royal.html": {
@@ -18440,7 +18746,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5893/kur-royal.html": {
@@ -18449,7 +18755,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979457,
+"ts": 1796192971,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5894/kur-royal.html": {
@@ -18458,7 +18764,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979457,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5895/kur-royal.html": {
@@ -18467,7 +18773,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5896/kur-royal.html": {
@@ -18476,7 +18782,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5897/kur-royal.html": {
@@ -18485,7 +18791,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5898/kur-royal.html": {
@@ -18494,7 +18800,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kur-Royal",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5899/kur-royal.html": {
@@ -18503,7 +18809,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KUR-ROYAL",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.komoedie-muenchen.de/spielplan-tickets/5921/1h22-vor-dem-ende.html": {
@@ -18512,7 +18818,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1h22 vor dem Ende",
-"ts": 1794979458,
+"ts": 1796192972,
 "venue": null
 },
 "https://www.konfuzius-muenchen.de/kunstkultur/veranstaltungen/details-veranstaltungen?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bday%5D=11&tx_news_pi1%5Bmonth%5D=12&tx_news_pi1%5Bnews%5D=935&tx_news_pi1%5Byear%5D=2026&cHash=aede1fcf60d99368c5d5e0d97ba05d2e": {
@@ -20062,6 +20368,15 @@
 "ts": 1793548407,
 "venue": null
 },
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/ein-immunsystem-ohne-antikoerper-wie-pflanzen-sich-gegen-krankheiten-wehren-c19da9ca.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796192933,
+"venue": null
+},
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/eine-deutsche-im-ukraine-krieg-fronttagebuch-savita-diana-wagners-479c6f63.html": {
 "address": null,
 "cost": null,
@@ -20380,6 +20695,15 @@
 "pagetitle": "Lyrik Kabinett: Pferd und Lerche – Ein Abend mit Michael Hofmann",
 "ts": 1795238220,
 "venue": "Lyrik Kabinett Amalienstr. 83a 80799, München"
+},
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/lyrik-kabinett-poetry-in-motion-b63ee492.html": {
+"address": "Lyrik-Bibliothek Amalienstraße 83a, 80799 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Lyrik Kabinett: Poetry in Motion",
+"ts": 1796192933,
+"venue": null
 },
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/lyrik-kabinett-und-ich-werde-dein-redewender-7f6fb15f.html": {
 "address": "Lyrik-Bibliothek Amalienstraße 83a, 80799 München",
@@ -20823,6 +21147,15 @@
 "ts": 1793548407,
 "venue": "Veranstaltungsraum"
 },
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/volksmusik-als-inspiration-in-werken-von-bela-bartok-und-igor-strawinsky-56015473.html": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1796192933,
+"venue": null
+},
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/vom-nachhaltigkeitswissen-zur-handlungspraxis-018a2346.html": {
 "address": null,
 "cost": null,
@@ -20856,6 +21189,15 @@
 "pagetitle": "Wald im Klimawandel – ein Spaziergang im Englischen Garten",
 "ts": 1794374509,
 "venue": "Englischer Garten – MilchHäusl Veterinärstraße, Im Englischen Garten 14 80539 München"
+},
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/wann-ist-110-1fe93770.html": {
+"address": "Hörsaal Mathematisches Institut Theresienstraße 39, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Wann ist 1+1=0 ?",
+"ts": 1796192933,
+"venue": null
 },
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/was-osmanen-wissen-sollten-wie-veraenderte-sich-hoehere-bildung-1c8586bb.html": {
 "address": null,
@@ -21110,6 +21452,15 @@
 "ts": 1793548615,
 "venue": "Scalable Capital"
 },
+"https://www.meetup.com/aws-munich/events/317603665/": {
+"address": "Streitfeldstraße 25, 81673 München-Berg am Laim, Germany, München, BY, München",
+"cost": "150.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "AWS UG Munich - re:Invent re:Cap 2026, Mon, Dec 14, 2026, 6:00 PM",
+"ts": 1796192936,
+"venue": "adesso SE"
+},
 "https://www.meetup.com/culturemadness/events/316336842/": {
 "address": "Thalkirchen, München, München",
 "cost": "150.00 €",
@@ -21117,6 +21468,15 @@
 "lng": null,
 "pagetitle": "Isar - Walk and talk - 🍂 Autumn 🍁Edition, Sun, Nov 22, 2026, 12:00 PM",
 "ts": 1794460959,
+"venue": "U-Bahn Station"
+},
+"https://www.meetup.com/culturemadness/events/317128935/": {
+"address": "Thalkirchen, München, München",
+"cost": "150.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Isar - Walk and talk - ❄️ WINTER ❄️ Edition, Sat, Dec 5, 2026, 12:00 PM",
+"ts": 1796192936,
 "venue": "U-Bahn Station"
 },
 "https://www.meetup.com/deutsch-japanischer-stammtisch/events/317032870/": {
@@ -21321,6 +21681,15 @@
 "lng": null,
 "pagetitle": "Language Club international, Wed, Nov 11, 2026, 7:00 PM",
 "ts": 1794374512,
+"venue": "Scholars Lounge"
+},
+"https://www.meetup.com/language-club-socialising-international/events/317399807/": {
+"address": "Hochbrüchenstrasse. 3, Munich, Munich",
+"cost": "2 - 4 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Language Club international, Wed, Dec 2, 2026, 7:00 PM",
+"ts": 1796192936,
 "venue": "Scholars Lounge"
 },
 "https://www.meetup.com/language-club-socialising-international/events/317412054/": {
@@ -21581,6 +21950,15 @@
 "ts": 1795671330,
 "venue": "Café Le Hygge"
 },
+"https://www.meetup.com/themunichconnection/events/317413795/": {
+"address": "Ehrengutstraße 6, München, München",
+"cost": "10 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Every Thursday After-Work Socializing | Meet New People, Make New Connections, Thu, Dec 3, 2026, 7:00 PM",
+"ts": 1796192936,
+"venue": "Café Le Hygge"
+},
 "https://www.meetup.com/x-comedy-english-stand-up-comedy-shows/events/317102571/": {
 "address": "Baaderstraße 1, 80469,, München, München",
 "cost": "150.00 €",
@@ -21614,7 +21992,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der fünfte Schritt",
-"ts": 1794979421,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.metropoltheater.com/spielplan/stueck-details/der-sammler-der-augenblicke-21/": {
@@ -21659,7 +22037,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Michael Kohlhaas",
-"ts": 1794979421,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.metropoltheater.com/spielplan/stueck-details/post-von-karlheinz-676/": {
@@ -21668,7 +22046,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Post von Karlheinz",
-"ts": 1794979421,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.metropoltheater.com/spielplan/stueck-details/putsch-834/": {
@@ -21686,7 +22064,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "RAUSCH (Druk)",
-"ts": 1794979421,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.mpg.de/events/46308/9023208": {
@@ -21963,6 +22341,15 @@
 "ts": 1794808274,
 "venue": "Feierwerk"
 },
+"https://www.muenchenticket.de/event/tempel-festival-39069/": {
+"address": "Hansastraße 39, 81373 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Tickets für Tempel Festival am 23.01.2027",
+"ts": 1796192936,
+"venue": "Feierwerk"
+},
 "https://www.muenchenticket.de/event/weihnachtskonzert-der-regensburger-domspatzen-39107/": {
 "address": "Prinzregentenplatz 12, 81675 München",
 "cost": null,
@@ -22066,6 +22453,15 @@
 "ts": 1796107342,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/32924-sauhund?activity=55722": {
+"address": null,
+"cost": "Ab 18 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Sauhund - Programm - Kammerspiele",
+"ts": 1796192935,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/42815-wallenstein?activity=53858": {
 "address": null,
 "cost": "30-80 €",
@@ -22125,7 +22521,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Wachse oder weiche - Programm - Kammerspiele",
-"ts": 1794808249,
+"ts": 1796192934,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/42849-wachse-oder-weiche?activity=52613": {
@@ -22267,6 +22663,15 @@
 "ts": 1795671322,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/42864-fraulein-else?activity=55719": {
+"address": null,
+"cost": "Ab 18 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Fräulein Else - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/42866-enjoy-schatz": {
 "address": null,
 "cost": "30 €",
@@ -22274,6 +22679,15 @@
 "lng": null,
 "pagetitle": "Enjoy Schatz - Programm - Kammerspiele",
 "ts": 1795671322,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/42866-enjoy-schatz?activity=55715": {
+"address": null,
+"cost": "30 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Enjoy Schatz - Programm - Kammerspiele",
+"ts": 1796192934,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/42871-mein-kleines-prachttier": {
@@ -22363,6 +22777,15 @@
 "ts": 1794808248,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/50067-das-ereignis?activity=55650": {
+"address": null,
+"cost": "12 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Das Ereignis - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/51507-danton": {
 "address": null,
 "cost": "15 €",
@@ -22405,6 +22828,15 @@
 "lng": null,
 "pagetitle": "Danton - Programm - Kammerspiele",
 "ts": 1796107342,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51507-danton?activity=55710": {
+"address": null,
+"cost": "15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Danton - Programm - Kammerspiele",
+"ts": 1796192934,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/51633-indien": {
@@ -22450,6 +22882,42 @@
 "lng": null,
 "pagetitle": "(Münchner) Verkehr - Programm - Kammerspiele",
 "ts": 1795671322,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51761-munchner-verkehr?activity=55696": {
+"address": null,
+"cost": "36 €",
+"lat": null,
+"lng": null,
+"pagetitle": "(Münchner) Verkehr - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51761-munchner-verkehr?activity=55697": {
+"address": null,
+"cost": "36 €",
+"lat": null,
+"lng": null,
+"pagetitle": "(Münchner) Verkehr - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51761-munchner-verkehr?activity=55698": {
+"address": null,
+"cost": "36 €",
+"lat": null,
+"lng": null,
+"pagetitle": "(Münchner) Verkehr - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51761-munchner-verkehr?activity=55699": {
+"address": null,
+"cost": "36 €",
+"lat": null,
+"lng": null,
+"pagetitle": "(Münchner) Verkehr - Programm - Kammerspiele",
+"ts": 1796192934,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-gott": {
@@ -22506,6 +22974,24 @@
 "ts": 1796107343,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-gott?activity=52291": {
+"address": null,
+"cost": "15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Jugend ohne Gott - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-gott?activity=52292": {
+"address": null,
+"cost": "15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Jugend ohne Gott - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-gott?activity=53633": {
 "address": null,
 "cost": "15 €",
@@ -22521,6 +23007,15 @@
 "lng": null,
 "pagetitle": "Jugend ohne Gott - Programm - Kammerspiele",
 "ts": 1796107344,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51771-jugend-ohne-gott?activity=55720": {
+"address": null,
+"cost": "15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Jugend ohne Gott - Programm - Kammerspiele",
+"ts": 1796192935,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/51812-schubert-in-paradise": {
@@ -22555,6 +23050,24 @@
 "lng": null,
 "pagetitle": "Schubert in Paradise - Programm - Kammerspiele",
 "ts": 1794808248,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51812-schubert-in-paradise?activity=55717": {
+"address": null,
+"cost": "15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Schubert in Paradise - Programm - Kammerspiele",
+"ts": 1796192935,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51812-schubert-in-paradise?activity=55718": {
+"address": null,
+"cost": "15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Schubert in Paradise - Programm - Kammerspiele",
+"ts": 1796192935,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/51824-the-truest-true-crime": {
@@ -22602,6 +23115,24 @@
 "ts": 1796107344,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/51824-the-truest-true-crime?activity=52278": {
+"address": null,
+"cost": "Ab 12 €",
+"lat": null,
+"lng": null,
+"pagetitle": "The truest True Crime - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51824-the-truest-true-crime?activity=52279": {
+"address": null,
+"cost": "Ab 12 €",
+"lat": null,
+"lng": null,
+"pagetitle": "The truest True Crime - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/51824-the-truest-true-crime?activity=54637": {
 "address": null,
 "cost": "Ab 12 €",
@@ -22626,6 +23157,33 @@
 "lng": null,
 "pagetitle": "Die Rosenkriege - Programm - Kammerspiele",
 "ts": 1796107345,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51854-die-rosenkriege?activity=52319": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Die Rosenkriege - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51854-die-rosenkriege?activity=52320": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Die Rosenkriege - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/51854-die-rosenkriege?activity=55721": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Die Rosenkriege - Programm - Kammerspiele",
+"ts": 1796192935,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/51864-anarchie-in-bayern": {
@@ -22715,7 +23273,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "George Gershwin - Programm - Kammerspiele",
-"ts": 1794808250,
+"ts": 1796192935,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/52776-george-gershwin?activity=52779": {
@@ -22882,6 +23440,15 @@
 "ts": 1796107343,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/55-jeeps?activity=55707": {
+"address": null,
+"cost": "Ab 18 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Jeeps - Programm - Kammerspiele",
+"ts": 1796192934,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/55006-michel-friedman-spricht-mit-melanie-amann?activity=55009": {
 "address": null,
 "cost": "25 €",
@@ -23007,7 +23574,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sjaella & Fallwander: Each of us like you - Programm - Kammerspiele",
-"ts": 1794808250,
+"ts": 1796192934,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/55202-kammerschau": {
@@ -23072,6 +23639,15 @@
 "ts": 1795671322,
 "venue": null
 },
+"https://www.muenchner-kammerspiele.de/de/programm/55813-voodoo-jurgens-die-ansa-panier?activity=55816": {
+"address": null,
+"cost": "38 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Voodoo Jürgens & Die Ansa Panier - Programm - Kammerspiele",
+"ts": 1796192935,
+"venue": null
+},
 "https://www.muenchner-kammerspiele.de/de/programm/55826-hardcore-vanilla": {
 "address": null,
 "cost": "30 €",
@@ -23079,6 +23655,15 @@
 "lng": null,
 "pagetitle": "Hardcore Vanilla - Programm - Kammerspiele",
 "ts": 1795757494,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/55826-hardcore-vanilla?activity=55875": {
+"address": null,
+"cost": "30 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Hardcore Vanilla - Programm - Kammerspiele",
+"ts": 1796192934,
 "venue": null
 },
 "https://www.muenchner-kreis.de/veranstaltung/praxiswerkstatt-2026-mit-ki-erfolgreich-arbeiten-mitarbeitende-befaehigen-und-akzeptanz-schaffen-teil-3/": {
@@ -23114,7 +23699,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Alien Disko #7",
-"ts": 1794979415,
+"ts": 1796192948,
 "venue": "19:30 Uhr im Haus"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/am-meer-lag-muenchen-nie": {
@@ -23132,7 +23717,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Angela Aux",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/annette-dittert": {
@@ -23150,7 +23735,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Axel Hacke",
-"ts": 1794979418,
+"ts": 1796192948,
 "venue": "16:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/bananafishbones-0": {
@@ -23159,7 +23744,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Bananafishbones",
-"ts": 1794979419,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/best-poetry-slam": {
@@ -23168,7 +23753,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Best of Poetry Slam",
-"ts": 1794979418,
+"ts": 1796192948,
 "venue": "19:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/der-gute-mensch-von-sezuan": {
@@ -23186,7 +23771,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Dirk von Lowtzow",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/dominik-eulberg": {
@@ -23195,7 +23780,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Dominik Eulberg",
-"ts": 1794979415,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/ein-philharmonischer-spass": {
@@ -23213,7 +23798,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ein Stern ist aufgegangen",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "16:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/freddy-friends-2": {
@@ -23231,7 +23816,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Freddy & Friends #3",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/freddy-friends-4": {
@@ -23258,7 +23843,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Heinz Strunk",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/hotel-matze": {
@@ -23294,7 +23879,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mareike Fallwickl",
-"ts": 1794979415,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/memento-mori": {
@@ -23366,7 +23951,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Salon Sonnenberg #9",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/sensing-sites-dekoloniale-gedaechtnissuche": {
@@ -23384,7 +23969,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Stefanie Sargnagel",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/u20-poetry-slam": {
@@ -23393,7 +23978,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "U20 Poetry Slam",
-"ts": 1794979412,
+"ts": 1796192948,
 "venue": "19:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/vandalisbin": {
@@ -23420,7 +24005,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Volksshow #28",
-"ts": 1794979416,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/volksshow-29": {
@@ -23438,7 +24023,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Volkstour",
-"ts": 1794979414,
+"ts": 1796192948,
 "venue": "16:00 Uhr Foyer"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/wenn-die-sprache-kippt-vom-wandel-der-kommunikation-oeffentlichkeit-politik-und": {
@@ -23456,7 +24041,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Appropriate (Was sich gehört)",
-"ts": 1794979414,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/catarina-oder-von-der-schoenheit-faschisten-zu-toeten": {
@@ -23465,7 +24050,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Catarina oder Von der Schönheit, Faschisten zu töten",
-"ts": 1794979412,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/der-aufhaltsame-aufstieg-des-arturo-ui": {
@@ -23483,7 +24068,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der blinde Passagier",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/der-brandner-kaspar-und-das-ewig-leben": {
@@ -23492,7 +24077,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der Brandner Kaspar und das ewig' Leben",
-"ts": 1794979414,
+"ts": 1796192948,
 "venue": "Münchner Volkstheater"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/der-zauberer-von-oz": {
@@ -23501,7 +24086,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der Zauberer von Oz",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/die-geierwally": {
@@ -23510,7 +24095,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "DIE GEIERWALLY",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/die-nashoerner": {
@@ -23528,7 +24113,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Räuber – Erstes internationales Schlachthoftheater",
-"ts": 1794979417,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/don-karlos": {
@@ -23537,7 +24122,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Don Karlos",
-"ts": 1794979418,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/echtzeitalter": {
@@ -23546,7 +24131,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Echtzeitalter",
-"ts": 1794979416,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/ein-volksfeind": {
@@ -23555,7 +24140,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ein Volksfeind",
-"ts": 1794979412,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/elektra-750-ps-vergangenheitsueberwaeltigung": {
@@ -23573,7 +24158,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Felix Krull",
-"ts": 1794979412,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/fischer-fritz": {
@@ -23582,7 +24167,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Fischer Fritz",
-"ts": 1794979412,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 3"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/glaube-liebe-roboter": {
@@ -23591,7 +24176,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Glaube Liebe Roboter",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/gym": {
@@ -23600,7 +24185,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gym",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 3"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/i-wanna-contact-living-das-gespenstische-von-canterville": {
@@ -23609,7 +24194,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "I WANNA CONTACT THE LIVING – Das Gespenstische von Canterville",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/im-wasser-sind-wir-schwerelos": {
@@ -23618,7 +24203,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Im Wasser sind wir schwerelos",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/koma": {
@@ -23645,7 +24230,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ludwig II.",
-"ts": 1794979420,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/momo": {
@@ -23672,7 +24257,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Philophobia",
-"ts": 1794979414,
+"ts": 1796192948,
 "venue": "19:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/tide": {
@@ -23699,7 +24284,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Was ihr wollt",
-"ts": 1794979418,
+"ts": 1796192948,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muffatwerk.de/de/events/16-horsepower-2027-04-20": {
@@ -23835,6 +24420,15 @@
 "lng": null,
 "pagetitle": "Blanco White · 05.03.2027 · Muffathalle – Muffatwerk",
 "ts": 1795671325,
+"venue": "Muffathalle"
+},
+"https://www.muffatwerk.de/de/events/boris-grebenshchikov-bg-2027-01-19": {
+"address": "Zellstraße 4, 81667 München",
+"cost": "65 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Boris Grebenshchikov BG+ · 19.01.2027 · Muffathalle – Muffatwerk",
+"ts": 1796192935,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/briada-schwestern-2026-12-15": {
@@ -24683,6 +25277,15 @@
 "ts": 1795671326,
 "venue": "Muffathalle"
 },
+"https://www.muffatwerk.de/de/events/og-lu-2027-02-09": {
+"address": "München",
+"cost": "30 €",
+"lat": null,
+"lng": null,
+"pagetitle": "OG LU · 09.02.2027 · Ampere (verlegt aus dem Nachtwerk) – Muffatwerk",
+"ts": 1796192935,
+"venue": "Ampere (verlegt aus dem Nachtwerk)"
+},
 "https://www.muffatwerk.de/de/events/olafur-arnalds-2027-05-07": {
 "address": "München",
 "cost": "47,25 €",
@@ -24745,6 +25348,15 @@
 "pagetitle": "Radio Gong Ü30 Party · 05.12.2026 · Muffatwerk All-Area",
 "ts": 1796107351,
 "venue": "Muffatwerk All-Area"
+},
+"https://www.muffatwerk.de/de/events/radio-gong-ue30-x-mas-special-2026-12-05": {
+"address": "Zellstraße 4, 81667 München",
+"cost": "10,90 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Ü30 – X-Mas-Special SINGLE BELLS · 05.12.2026 · Muffatwerk all area",
+"ts": 1796192935,
+"venue": "Muffatwerk all area"
 },
 "https://www.muffatwerk.de/de/events/raf-2027-05-04": {
 "address": "Zellstraße 4, 81667 München",
@@ -26870,7 +27482,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "How to Boost Your Startup’s Value with Patents",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": "gate – Garchinger Technologie- und Gründerzentrum GmbH"
 },
 "https://www.munich-startup.de/events/how-to-get-your-startup-ready-for-its-next-funding-round": {
@@ -26968,6 +27580,15 @@
 "lng": null,
 "ts": 1793548316,
 "venue": "Lio Office"
+},
+"https://www.munich-startup.de/events/mindmashs-ai-apero-munich-8": {
+"address": "RUMFORDSTRASSE 32, 80469 MÜNCHEN",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "MINDMASH’s AI APÉRO Munich #8",
+"ts": 1796192928,
+"venue": "Graf Rumford Bar & Galerie"
 },
 "https://www.munich-startup.de/events/mobility-experts-stammtisch-lunch": {
 "address": "Freddie-Mercury-Straße 5, 80797 München",
@@ -27308,12 +27929,12 @@
 "venue": "Online"
 },
 "https://www.munich-startup.de/events/tutorial-startup-valuation-value-creation-bewertung-verstehen-und-gezielt-steigern": {
-"address": "Atelierstraße 24, 81671 München",
+"address": null,
 "cost": null,
 "lat": null,
 "lng": null,
 "pagetitle": "Tutorial: Startup Valuation & Value Creation: Bewertung verstehen und gezielt steigern",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": "Online"
 },
 "https://www.munich-startup.de/events/tutorial-steuern-fuer-startups-welche-steuerrechtlichen-themen-sind-fuer-startups-wichtig-0427": {
@@ -27335,12 +27956,12 @@
 "venue": "Online"
 },
 "https://www.munich-startup.de/events/tutorial-us-reimbursement-strategy-getting-paid-after-fda": {
-"address": "Atelierstraße 24, 81671 München",
+"address": null,
 "cost": "kostenlos",
 "lat": null,
 "lng": null,
 "pagetitle": "English Tutorial: US Reimbursement Strategy – Getting Paid After FDA",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": "Online"
 },
 "https://www.munich-startup.de/events/tutorial-vom-startup-zum-wachstumsunternehmen-die-rolle-des-cfo-0527": {
@@ -27393,7 +28014,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Präsenz-Tutorial: Wie gehe ich während meines Pitches souverän mit Druck um?",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": "MTZ"
 },
 "https://www.munich-startup.de/events/tutorial-zu-viel-verraten-ip-recht-deines-startups-bei-auftritten-auf-veranstaltungen-und-bei-ndas-mit-corporates": {
@@ -27579,7 +28200,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1794979404,
+"ts": 1796192934,
 "venue": null
 },
 "https://www.museum-fuenf-kontinente.de/en/museum/service/presse/sonderausstellungen/out-of-place-kunst-geschichten-fluechtlingslager-welt": {
@@ -27679,6 +28300,15 @@
 "ts": 1795584603,
 "venue": null
 },
+"https://www.petrakellystiftung.de/de/afar/event/genz-proteste-frankreich-und-italien": {
+"address": "Schumannstraße 8, 10117 Berlin",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "| Petra-Kelly-Stiftung",
+"ts": 1796192933,
+"venue": "▶ Online-Veranstaltung"
+},
 "https://www.petrakellystiftung.de/de/afar/event/kino-europa-so-klingt-das-leben": {
 "address": "Schumannstraße 8, 10117 Berlin",
 "cost": "kostenlos",
@@ -27776,6 +28406,15 @@
 "lng": null,
 "pagetitle": "Eigenveranstaltung: Frauen verändern die Ukraine – Renommierte Auslandsreporterin Birgit Virnich berichtet über Ihre Einsätze im Kriegsgebiet - PresseClub-München",
 "ts": 1794808238,
+"venue": null
+},
+"https://www.presseclub-muenchen.de/veranstaltung-detail/eigenveranstaltung-kirche-in-zeiten-der-herausforderung-und-des-umbruchs-jahresendgespraech-mit-kardinal-reinhard-marx-2.html": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Eigenveranstaltung: Kirche in Zeiten der Herausforderung und des Umbruchs – Jahresendgespräch mit Kardinal Reinhard Marx - PresseClub-München",
+"ts": 1796192933,
 "venue": null
 },
 "https://www.presseclub-muenchen.de/veranstaltung-detail/eigenveranstaltung-kirche-in-zeiten-der-herausforderung-und-des-umbruchs-jahresendgespraech-mit-kardinal-reinhard-marx.html": {
@@ -28070,7 +28709,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Es war (k)ein Mal - Märchen Turbo 3000",
-"ts": 1794979423,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/family-time-familien-workshop": {
@@ -28079,7 +28718,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Family Time – Familien-Workshop",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/geister-lab": {
@@ -28097,7 +28736,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Irgendwas die ganze Zeit",
-"ts": 1794979423,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/krieg": {
@@ -28115,7 +28754,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "LABflix - Staffel 1: Irgendwas mit Glück",
-"ts": 1794979424,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/maedchen-lab": {
@@ -28160,7 +28799,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Schau Spiel LAB",
-"ts": 1794979423,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/zwergerl-lab": {
@@ -28169,7 +28808,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Zwergerl LAB Schauburg Labor",
-"ts": 1794979426,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/zwergerl-lab-sb": {
@@ -28178,7 +28817,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Zwergerl LAB Schauburg",
-"ts": 1794979426,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/angst-oder-hase": {
@@ -28187,7 +28826,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Angst oder Hase",
-"ts": 1794979425,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/community-music": {
@@ -28196,7 +28835,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Community Music",
-"ts": 1794979423,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/der-zauberer-von-oz": {
@@ -28205,7 +28844,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der Zauberer von Oz",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/die-asche-meines-vaters": {
@@ -28214,7 +28853,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Asche meines Vaters | Schauburg",
-"ts": 1794979424,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/die-kleine-hexe": {
@@ -28241,7 +28880,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Drunter & Drüber",
-"ts": 1794979421,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/fight-or-flight": {
@@ -28250,7 +28889,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Fight or Flight (AT)",
-"ts": 1794979426,
+"ts": 1796192952,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/glueck-im-doppelpack": {
@@ -28259,7 +28898,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Glück im Doppelpack",
-"ts": 1794979424,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/gute-wut": {
@@ -28268,7 +28907,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gute Wut | Schauburg",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/ich-will-aber": {
@@ -28277,7 +28916,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ich will aber",
-"ts": 1794979425,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/just-listen": {
@@ -28286,7 +28925,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Just listen | Schauburg",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/klang-spiel-platz": {
@@ -28304,7 +28943,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "La Le Luffft",
-"ts": 1794979423,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/magic-mic": {
@@ -28322,7 +28961,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mehrfachleben (AT) | Schauburg",
-"ts": 1794979425,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/meze-brotzeit": {
@@ -28331,7 +28970,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Meze Brotzeit",
-"ts": 1794979423,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/minga-music-talks": {
@@ -28340,7 +28979,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Minga Musik Talks",
-"ts": 1794979424,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/open-decks-dance": {
@@ -28349,7 +28988,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Open Decks & Dance",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/rund": {
@@ -28358,7 +28997,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Rund",
-"ts": 1794979426,
+"ts": 1796192952,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/schauburg-sagt-gute-nacht": {
@@ -28367,7 +29006,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Schauburg sagt gute Nacht",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/spiel-mit": {
@@ -28376,7 +29015,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spiel mit!",
-"ts": 1794979425,
+"ts": 1796192950,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/sprachcafe": {
@@ -28385,7 +29024,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sprachcafe",
-"ts": 1794979423,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/superposition": {
@@ -28403,7 +29042,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Timm Thaler | Schauburg",
-"ts": 1794979423,
+"ts": 1796192948,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/viva-wasser": {
@@ -28412,7 +29051,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Viva Wasser | Schauburg",
-"ts": 1794979424,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/workshop-haende-bewegung": {
@@ -28421,7 +29060,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Workshop Was unsere Hände in Bewegung bringen",
-"ts": 1794979424,
+"ts": 1796192949,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/zu-hause-ist-es-am-schoensten": {
@@ -28430,7 +29069,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Zu Hause ist es am schönsten,",
-"ts": 1794979425,
+"ts": 1796192951,
 "venue": null
 },
 "https://www.songkick.com/concerts/42461451-gregorian-at-kleine-olympiahalle?utm_medium=organic&utm_source=microformat": {
@@ -28733,6 +29372,15 @@
 "ts": 1793769395,
 "venue": "Club, Backstage"
 },
+"https://www.songkick.com/concerts/42917160-mighty-oaks-at-muffathalle?utm_medium=organic&utm_source=microformat": {
+"address": "Zellstr. 4, 81667 Munich",
+"cost": "43.45 €",
+"lat": 48.13321,
+"lng": 11.58971,
+"pagetitle": "Mighty Oaks and June Carousel at Muffathalle (07 Dec 2026)",
+"ts": 1796192936,
+"venue": "Muffathalle"
+},
 "https://www.songkick.com/concerts/42919589-fenzl-at-club-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
 "cost": "27.10 €",
@@ -28750,6 +29398,24 @@
 "pagetitle": "Future Palace at Werk, Backstage (19 Nov 2026)",
 "ts": 1794633198,
 "venue": "Werk, Backstage"
+},
+"https://www.songkick.com/concerts/42928270-selig-at-werk-backstage?utm_medium=organic&utm_source=microformat": {
+"address": "Reitknechtstrasse 6, 80639 Munich",
+"cost": "50.45 €",
+"lat": 48.14491,
+"lng": 11.52166,
+"pagetitle": "Selig at Werk, Backstage (07 Dec 2026)",
+"ts": 1796192936,
+"venue": "Werk, Backstage"
+},
+"https://www.songkick.com/concerts/42930935-martin-kohlstedt-at-alte-kongesshalle?utm_medium=organic&utm_source=microformat": {
+"address": "14 Am Bavariapark, 80339 Munich",
+"cost": "45.00 €",
+"lat": 48.1321,
+"lng": 11.54444,
+"pagetitle": "Martin Kohlstedt at Alte Kongesshalle (07 Dec 2026)",
+"ts": 1796192936,
+"venue": "Alte Kongesshalle"
 },
 "https://www.songkick.com/concerts/42935951-bulgarian-cartrader-at-ampere-muffatwerk?utm_medium=organic&utm_source=microformat": {
 "address": "Zellstr. 4, 81667 Munich",
@@ -29220,6 +29886,15 @@
 "ts": 1795238220,
 "venue": "Technikum"
 },
+"https://www.songkick.com/concerts/43104373-sace6-at-milla-liveclub?utm_medium=organic&utm_source=microformat": {
+"address": "Holzstraße 28, 80469 Munich",
+"cost": "31.65 €",
+"lat": 48.12887,
+"lng": 11.56794,
+"pagetitle": "sace6 at Milla Live-Club (07 Dec 2026)",
+"ts": 1796192936,
+"venue": "Milla Live-Club"
+},
 "https://www.songkick.com/concerts/43105714-afrob-at-muffathalle?utm_medium=organic&utm_source=microformat": {
 "address": "Zellstr. 4, 81667 Munich",
 "cost": "45.50 €",
@@ -29668,6 +30343,15 @@
 "ts": 1795843415,
 "venue": "Nachtwerk"
 },
+"https://www.songkick.com/concerts/43215271-philippe-jaroussky-at-prinzregententheater?utm_medium=organic&utm_source=microformat": {
+"address": "Prinzregentenplatz 12, 81675 Munich",
+"cost": null,
+"lat": 48.13901,
+"lng": 11.60557,
+"pagetitle": "Philippe Jaroussky and Ensemble Artaserse at Prinzregententheater (07 Dec 2026)",
+"ts": 1796192936,
+"venue": "Prinzregententheater"
+},
 "https://www.songkick.com/concerts/43216307-tayc-at-muffathalle?utm_medium=organic&utm_source=microformat": {
 "address": "Zellstr. 4, 81667 Munich",
 "cost": "69.90 – 86.40 €",
@@ -29676,6 +30360,15 @@
 "pagetitle": "Tayc at Muffathalle (24 Nov 2026)",
 "ts": 1795066135,
 "venue": "Muffathalle"
+},
+"https://www.songkick.com/concerts/43216323-gotts-street-park-at-ampere-muffatwerk?utm_medium=organic&utm_source=microformat": {
+"address": "Zellstr. 4, 81667 Munich",
+"cost": "41.05 €",
+"lat": 48.13279,
+"lng": 11.58904,
+"pagetitle": "Gotts Street Park at Ampere / Muffatwerk (07 Dec 2026)",
+"ts": 1796192936,
+"venue": "Ampere / Muffatwerk"
 },
 "https://www.songkick.com/concerts/43217038-alex-henry-foster-at-kranhalle-feierwerk?utm_medium=organic&utm_source=microformat": {
 "address": "Hansastr. 39, 81373 Munich",
@@ -30162,6 +30855,15 @@
 "pagetitle": "The Haunted Youth at Strom (16 Nov 2026)",
 "ts": 1794374511,
 "venue": "Strom"
+},
+"https://www.songkick.com/concerts/43287067-tannhauser-at-kleiner-saal-veranstaltungsforum-furstenfeld?utm_medium=organic&utm_source=microformat": {
+"address": "Fürstenfeld 12, 82256 Fürstenfeldbruck",
+"cost": "15.00 €",
+"lat": 48.17059,
+"lng": 11.24687,
+"pagetitle": "Tannhäuser at Kleiner Saal, Veranstaltungsforum Fürstenfeld (06 Dec 2026)",
+"ts": 1796192936,
+"venue": "Kleiner Saal, Veranstaltungsforum Fürstenfeld"
 },
 "https://www.songkick.com/concerts/43287847-benjamin-steer-at-technikum?utm_medium=organic&utm_source=microformat": {
 "address": "Speicherstraße 26, 81671 Munich",
@@ -31852,6 +32554,15 @@
 "ts": 1795412347,
 "venue": "Stammgelände München"
 },
+"https://www.tum.de/aktuelles/veranstaltungen/details/vortrag-barcelona-moderna-von-gaudi-bis-picasso": {
+"address": null,
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Vortrag: Barcelona moderna. Von Gaudí bis Picasso",
+"ts": 1796192933,
+"venue": "Instituto Cervantes, München"
+},
 "https://www.tum.de/aktuelles/veranstaltungen/details/vortrag-die-netzwerke-der-moderne-katalanische-kunst-in-europa": {
 "address": null,
 "cost": "kostenlos",
@@ -31869,6 +32580,15 @@
 "pagetitle": "Vortrag: Zukunft aktiv gestalten",
 "ts": 1795843413,
 "venue": "Stammgelände München"
+},
+"https://www.tum.de/aktuelles/veranstaltungen/details/webinar-fetales-herz-schnell-gelernt": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Webinar: Fetales Herz schnell gelernt",
+"ts": 1796192933,
+"venue": "Online"
 },
 "https://www.tum.de/aktuelles/veranstaltungen/details/webinare-zum-bewerben-und-arbeiten-im-ausland": {
 "address": null,
@@ -31905,6 +32625,15 @@
 "pagetitle": "Workshop: Quantencomputing in der Chemie",
 "ts": 1795498022,
 "venue": "Leibnitz-Rechenzentrum, Garching"
+},
+"https://www.tum.de/aktuelles/veranstaltungen/details/zwischen-muenchen-und-middle-east-natalie-amiri": {
+"address": "Arcisstr. 21, 80333 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Zwischen München und Middle East: Natalie Amiri",
+"ts": 1796192933,
+"venue": "Stammgelände München"
 },
 "https://www.unibw.de/home/veranstaltungen/zentrale-termine/abend-des-sports-1": {
 "address": null,
@@ -32331,6 +33060,15 @@
 "lng": null,
 "pagetitle": "Unterfahrt Stefanie Boltz Trio Programminfo",
 "ts": 1796107353,
+"venue": null
+},
+"https://www.unterfahrt.de/programm-detail.php?dateID=11721": {
+"address": null,
+"cost": "40 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Unterfahrt Jane Monheit Programminfo",
+"ts": 1796192936,
 "venue": null
 },
 "https://www.unterfahrt.de/programm-detail.php?dateID=14382": {
@@ -32945,7 +33683,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Potenziale von KI für die Gesundheitsversorgung",
-"ts": 1794979402,
+"ts": 1796192928,
 "venue": "hbw"
 },
 "https://www.vbw-bayern.de/vbw/Themen-und-Services/Steuern/Wirtschaftspolitisches-Monitoring-der-Haushalte-des-Bundes-und-der-Laender.jsp": {

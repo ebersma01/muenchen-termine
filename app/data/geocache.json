@@ -215,6 +215,7 @@
 "lat": 48.14246,
 "lng": 11.5752
 },
+"ampere (verlegt aus dem nachtwerk) —di 09.02., münchen": null,
 "ampere (verlegt aus dem technikum) —do 15.04., münchen": null,
 "ampere (verlegt aus dem technikum), münchen": null,
 "ampere —di 01.12., münchen": null,
@@ -392,6 +393,11 @@
 "atelier tonga, münchen": null,
 "atelierhaus baumstrasse, münchen": null,
 "atelierhaus baumstraße, münchen": null,
+"atelierhaus, münchen": {
+"address": "Atelierhaus, 110g, Dachauer Straße, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
+"lat": 48.15851,
+"lng": 11.55135
+},
 "atelierloft machwerk ev, münchen": null,
 "atelierstraße 12, 81671 münchen": {
 "address": "12, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
@@ -1057,6 +1063,11 @@
 },
 "erika-mann-straße 33, 80636 münchen, germany, münchen, by, münchen": null,
 "erinnerungsort badehaus, münchen": null,
+"erlöserkirche münchen-schwabing": {
+"address": "Erlöserkirche, 13, Ungererstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
+"lat": 48.16474,
+"lng": 11.58783
+},
 "erlöserkirche schwabing": {
 "address": "Erlöserkirche, 13, Ungererstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
 "lat": 48.16474,
@@ -1268,6 +1279,7 @@
 },
 "garibaldi marienplatz, münchen": null,
 "garibaldi museumsviertel, münchen": null,
+"gartencenter seebauer kg, münchen": null,
 "gartensaal, münchen": null,
 "gartensalon, münchen": {
 "address": "Gartensalon, 90, Türkenstraße, Am alten nördlichen Friedhof, Maxvorstadt, München, Bayern, 80799, Deutschland",
@@ -1325,6 +1337,11 @@
 "lat": 48.14749,
 "lng": 11.46046
 },
+"glitch bookstore, münchen": {
+"address": "glitch – Queerfeministischer Buchladen, 70, Barer Straße, Am alten nördlichen Friedhof, Maxvorstadt, München, Bayern, 80799, Deutschland",
+"lat": 48.15179,
+"lng": 11.57391
+},
 "globetrotter münchen": {
 "address": "Globetrotter, 38, Frauenstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13455,
@@ -1342,6 +1359,7 @@
 "lng": 11.55842
 },
 "goldberg studios, münchen": null,
+"graf rumford bar & galerie, münchen": null,
 "graf rumford, münchen": {
 "address": "Graf Rumford, Rumfordstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80469, Deutschland",
 "lat": 48.13384,
@@ -1446,6 +1464,7 @@
 "hans-preißinger-straße 8, 81379 münchen, germany, gasteig hp8 +49 89 480980 https://goo.gl/maps/j2ogrgz2wbrnfd9e6, münchen, münchen": null,
 "hansa 39 (verlegt aus der muffathalle) —so 07.03., münchen": null,
 "hansa 39 (verlegt aus der muffathalle), münchen": null,
+"hansa 39 —so 07.03., münchen": null,
 "hansa 39, münchen": {
 "address": "Fachstelle Pop, 39, Hansastraße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
 "lat": 48.12879,
@@ -1611,6 +1630,7 @@
 },
 "hullis die dinnershow, münchen": null,
 "hybrid: online via microsoft teams und in der handwerkskammer für münchen und oberbayern": null,
+"hörsaal mathematisches institut theresienstraße 39, 80333 münchen": null,
 "iberl bühne, münchen": {
 "address": "Iberl Bühne, Herzogspitalstraße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.1377,
@@ -1749,6 +1769,7 @@
 "lng": 11.54569
 },
 "kamishovka ceramics studio, münchen": null,
+"kammerkonzert „meister und mäzen“, münchen": null,
 "kammerkonzert „vortreffliche harmonie-musik“, münchen": null,
 "kanalstraße 15, 80538 münchen": {
 "address": "Kuckuck Kinderbuchhandlung, 15, Kanalstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80538, Deutschland",
@@ -2159,6 +2180,11 @@
 "lng": 11.55951
 },
 "lmu hauptgebäude, hörsaal a240, münchen": null,
+"lmu leopoldstraße 15, münchen": {
+"address": "Studierendenvertretung LMU, 15, Leopoldstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
+"lat": 48.15652,
+"lng": 11.58328
+},
 "lmu, münchen": {
 "address": "Klinikum Großhadern, 15, Marchioninistraße, Großhadern, Hadern, München, Bayern, 81377, Deutschland",
 "lat": 48.11071,
@@ -2481,6 +2507,7 @@
 "muffathalle —di 01.12., münchen": null,
 "muffathalle —di 02.03., münchen": null,
 "muffathalle —di 08.12., münchen": null,
+"muffathalle —di 19.01., münchen": null,
 "muffathalle —di 20.04., münchen": null,
 "muffathalle —di 27.04., münchen": null,
 "muffathalle —do 04.03., münchen": null,
@@ -2966,6 +2993,11 @@
 "lat": 48.13386,
 "lng": 11.53477
 },
+"olympiadorf, münchen": {
+"address": "Olympisches Dorf, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
+"lat": 48.18175,
+"lng": 11.55193
+},
 "olympiahalle münchen": {
 "address": "Olympiahalle, Coubertinplatz, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
 "lat": 48.1749,
@@ -3210,6 +3242,7 @@
 "lng": 11.55067
 },
 "projektraum quellenbunker, münchen": null,
+"prosecco bar, münchen": null,
 "psv e.v. – moosach": null,
 "quartierswerkstatt - kreativgarage, münchen": null,
 "quiddestraße 4, 81735 münchen": {
@@ -3344,6 +3377,16 @@
 "lng": 11.56171
 },
 "ruffinihaus creative hub, münchen": null,
+"rumfordstrasse 32, 80469 münchen": {
+"address": "32, Rumfordstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80469, Deutschland",
+"lat": 48.13372,
+"lng": 11.57973
+},
+"rumfordstraße 2, 80469 münchen": {
+"address": "2, Rumfordstraße, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.13322,
+"lng": 11.57524
+},
 "ruth-drexel-straße, 81927 münchen": {
 "address": "Ruth-Drexel-Straße, Prinz-Eugen-Park, Priel, Oberföhring, Bogenhausen, München, Bayern, 81927, Deutschland",
 "lat": 48.16434,
@@ -3363,6 +3406,7 @@
 "lng": 11.58065
 },
 "saffer wein gmbh, münchen": null,
+"salon c/o, münchen": null,
 "salon für kultur und kommunikation, münchen": null,
 "salon luitpold, münchen": null,
 "salon pitzelberger, münchen": null,
@@ -3678,6 +3722,7 @@
 "lat": 48.15393,
 "lng": 11.55772
 },
+"streitfeldstraße 25, 81673 münchen-berg am laim, germany, münchen, by, münchen": null,
 "strom (verlegt vom ampere) —fr 19.03., münchen": null,
 "strom (verlegt vom ampere), münchen": null,
 "strom —fr 12.03. 19:45, münchen": null,
@@ -3740,6 +3785,7 @@
 "lat": 48.12371,
 "lng": 11.56087
 },
+"sugar shack atelierstraße 16, 81671 münchen": null,
 "superfly münchen": {
 "address": "Superfly Air Sports, 4, Martin-Kollar-Straße, Am Moosfeld, 15.1, Trudering-Riem, München, Bayern, 81829, Deutschland",
 "lat": 48.13513,
@@ -3916,6 +3962,11 @@
 "lat": 48.12391,
 "lng": 11.60691
 },
+"trachtenvogl, münchen": {
+"address": "Trachtenvogl, 47, Reichenbachstraße, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.12914,
+"lng": 11.57582
+},
 "trade fair center messe münchen": null,
 "tram_bar, münchen": {
 "address": "Tram-Bar, Tumblingerstraße, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
@@ -4035,6 +4086,7 @@
 "vorhoelzer forum der tum, münchen": null,
 "vorplatz sankt michael, münchen": null,
 "wagniswest casino, münchen": null,
+"waldbaden perlacher forst, münchen": null,
 "walmdachhaus münchen schwabing nord": null,
 "walter storms galerie, münchen": {
 "address": "Walter Storms Galerie S48, 48, Schellingstraße, Kunstareal, Maxvorstadt, München, Bayern, 80799, Deutschland",
