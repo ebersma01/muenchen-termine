@@ -229,6 +229,7 @@
 "ampere —di 16.02., münchen": null,
 "ampere —di 20.04., münchen": null,
 "ampere —di 23.02., münchen": null,
+"ampere —di 27.04., münchen": null,
 "ampere —di 30.03., münchen": null,
 "ampere —do 01.04., münchen": null,
 "ampere —do 04.02., münchen": null,
@@ -261,6 +262,7 @@
 "ampere —mi 24.02., münchen": null,
 "ampere —mi 24.03., münchen": null,
 "ampere —mo 03.05., münchen": null,
+"ampere —mo 05.04., münchen": null,
 "ampere —mo 07.12., münchen": null,
 "ampere —mo 14.12., münchen": null,
 "ampere —mo 18.01., münchen": null,
@@ -399,6 +401,11 @@
 "lng": 11.55135
 },
 "atelierloft machwerk ev, münchen": null,
+"atelierstraße 10, 81671 münchen": {
+"address": "We Like Bikes, 10, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
+"lat": 48.12517,
+"lng": 11.60566
+},
 "atelierstraße 12, 81671 münchen": {
 "address": "12, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
 "lat": 48.12504,
@@ -439,6 +446,7 @@
 "lat": 48.1355,
 "lng": 11.53811
 },
+"august-everding-straße 25, 81671 münchen, germany, münchen, by, münchen": null,
 "augustenstraße 40, 80333 münchen": {
 "address": "40, Augustenstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.1475,
@@ -635,6 +643,11 @@
 "address": "Exzellenzzentrum Garching, 17, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
 "lat": 48.26645,
 "lng": 11.67104
+},
+"boltzmannstraße 15, 85748 garching.": {
+"address": "15, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
+"lat": 48.26577,
+"lng": 11.67088
 },
 "boltzmannstraße 3, 85748 garching bei münchen": {
 "address": "TUM School of Computation, Information and Technology (CIT), Departments Informatik und Mathematik, 3, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
@@ -894,6 +907,7 @@
 },
 "dallmayr coffee club, münchen": null,
 "damarante keramik, münchen": null,
+"dance space munich": null,
 "danklsalon, münchen": {
 "address": "DanklSalon - Sendlinger Freiraum, 11, Danklstraße, Sendlinger Berg, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
 "lat": 48.1197,
@@ -969,6 +983,7 @@
 },
 "diy & drinks atelier, münchen": null,
 "dizzy daisy, münchen": null,
+"dr. von haunerschen kinderspital lindwurmstraße 4, 80337 münchen": null,
 "dreifach- sporthalle gaißacher str. 8, 80333 münchen": null,
 "dreifachsporthalle adolf-weber-gymnasiums kapschstraße 4, 80636 münchen": null,
 "dreifachturnhalle, schrobenhausener straße 17, 80686 münchen": null,
@@ -1124,6 +1139,11 @@
 "lng": 11.53344
 },
 "feierwerk farbenladen, münchen": null,
+"feierwerk kranhalle, münchen": {
+"address": "Kranhalle, 39, Hansastraße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
+"lat": 48.1295,
+"lng": 11.53344
+},
 "feierwerk, münchen": {
 "address": "Feierwerk Zentrale, 41, Hansastraße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
 "lat": 48.12856,
@@ -1159,6 +1179,11 @@
 "address": "20, Franz-Joseph-Straße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80801, Deutschland",
 "lat": 48.15789,
 "lng": 11.58075
+},
+"fraunhofer aisec, münchen": {
+"address": "Fraunhofer AISEC, 11, Lichtenbergstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
+"lat": 48.26697,
+"lng": 11.66485
 },
 "fraunhofer wirtshaus & theater, münchen": null,
 "fraunhoferstraße 11, 80469 münchen": {
@@ -1257,6 +1282,11 @@
 "lng": 11.59343
 },
 "galli theater amalienpassage, münchen": null,
+"ganghofer80, münchen": {
+"address": "Ganghofer80, 80, Ganghoferstraße, Untersendling, Sendling, München, Bayern, 81373, Deutschland",
+"lat": 48.12808,
+"lng": 11.5386
+},
 "gans woanders, münchen": {
 "address": "Gans Woanders, 13, Pilgersheimer Straße, Untergiesing-Harlaching, Giesing, München, Bayern, 81543, Deutschland",
 "lat": 48.11825,
@@ -1436,10 +1466,16 @@
 "lat": 48.1588,
 "lng": 11.54974
 },
+"halle e im gasteig hp8, münchen": null,
 "halle e, münchen": {
 "address": "Halle E, Schäftlarnstraße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
 "lat": 48.11175,
 "lng": 11.55393
+},
+"halle, münchen": {
+"address": "Münchner Kammerspiele | Therese-Giehse-Halle, 1, Falckenbergstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
+"lat": 48.13784,
+"lng": 11.58137
 },
 "hand aufs herz restaurant, münchen": {
 "address": "Hand aufs Herz, 25, Dreimühlenstraße, Dreimühlen, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
@@ -1537,6 +1573,11 @@
 "lng": 11.5888
 },
 "herkulessaal der residenz münchen": null,
+"herkulessaal, münchen": {
+"address": "Herkulessaal, Hofgartenstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
+"lat": 48.14174,
+"lng": 11.57957
+},
 "herrschaftszeiten, münchen": {
 "address": "Herrschaftszeiten - Das Paulaner im Tal, 12, Tal, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13597,
@@ -1544,6 +1585,11 @@
 },
 "herspace, münchen": null,
 "herz jesu, münchen": {
+"address": "Herz-Jesu-Kirche, Romanstraße, Villenkolonie Neuwittelsbach, Gern, Neuhausen-Nymphenburg, München, Bayern, 80639, Deutschland",
+"lat": 48.15637,
+"lng": 11.52875
+},
+"herz-jesu-kirche, münchen": {
 "address": "Herz-Jesu-Kirche, Romanstraße, Villenkolonie Neuwittelsbach, Gern, Neuhausen-Nymphenburg, München, Bayern, 80639, Deutschland",
 "lat": 48.15637,
 "lng": 11.52875
@@ -1643,6 +1689,11 @@
 "lng": 11.57265
 },
 "icm – international congress center messe münchen": null,
+"ideenreich solln, münchen": {
+"address": "Ideenreich, 53, Bichler Straße, Villenkolonie Solln, Prinz-Ludwigs-Höhe, Solln, Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, München, Bayern, 81479, Deutschland",
+"lat": 48.08144,
+"lng": 11.52804
+},
 "ihk für münchen und oberbayern": null,
 "im dazwischen, münchen": null,
 "im haus, münchen": {
@@ -2371,6 +2422,11 @@
 "lat": 48.13938,
 "lng": 11.57857
 },
+"maximilianstraße 17, 80539 münchen": {
+"address": "Hotel Vier Jahreszeiten Kempinski München, 17, Maximilianstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
+"lat": 48.13917,
+"lng": 11.58196
+},
 "maximilianstraße 38, 80539 münchen": {
 "address": "38, Maximilianstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
 "lat": 48.13789,
@@ -2435,6 +2491,7 @@
 "lat": 48.19741,
 "lng": 11.61141
 },
+"mocca-halle, münchen": null,
 "mohr-villa freimann": {
 "address": "Mohr-Villa, Situlistraße, Gartenstadt Freimann, Alt-Freimann, Freimann, Schwabing-Freimann, München, Bayern, 80939, Deutschland",
 "lat": 48.19393,
@@ -2521,6 +2578,7 @@
 "muffathalle —do 20.05., münchen": null,
 "muffathalle —do 22.04., münchen": null,
 "muffathalle —do 29.04., münchen": null,
+"muffathalle —fr 02.04., münchen": null,
 "muffathalle —fr 05.02., münchen": null,
 "muffathalle —fr 05.03., münchen": null,
 "muffathalle —fr 07.05., münchen": null,
@@ -2543,6 +2601,7 @@
 "muffathalle —mo 03.05., münchen": null,
 "muffathalle —mo 07.12., münchen": null,
 "muffathalle —mo 08.03., münchen": null,
+"muffathalle —mo 12.04., münchen": null,
 "muffathalle —mo 14.12., münchen": null,
 "muffathalle —mo 15.02., münchen": null,
 "muffathalle —mo 17.05., münchen": null,
@@ -2649,6 +2708,7 @@
 "lat": 48.14073,
 "lng": 11.55694
 },
+"münchen hoch5": null,
 "münchen, am marienplatz": {
 "address": "HNO-Praxis am Marienplatz, 11, Weinstraße, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
 "lat": 48.13881,
@@ -2908,6 +2968,11 @@
 "lat": 48.1058,
 "lng": 11.59143
 },
+"nikolaipl. 1b, 80802 münchen": {
+"address": "Urbanes Wohnen e.V., 1b, Nikolaiplatz, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
+"lat": 48.15864,
+"lng": 11.58763
+},
 "nikolaiplatz 1b, 80802 münchen": {
 "address": "Münchner Volkshochschule Seidlvilla Schwabing, 1b, Nikolaiplatz, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
 "lat": 48.15838,
@@ -2941,6 +3006,11 @@
 "address": "Münchner Stadtbibliothek Neuhausen, 171b, Nymphenburger Straße, Gern, Neuhausen-Nymphenburg, München, Bayern, 80634, Deutschland",
 "lat": 48.15537,
 "lng": 11.53199
+},
+"oase neuhausen": {
+"address": "Oase Neuhausen, 14, Hanebergstraße, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80637, Deutschland",
+"lat": 48.1624,
+"lng": 11.53523
 },
 "oberpollinger, münchen": {
 "address": "Oberpollinger, 18, Neuhauser Straße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
@@ -3142,6 +3212,11 @@
 "lat": 48.13058,
 "lng": 11.56712
 },
+"pettenkoferstr. 30, münchen, münchen": {
+"address": "30, Pettenkoferstraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
+"lat": 48.13518,
+"lng": 11.55642
+},
 "pfarrsaal sankt wolfgang, münchen": null,
 "pfarrzentrum johannes evangelist, münchen": null,
 "pinakothek der moderne, münchen": {
@@ -3182,6 +3257,7 @@
 "lng": 11.59071
 },
 "praxisräume hebammengemeinschaft, münchen": null,
+"presseclub münchen": null,
 "presseclub münchen e.v. marienplatz 22, 80331 münchen": null,
 "preysingstraße 18, 81667 münchen": {
 "address": "18, Preysingstraße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81667, Deutschland",
@@ -3242,6 +3318,11 @@
 "lng": 11.55067
 },
 "projektraum quellenbunker, münchen": null,
+"promenadeplatz 2-6 80333 münchen": {
+"address": "astor@Cinema Lounge, 2-6, Promenadeplatz, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
+"lat": 48.14056,
+"lng": 11.5727
+},
 "prosecco bar, münchen": null,
 "psv e.v. – moosach": null,
 "quartierswerkstatt - kreativgarage, münchen": null,
@@ -3717,6 +3798,11 @@
 "lat": 48.15137,
 "lng": 11.57845
 },
+"story cafe, münchen": {
+"address": "MaBe, 143, Schellingstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80798, Deutschland",
+"lat": 48.15429,
+"lng": 11.56137
+},
 "strascheg center for entrepreneurship (sce), münchen": {
 "address": "SCE Strascheg Center for Entrepreneurship, 89, Heßstraße, Maßmannbergl, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80797, Deutschland",
 "lat": 48.15393,
@@ -3926,6 +4012,7 @@
 "lat": 48.25066,
 "lng": 11.65542
 },
+"theater leo 17, münchen": null,
 "theater viel lärm um nichts, münchen": {
 "address": "Theater Viel Lärm um Nichts, 1, August-Exter-Straße, Kolonie I, Pipping, Pasing, Pasing-Obermenzing, München, Bayern, 81245, Deutschland",
 "lat": 48.15107,
@@ -3985,6 +4072,7 @@
 },
 "treffpunkt social night out münchen – brunnenbuberl": null,
 "treffpunkt theaterpforte falckenbergstr. 2, 80539 münchen": null,
+"treffpunkt: u-bahnstation theresienwiese, bei den wc’s, münchen": null,
 "trudering-riem, aula gymnasium trudering, friedenspromenade 64, 81827 münchen": null,
 "trägerkreis einewelthaus münchen e.v.": {
 "address": "Trägerkreis EineWeltHaus München e.V., 80, Schwanthalerstraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
