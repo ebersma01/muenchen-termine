@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T14:32:30+01:00",
- "total": 1935,
+ "generated": "2026-12-06T14:42:24+01:00",
+ "total": 1913,
  "sources": [
   {
    "id": "bachtrack",
@@ -179,6 +179,14 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
+   "id": "ifo",
+   "name": "ifo Institut",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
+  },
+  {
    "id": "ihk",
    "name": "IHK für München und Oberbayern",
    "found": 0,
@@ -299,6 +307,14 @@
    "error": "keine Termine erkannt"
   },
   {
+   "id": "starnberg",
+   "name": "Starnberg",
+   "found": 5,
+   "events": 0,
+   "ok": false,
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
    "id": "wirtschaftsbeirat",
    "name": "Wirtschaftsbeirat Bayern",
    "found": 0,
@@ -326,14 +342,14 @@
    "id": "amerikahaus",
    "name": "Amerikahaus",
    "found": 15,
-   "events": 9,
+   "events": 8,
    "ok": true,
    "error": null
   },
   {
    "id": "apb-tutzing",
    "name": "Akademie für Politische Bildung Tutzing",
-   "found": 82,
+   "found": 81,
    "events": 69,
    "ok": true,
    "error": null
@@ -341,8 +357,8 @@
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 61,
-   "events": 51,
+   "found": 59,
+   "events": 50,
    "ok": true,
    "error": null
   },
@@ -373,7 +389,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 236,
+   "found": 232,
    "events": 150,
    "ok": true,
    "error": null
@@ -429,7 +445,7 @@
   {
    "id": "dev-events",
    "name": "dev.events München",
-   "found": 19,
+   "found": 20,
    "events": 7,
    "ok": true,
    "error": null
@@ -446,7 +462,7 @@
    "id": "erding",
    "name": "Erding",
    "found": 6,
-   "events": 1,
+   "events": 2,
    "ok": true,
    "error": null
   },
@@ -454,7 +470,7 @@
    "id": "ev-akademie-tutzing",
    "name": "Evangelische Akademie Tutzing",
    "found": 17,
-   "events": 15,
+   "events": 14,
    "ok": true,
    "error": null
   },
@@ -470,7 +486,7 @@
    "id": "feierwerk",
    "name": "Feierwerk",
    "found": 10,
-   "events": 9,
+   "events": 10,
    "ok": true,
    "error": null
   },
@@ -485,7 +501,7 @@
   {
    "id": "gasteig",
    "name": "Gasteig HP8 / Isarphilharmonie",
-   "found": 8,
+   "found": 7,
    "events": 7,
    "ok": true,
    "error": null
@@ -493,8 +509,8 @@
   {
    "id": "haus-der-kunst",
    "name": "Haus der Kunst",
-   "found": 4,
-   "events": 4,
+   "found": 5,
+   "events": 5,
    "ok": true,
    "error": null
   },
@@ -517,8 +533,8 @@
   {
    "id": "hofspielhaus",
    "name": "Hofspielhaus",
-   "found": 82,
-   "events": 82,
+   "found": 81,
+   "events": 81,
    "ok": true,
    "error": null
   },
@@ -531,18 +547,10 @@
    "error": null
   },
   {
-   "id": "ifo",
-   "name": "ifo Institut",
-   "found": 10,
-   "events": 2,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 111,
-   "events": 97,
+   "found": 110,
+   "events": 96,
    "ok": true,
    "error": null
   },
@@ -557,8 +565,8 @@
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 132,
-   "events": 127,
+   "found": 131,
+   "events": 126,
    "ok": true,
    "error": null
   },
@@ -590,15 +598,15 @@
    "id": "meetup",
    "name": "Meetup München",
    "found": 9,
-   "events": 6,
+   "events": 5,
    "ok": true,
    "error": null
   },
   {
    "id": "metropoltheater",
    "name": "Metropoltheater",
-   "found": 59,
-   "events": 59,
+   "found": 58,
+   "events": 58,
    "ok": true,
    "error": null
   },
@@ -637,7 +645,7 @@
   {
    "id": "muffatwerk",
    "name": "Muffatwerk",
-   "found": 221,
+   "found": 218,
    "events": 150,
    "ok": true,
    "error": null
@@ -678,7 +686,7 @@
    "id": "olympiapark",
    "name": "Olympiapark",
    "found": 19,
-   "events": 13,
+   "events": 12,
    "ok": true,
    "error": null
   },
@@ -686,7 +694,7 @@
    "id": "pathos",
    "name": "Pathos Theater",
    "found": 53,
-   "events": 47,
+   "events": 48,
    "ok": true,
    "error": null
   },
@@ -709,32 +717,32 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 663,
-   "events": 27,
+   "found": 651,
+   "events": 26,
    "ok": true,
    "error": null
   },
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 523,
-   "events": 127,
+   "found": 522,
+   "events": 115,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 66,
-   "events": 65,
+   "found": 62,
+   "events": 61,
    "ok": true,
    "error": null
   },
   {
    "id": "schauburg",
    "name": "Schauburg – Theater für junges Publikum",
-   "found": 98,
-   "events": 85,
+   "found": 95,
+   "events": 83,
    "ok": true,
    "error": null
   },
@@ -751,14 +759,6 @@
    "name": "Stadt München, Bürgerversammlungen",
    "found": 30,
    "events": 10,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "starnberg",
-   "name": "Starnberg",
-   "found": 5,
-   "events": 1,
    "ok": true,
    "error": null
   },
@@ -782,15 +782,15 @@
    "id": "tams",
    "name": "TamS Theater",
    "found": 14,
-   "events": 13,
+   "events": 12,
    "ok": true,
    "error": null
   },
   {
    "id": "theater-fraunhofer",
    "name": "Theater im Fraunhofer",
-   "found": 62,
-   "events": 54,
+   "found": 68,
+   "events": 60,
    "ok": true,
    "error": null
   },
@@ -798,7 +798,7 @@
    "id": "tum",
    "name": "TU München",
    "found": 15,
-   "events": 10,
+   "events": 11,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 105,
-   "events": 99,
+   "found": 104,
+   "events": 98,
    "ok": true,
    "error": null
   },

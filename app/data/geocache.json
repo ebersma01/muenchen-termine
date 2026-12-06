@@ -99,6 +99,11 @@
 "lng": 11.5799
 },
 "alrighty roastery & coffee shop, münchen": null,
+"alte heide, münchen": {
+"address": "Alte Heide, Ungererstraße, Domagkpark, Schwabing, Schwabing-Freimann, München, Bayern, 80805, Deutschland",
+"lat": 48.17855,
+"lng": 11.60256
+},
 "alte kongresshalle, münchen": {
 "address": "Alte Kongresshalle, 15, Theresienhöhe, Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
 "lat": 48.13197,
@@ -535,6 +540,11 @@
 "lng": 11.5743
 },
 "bash rooms münchen": null,
+"bauerstraße 36, 80796 münchen": {
+"address": "36, Bauerstraße, Schwabing-West, Schwabing, München, Bayern, 80796, Deutschland",
+"lat": 48.16029,
+"lng": 11.56918
+},
 "bayerische staatsbibliothek, münchen": {
 "address": "Bayerische Staatsbibliothek, 16, Ludwigstraße, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80539, Deutschland",
 "lat": 48.1474,
@@ -679,6 +689,7 @@
 "lng": 11.57501
 },
 "brauerei giesinger bräu werk 2, münchen": null,
+"brauhaus am kapuzinerplatz munich social circle": null,
 "breathwork.studio (münchen)": null,
 "breitwand kino starnberg": {
 "address": "Breitwand, 10, Wittelsbacherstraße, Neusöcking, Percha, Starnberg, Landkreis Starnberg, Bayern, 82319, Deutschland",
@@ -700,6 +711,7 @@
 "lat": 48.47442,
 "lng": 12.04499
 },
+"buddies schwabing": null,
 "budo akademie münchen": {
 "address": "Budo Akademie München, 10, Schwarzhauptstraße, Euro-Industriepark, Neufreimann, Freimann, Schwabing-Freimann, München, Bayern, 80939, Deutschland",
 "lat": 48.19216,
@@ -1193,6 +1205,11 @@
 "lng": 11.57276
 },
 "filmtheater sendlingertor, münchen": null,
+"flauchersteg münchen": {
+"address": "Flauchersteg, Untergiesing-Harlaching, Thalkirchen, München, Bayern, 81543, Deutschland",
+"lat": 48.10271,
+"lng": 11.55233
+},
 "flow outdoor community, münchen": null,
 "flux, münchen": null,
 "forum, münchen": {
@@ -1418,6 +1435,7 @@
 "lat": 48.1295,
 "lng": 11.57001
 },
+"glow bar, münchen": null,
 "gls-gemeinschaftsbank bruderstr. 5a, 80538 münchen": null,
 "goethestraße 24, 80336 münchen": {
 "address": "Theatergemeinde München, 24, Goethestraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
@@ -1830,6 +1848,11 @@
 "lat": 48.27095,
 "lng": 11.58538
 },
+"jugendhaus karlsfeld": {
+"address": "Jugendhaus Karlsfeld, Jahnstraße, Rothschwaige, Karlsfeld, Landkreis Dachau, Bayern, 85757, Deutschland",
+"lat": 48.23423,
+"lng": 11.46463
+},
 "jugendkirche \"zum guten hirten\", münchen": null,
 "jugendkirche haidhausen": {
 "address": "Jugend- und Campuskirche Vom guten Hirten, 85, Preysingstraße, Haidhausen-Nord, Haidhausen, Au-Haidhausen, München, Bayern, 81667, Deutschland",
@@ -1986,6 +2009,7 @@
 "lng": 11.54912
 },
 "kreativ raum, münchen": null,
+"kreativ&köstlich pop-up space, münchen": null,
 "kreativgarage studio ackermann, münchen": null,
 "kreativstudio münchen gmbh": null,
 "krimi-trail münchen haidhausen": null,
@@ -3829,6 +3853,7 @@
 "lat": 48.17957,
 "lng": 11.46392
 },
+"stadtbibliothek sendling (am harras)": null,
 "stadtbibliothek westend, münchen": {
 "address": "Münchner Stadtbibliothek Westend, 20c, Schießstättstraße, Parkstraße, Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
 "lat": 48.13645,
