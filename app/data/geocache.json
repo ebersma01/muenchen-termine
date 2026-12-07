@@ -172,6 +172,7 @@
 "lat": 48.13783,
 "lng": 11.57458
 },
+"am ausbesserungswerk 8, 80939 münchen, germany, münchen, by, münchen": null,
 "am bavariapark 5, 80339 münchen": {
 "address": "Deutsches Museum Verkehrszentrum, 5, Am Bavariapark, Theresienhöhe, Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
 "lat": 48.13275,
@@ -456,6 +457,7 @@
 "lat": 48.12641,
 "lng": 11.5725
 },
+"auenstraße 78, 80469 münchen, germany, münchen, by, münchen": null,
 "auferstehungskirche münchen": {
 "address": "Auferstehungskirche, 55, Gollierstraße, Theresienhöhe, Westend, Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
 "lat": 48.1355,
@@ -1777,6 +1779,7 @@
 "lat": 48.15946,
 "lng": 11.55013
 },
+"indian cave munich social circle rocks": null,
 "innenhof isartor, münchen": null,
 "innside münchen parkstadt schwabing": {
 "address": "Innside Premium Hotel, 10, Mies-van-der-Rohe-Straße, Berliner Viertel, Parkstadt Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80807, Deutschland",
@@ -1836,6 +1839,11 @@
 "lng": 11.59899
 },
 "iteratec gmbh, st. martin-str. 114, münchen": null,
+"jahnstraße 5, 80469 münchen": {
+"address": "5, Jahnstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.13011,
+"lng": 11.57206
+},
 "jazzclub unterfahrt, münchen": {
 "address": "Jazzclub Unterfahrt, 42, Einsteinstraße, Haidhausen-Nord, Haidhausen, Au-Haidhausen, München, Bayern, 81675, Deutschland",
 "lat": 48.1354,
@@ -2441,6 +2449,11 @@
 "lng": 11.58154
 },
 "marstallmuseum und museum \"nymphenburger porzellan\" in schloss nymphenburg, münchen": null,
+"mathäser filmpalast, münchen": {
+"address": "Mathäser Filmpalast, 3-5, Bayerstraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80335, Deutschland",
+"lat": 48.13889,
+"lng": 11.56375
+},
 "max & moritz social club, münchen": {
 "address": "Max & Moritz - Social Club, 150, Leopoldstraße, Berliner Viertel, Parkstadt Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80804, Deutschland",
 "lat": 48.16977,
@@ -3399,6 +3412,7 @@
 },
 "prosecco bar, münchen": null,
 "psv e.v. – moosach": null,
+"pwc gmbh, bernhard-wicki-str. 8, münchen": null,
 "quartierswerkstatt - kreativgarage, münchen": null,
 "quiddestraße 4, 81735 münchen": {
 "address": "Städtisches Werner-von-Siemens-Gymnasium, 4, Quiddestraße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81735, Deutschland",
@@ -3590,6 +3604,7 @@
 },
 "sce creative hall, münchen": null,
 "schellingstraße 45, 80799 munich, germany, munich, munich": null,
+"schellingstraße 45, 80799 münchen, germany, münchen, by, münchen": null,
 "schlachthof münchen": {
 "address": "Schlachthof, 10, Zenettistraße, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
 "lat": 48.12434,
@@ -3762,6 +3777,7 @@
 "lat": 48.20944,
 "lng": 11.61719
 },
+"showroom 33, münchen": null,
 "siegestor, münchen": {
 "address": "Siegestor, 2, Leopoldstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
 "lat": 48.15235,
@@ -4397,6 +4413,7 @@
 "lat": 48.15116,
 "lng": 11.56374
 },
+"zeithafen, münchen": null,
 "zellstraße 4, 81667 münchen": {
 "address": "Muffathalle, 4, Zellstraße, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81667, Deutschland",
 "lat": 48.13305,
