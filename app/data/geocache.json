@@ -57,6 +57,7 @@
 "acatech forum am karolinenplatz 4!, münchen": null,
 "acatech geschäftsstelle, münchen": null,
 "adams-lehmann-straße 44, 80797 münchen-schwabing-west, germany, münchen, by, münchen": null,
+"aditas ateiler, münchen": null,
 "aditas atelier, münchen": null,
 "agentur prins juric münchen": null,
 "agnes-pockels-bogen 1, 80992 münchen": {
@@ -275,6 +276,7 @@
 "ampere —mo 03.05., münchen": null,
 "ampere —mo 05.04., münchen": null,
 "ampere —mo 07.12., münchen": null,
+"ampere —mo 10.05., münchen": null,
 "ampere —mo 14.12., münchen": null,
 "ampere —mo 18.01., münchen": null,
 "ampere —mo 22.02., münchen": null,
@@ -328,6 +330,11 @@
 "address": "Anse Yoga, 3, Gebhardweg, Neulustheim, Obermenzing, Pasing-Obermenzing, München, Bayern, 81247, Deutschland",
 "lat": 48.16492,
 "lng": 11.47399
+},
+"arabellastr. 17, 81925 münchen": {
+"address": "PD Dr. med. Maximilian Eder, 17, Arabellastraße, Arabellapark, Parkstadt Bogenhausen, Bogenhausen, München, Bayern, 81925, Deutschland",
+"lat": 48.15034,
+"lng": 11.62091
 },
 "architekturmuseum der tum in der pinakothek der moderne, münchen": null,
 "archäologische staatssammlung, münchen": {
@@ -604,6 +611,7 @@
 "lat": 48.16264,
 "lng": 11.425
 },
+"beta-straße 13, 85774 unterföhring-bogenhausen, germany, unterföhring, by, unterföhring": null,
 "bibliothek, münchen": {
 "address": "Bibliothek des Deutschen Museums, Museumshof, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80538, Deutschland",
 "lat": 48.13037,
@@ -702,6 +710,11 @@
 "address": "Cafe Luitpold - Palmengarten, 11, Brienner Straße, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
 "lat": 48.14297,
 "lng": 11.57476
+},
+"brienner str. 39, münchen, by, münchen": {
+"address": "39, Brienner Straße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14584,
+"lng": 11.56207
 },
 "brienner straße 45, 80333 münchen": {
 "address": "Cima Beratung + Management GmbH, 45, Brienner Straße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
@@ -1833,6 +1846,11 @@
 "lng": 11.58212
 },
 "ismaninger str. 116, münchen-bogenhausen, deutschland, 81675 münchen": null,
+"ismaninger straße 29, 81675 munich": {
+"address": "Freies Musikzentrum, 29, Ismaninger Straße, Haidhausen-Nord, Haidhausen, Au-Haidhausen, München, Bayern, 81675, Deutschland",
+"lat": 48.13912,
+"lng": 11.59899
+},
 "ismaninger straße 29, 81675 münchen": {
 "address": "Freies Musikzentrum, 29, Ismaninger Straße, Haidhausen-Nord, Haidhausen, Au-Haidhausen, München, Bayern, 81675, Deutschland",
 "lat": 48.13912,
@@ -2322,6 +2340,7 @@
 "lat": 48.12564,
 "lng": 11.61139
 },
+"lost in perfection studio westend, münchen": null,
 "lost in perfection studio, münchen": null,
 "lost weekend, münchen": {
 "address": "Lost Weekend, 3, Schellingstraße, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80799, Deutschland",
@@ -2767,6 +2786,7 @@
 "mvhs in allach-untermenzing, münchen": null,
 "mvhs in laim": null,
 "mvhs in neuhausen": null,
+"mvhs in obergiesing, münchen": null,
 "mvhs in pasing": null,
 "mvhs ost, münchen": null,
 "myposter, münchen": {
@@ -3821,6 +3841,11 @@
 "lat": 48.14233,
 "lng": 11.5646
 },
+"soundcafé, münchen": {
+"address": "Soundcafe, 5, Traubestraße, Berliner Viertel, Biederstein, Schwabing, Schwabing-Freimann, München, Bayern, 80805, Deutschland",
+"lat": 48.17173,
+"lng": 11.59223
+},
 "space for skate, münchen": null,
 "spagat theater, münchen": {
 "address": "Kulturbühne Spagat, 3, Max-Bill-Straße, Domagkpark, Freimann, Schwabing-Freimann, München, Bayern, 80807, Deutschland",
@@ -3926,6 +3951,7 @@
 "studio ackermann - kreativgarage, münchen": null,
 "studio am mangfallplatz, münchen": null,
 "studio craft.art, münchen": null,
+"studio maali, münchen": null,
 "studio mildenberger, münchen": null,
 "studio numi, münchen": {
 "address": "Studio numi, 1, Zenettiplatz, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
@@ -4432,6 +4458,7 @@
 "zenith (verlegt aus der olympiahalle) —do 13.05., münchen": null,
 "zenith (verlegt aus der olympiahalle), münchen": null,
 "zenith —fr 02.04., münchen": null,
+"zenith —fr 16.04., münchen": null,
 "zenith —fr 19.03. 19:30, münchen": null,
 "zenith —fr 19.03., münchen": null,
 "zenith —so 07.02., münchen": null,
