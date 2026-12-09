@@ -18,6 +18,7 @@
 "lat": 48.08711,
 "lng": 11.6396
 },
+"1000 satellites weißes quartier, münchen": null,
 "15.00 uhr, münchen": {
 "address": "Irma-Uhrbach-Straße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81739, Deutschland",
 "lat": 48.08711,
@@ -263,8 +264,10 @@
 "ampere —fr 16.04., münchen": null,
 "ampere —fr 19.02. 19:30, münchen": null,
 "ampere —fr 19.02., münchen": null,
+"ampere —fr 19.03., münchen": null,
 "ampere —fr 20.11. 19:30, münchen": null,
 "ampere —fr 26.02., münchen": null,
+"ampere —fr 29.01., münchen": null,
 "ampere —mi 02.12., münchen": null,
 "ampere —mi 03.03., münchen": null,
 "ampere —mi 05.05., münchen": null,
@@ -275,6 +278,7 @@
 "ampere —mi 24.03., münchen": null,
 "ampere —mo 03.05., münchen": null,
 "ampere —mo 05.04., münchen": null,
+"ampere —mo 07.06., münchen": null,
 "ampere —mo 07.12., münchen": null,
 "ampere —mo 10.05., münchen": null,
 "ampere —mo 14.12., münchen": null,
@@ -284,6 +288,7 @@
 "ampere —mo 25.01., münchen": null,
 "ampere —mo 26.04., münchen": null,
 "ampere —mo 30.11., münchen": null,
+"ampere —mo 31.05., münchen": null,
 "ampere —sa 01.05., münchen": null,
 "ampere —sa 13.02. 19:30, münchen": null,
 "ampere —sa 13.02., münchen": null,
@@ -494,6 +499,7 @@
 "lat": 48.13332,
 "lng": 11.58197
 },
+"bacibaci café & tagesbar, münchen": null,
 "backstage arena, münchen": null,
 "backstage club, münchen": null,
 "backstage kultur- und veranstaltungszentrum, münchen": null,
@@ -678,6 +684,11 @@
 "address": "15, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
 "lat": 48.26577,
 "lng": 11.67088
+},
+"boltzmannstraße 17, 85748 garching": {
+"address": "Exzellenzzentrum Garching, 17, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
+"lat": 48.26645,
+"lng": 11.67104
 },
 "boltzmannstraße 3, 85748 garching bei münchen": {
 "address": "TUM School of Computation, Information and Technology (CIT), Departments Informatik und Mathematik, 3, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
@@ -1080,6 +1091,7 @@
 "lat": 48.1354,
 "lng": 11.60088
 },
+"eisstadion munich social circle rocks": null,
 "elektra tonquartier, münchen": null,
 "element boulders münchen": {
 "address": "Element Boulders, 23, Zielstattstraße, Thalkirchen, Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, München, Bayern, 81379, Deutschland",
@@ -1623,6 +1635,11 @@
 "lat": 48.14412,
 "lng": 11.58596
 },
+"haus für weiterbildung, münchen": {
+"address": "Volkshochschule SüdOst im Landkreis München GmbH, Infozentrum Haus für Weiterbildung, 8, Rathausplatz, Neubiberg, Landkreis München, Bayern, 85579, Deutschland",
+"lat": 48.07704,
+"lng": 11.66228
+},
 "haus12 - longevity bar & wellness store, münchen": null,
 "haxnbauer, münchen": {
 "address": "Haxnbauer, 38, Tal, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
@@ -2122,6 +2139,11 @@
 "lat": 48.14023,
 "lng": 11.57601
 },
+"kunsthalle münchen theatinerstraße 8, 80333 münchen": {
+"address": "KUNSTHALLE MÜNCHEN, 8, Theatinerstraße, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
+"lat": 48.14023,
+"lng": 11.57601
+},
 "kunstlabor 2, münchen": {
 "address": "Kunstlabor 2, 90, Dachauer Straße, Maßmannbergl, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80335, Deutschland",
 "lat": 48.15085,
@@ -2550,6 +2572,7 @@
 "lat": 48.13764,
 "lng": 11.57797
 },
+"mercure hotel münchen city center": null,
 "messe münchen": {
 "address": "Messe München, Am Messesee, Messestadt Riem, Trudering-Riem, München, Bayern, 81829, Deutschland",
 "lat": 48.13642,
@@ -3431,6 +3454,7 @@
 "lng": 11.5727
 },
 "prosecco bar, münchen": null,
+"prosecco, münchen": null,
 "psv e.v. – moosach": null,
 "pwc gmbh, bernhard-wicki-str. 8, münchen": null,
 "quartierswerkstatt - kreativgarage, münchen": null,
@@ -3752,6 +3776,11 @@
 "lng": 11.58766
 },
 "seitzstraße 8e, 80538 münchen, germany, münchen, by, münchen": null,
+"seminar, münchen": {
+"address": "Historisches Seminar (Historicum), Schellingstraße, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80799, Deutschland",
+"lat": 48.14974,
+"lng": 11.57854
+},
 "seminarraum, münchen": {
 "address": "N1 Seminarraum, 1, Nimmerfallstraße, Neupasing, Pasing, Pasing-Obermenzing, München, Bayern, 81245, Deutschland",
 "lat": 48.14914,
@@ -3868,6 +3897,11 @@
 "address": "St. Hildegard, Omptedastraße, Waldkolonie Pasing, Pasing, Pasing-Obermenzing, München, Bayern, 81243, Deutschland",
 "lat": 48.1429,
 "lng": 11.448
+},
+"st. karl borromäus, münchen": {
+"address": "St. Karl Borromäus, Genfer Platz, Fürstenried Ost, Kreuzhof, Fürstenried, Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, München, Bayern, 81476, Deutschland",
+"lat": 48.09424,
+"lng": 11.49172
 },
 "st. vinzenz, münchen": {
 "address": "Sankt Vinzenz, 16, Klarastraße, St. Vinzenz-Viertel, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
@@ -4152,6 +4186,11 @@
 "lat": 48.14093,
 "lng": 11.57702
 },
+"theklastraße 1, 80469 münchen": {
+"address": "1, Theklastraße, Angerviertel, Altstadt-Lehel, München, Bayern, 80469, Deutschland",
+"lat": 48.13258,
+"lng": 11.57297
+},
 "theresienwiese, 80336 münchen": {
 "address": "Theresienwiese, Sankt-Pauls-Platz, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
 "lat": 48.13567,
@@ -4391,6 +4430,11 @@
 "address": "Wirtshaus zum Isartal, 2, Brudermühlstraße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
 "lat": 48.11257,
 "lng": 11.55344
+},
+"with loaf, münchen": {
+"address": "with loaf, 125, Rosenheimer Straße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81667, Deutschland",
+"lat": 48.12571,
+"lng": 11.59897
 },
 "wittelsbacherplatz, münchen": {
 "address": "Wittelsbacherplatz, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80333, Deutschland",
