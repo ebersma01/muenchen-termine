@@ -318,6 +318,7 @@
 "ampere —so 18.04., münchen": null,
 "ampere —so 20.12., münchen": null,
 "ampere —so 21.03., münchen": null,
+"ampere —so 23.01., münchen": null,
 "ampere —so 29.11., münchen": null,
 "ampere —so 30.05., münchen": null,
 "ampere, münchen": {
@@ -1721,6 +1722,11 @@
 "lat": 48.12175,
 "lng": 11.58255
 },
+"hochstraße 77 81541 münchen": {
+"address": "77, Hochstraße, Nockherberg, Untere Au, Au, Au-Haidhausen, München, Bayern, 81541, Deutschland",
+"lat": 48.12175,
+"lng": 11.58255
+},
 "hochx theater und live art, münchen": {
 "address": "HochX Theater und Live Art, 37, Entenbachstraße, Nockherberg, Untere Au, Au, Au-Haidhausen, München, Bayern, 81541, Deutschland",
 "lat": 48.12236,
@@ -1884,6 +1890,7 @@
 "lat": 48.1354,
 "lng": 11.60088
 },
+"jesuitenkirche st. michael, münchen": null,
 "johannissaal, eingang 19, münchen": null,
 "josefa karree, münchen": null,
 "josefa, münchen": {
@@ -2121,6 +2128,7 @@
 "lat": 48.12305,
 "lng": 11.55323
 },
+"kulturzentrum mohr-villa, erdgeschoss, münchen": null,
 "kulturzentrum trudering": {
 "address": "Kulturzentrum Trudering, Wasserburger Landstraße, Straßtrudering, 15.1, Trudering-Riem, München, Bayern, 81825, Deutschland",
 "lat": 48.11978,
@@ -3083,6 +3091,11 @@
 "lng": 11.56022
 },
 "neuhauser treff, münchen": null,
+"neuhauserstr. 6, 80331 münchen": {
+"address": "Sankt Michael, 6, Neuhauser Straße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13893,
+"lng": 11.57042
+},
 "neuhauserstraße 15, 80331 münchen": {
 "address": "15, Neuhauser Straße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13822,
@@ -3386,6 +3399,7 @@
 "lat": 48.13648,
 "lng": 11.59071
 },
+"praxis lustgewinn stachus, münchen": null,
 "praxisräume hebammengemeinschaft, münchen": null,
 "presseclub münchen": null,
 "presseclub münchen e.v. marienplatz 22, 80331 münchen": null,
@@ -3842,6 +3856,11 @@
 "lat": 48.19346,
 "lng": 11.61816
 },
+"situlistraße 75, 80939 münchen": {
+"address": "75, Situlistraße, Gartenstadt Freimann, Alt-Freimann, Freimann, Schwabing-Freimann, München, Bayern, 80939, Deutschland",
+"lat": 48.19388,
+"lng": 11.6185
+},
 "slash net business gmbh riesenfeldstraße 75, 80809 münchen": null,
 "sofia luna keramik, münchen": null,
 "sofia.shik, münchen": null,
@@ -4148,7 +4167,13 @@
 "lng": 11.58549
 },
 "the loft club, münchen": null,
+"the moon bar, münchen": {
+"address": "The Moon Bar Lehel, 5, Thierschplatz, Lehel, Altstadt-Lehel, München, Bayern, 80538, Deutschland",
+"lat": 48.13952,
+"lng": 11.58924
+},
 "the movement atelier, münchen": null,
+"the purrfect studio, münchen": null,
 "the radio wunder, münchen": {
 "address": "The Wunder Munich - Act II, Radio Wunder, 189, Lindwurmstraße, Sendlinger Berg, Untersendling, Sendling, München, Bayern, 80337, Deutschland",
 "lat": 48.12264,
@@ -4367,6 +4392,11 @@
 "weinfurore vinothek, münchen": null,
 "weisses bräuhaus im tal (tal 7, 80331 münchen) *": null,
 "weiße halle, münchen": null,
+"weißenburger platz, münchen": {
+"address": "Weißenburger Platz, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, Deutschland",
+"lat": 48.12856,
+"lng": 11.59612
+},
 "werk 7, münchen": {
 "address": "Werk 7, Bahnbogen, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
 "lat": 48.12371,

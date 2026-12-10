@@ -245,6 +245,15 @@
 "ts": 1796107339,
 "venue": null
 },
+"https://dev.events/conferences/jax-architecture-summit-ykl8c4vq": {
+"address": "Munich",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "JAX Architecture Summit",
+"ts": 1796932378,
+"venue": null
+},
 "https://dev.events/conferences/nca-x-visionbites-w42h4ngo": {
 "address": "Munich",
 "cost": null,
@@ -1849,6 +1858,15 @@
 "ts": 1796839609,
 "venue": "MVHS in Allach-Untermenzing"
 },
+"https://rausgegangen.de/events/ausstellung-rebellinnen-frauen-verandern-die-welt-10-novembe-22/": {
+"address": "Oertelplatz 11, 80999 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Ausstellung: Rebellinnen – Frauen verändern die Welt 10. November 2026 bis 31. Januar 2027 am 10.12.2026 in München",
+"ts": 1796932385,
+"venue": "MVHS in Allach-Untermenzing"
+},
 "https://rausgegangen.de/events/ausstellung-rebellinnen-frauen-verandern-die-welt-10-novembe-3/": {
 "address": "Oertelplatz 11, 80999 München",
 "cost": "kostenlos",
@@ -2348,6 +2366,15 @@
 "lng": null,
 "pagetitle": "Besichtigung Marstallmuseum mit Museum \"Nymphenburger Porzellan\" am 09.12.2026 in München",
 "ts": 1796839609,
+"venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
+},
+"https://rausgegangen.de/events/besichtigung-marstallmuseum-mit-museum-nymphenburger-porzell-869/": {
+"address": "Schloß Nymphenburg 208, 80638 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Besichtigung Marstallmuseum mit Museum \"Nymphenburger Porzellan\" am 10.12.2026 in München",
+"ts": 1796932386,
 "venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
 },
 "https://rausgegangen.de/events/billie-bird-soledad-tour-2026-2/": {
@@ -2853,6 +2880,15 @@
 "ts": 1794979405,
 "venue": "Comedy für Freunde Club"
 },
+"https://rausgegangen.de/events/comedy-fur-freunde-profi-testbuhne-170/": {
+"address": "Candidplatz 9, 81543 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Comedy für Freunde - Profi-Testbühne am 14.12.2026 in München",
+"ts": 1796932385,
+"venue": "Comedy für Freunde Club"
+},
 "https://rausgegangen.de/events/comedy-fur-freunde-profi-testbuhne-176/": {
 "address": "Candidplatz 9, 81543 München",
 "cost": "kostenlos",
@@ -3180,6 +3216,15 @@
 "lng": null,
 "pagetitle": "Definitely Soul live auf dem Schwabinger Weihnachtsmarkt am 12.12.2026 in München",
 "ts": 1796564539,
+"venue": "Schwabinger Weihnachtsmarkt"
+},
+"https://rausgegangen.de/events/definitely-soul-live-auf-dem-schwabinger-weihnachtsmarkt-1/": {
+"address": "Münchner Freiheit 1, 80802 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Definitely Soul live auf dem Schwabinger Weihnachtsmarkt am 12.12.2026 in München",
+"ts": 1796932385,
 "venue": "Schwabinger Weihnachtsmarkt"
 },
 "https://rausgegangen.de/events/demokratie-fitness-11/": {
@@ -3692,6 +3737,15 @@
 "ts": 1796839609,
 "venue": null
 },
+"https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-121/": {
+"address": "Max-Joseph-Platz, 80539 München",
+"cost": "79.90 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Escape the City München: Die vermisste Opernsängerin mit echtem Spielpaket am 11.12.2026 in München",
+"ts": 1796932390,
+"venue": null
+},
 "https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-82/": {
 "address": "Max-Joseph-Platz, 80539 München",
 "cost": "79.90 €",
@@ -3975,6 +4029,15 @@
 "pagetitle": "Film: Lebewohl meine Konkubine (OmU) am 28.11.2026 in München",
 "ts": 1795584607,
 "venue": "Neues Rottmann"
+},
+"https://rausgegangen.de/events/filmgesprach-charles-dickens-der-mann-der-weihnachten-erfand-0/": {
+"address": "Situlistraße 75, 80939 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Filmgespräch: Charles Dickens, der Mann der Weihnachten erfand am 16.12.2026 in München",
+"ts": 1796932386,
+"venue": "Kulturzentrum Mohr-Villa, Erdgeschoss"
 },
 "https://rausgegangen.de/events/filmraihe-2/": {
 "address": null,
@@ -4760,6 +4823,15 @@
 "ts": 1796839609,
 "venue": "Odeonsplatz"
 },
+"https://rausgegangen.de/events/geschichte-live-erleben-mit-historischer-stadtfuhrung-munche-222/": {
+"address": "Odeonsplatz 1, 80539 München",
+"cost": "25.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Geschichte live erleben mit historischer Stadtführung München am 10.12.2026 in München",
+"ts": 1796932388,
+"venue": "Odeonsplatz"
+},
 "https://rausgegangen.de/events/geschichten-uber-fanny-b-0/": {
 "address": "Maximilianstraße 26, 80539 München",
 "cost": "kostenlos",
@@ -4828,6 +4900,15 @@
 "pagetitle": "Glueboys - LIVE 2026 am 01.12.2026 in München",
 "ts": 1796017088,
 "venue": "BACKSTAGE Kultur- und Veranstaltungszentrum"
+},
+"https://rausgegangen.de/events/go-sing-choir-in-der-backstage-arena-munchen-1312-0/": {
+"address": "Reitknechtstraße 6, 80639 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "GO SING CHOIR in der Backstage Arena, München (13.12.) am 13.12.2026 in München",
+"ts": 1796932384,
+"venue": "Backstage Arena"
 },
 "https://rausgegangen.de/events/go-sing-choir-in-der-backstage-arena-munchen-1511-0/": {
 "address": "Reitknechtstraße 6, 80639 München",
@@ -5347,6 +5428,15 @@
 "ts": 1796839609,
 "venue": "München, Schleißheimer Straße"
 },
+"https://rausgegangen.de/events/hippes-historisches-munchen-schwabing-stadtfuhrung-mit-deine-1058/": {
+"address": "Schleißheimer Straße 144, 80797 München",
+"cost": "15.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Hippes & historisches München Schwabing - Stadtführung mit deinem Smartphone am 11.12.2026 in München",
+"ts": 1796932390,
+"venue": "München, Schleißheimer Straße"
+},
 "https://rausgegangen.de/events/historischer-rundgang-im-ehemaligen-zwangsarbeiterinnenlager-2/": {
 "address": "Ehrenbürgstraße 9, 81249 München",
 "cost": "kostenlos",
@@ -5426,6 +5516,15 @@
 "lng": null,
 "pagetitle": "HULLIS - Comedy. Dinner. Show. am 21.11.2026 in München",
 "ts": 1795238226,
+"venue": "HULLIS Die Dinnershow"
+},
+"https://rausgegangen.de/events/hullis-comedy-dinner-show-18/": {
+"address": "Sigmund-Riefler-Bogen, 81829 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "HULLIS - Comedy. Dinner. Show. am 10.12.2026 in München",
+"ts": 1796932386,
 "venue": "HULLIS Die Dinnershow"
 },
 "https://rausgegangen.de/events/hullis-comedy-dinner-show-19/": {
@@ -6017,6 +6116,15 @@
 "ts": 1796361830,
 "venue": null
 },
+"https://rausgegangen.de/events/kindertheater-in-munchen-kleines-theater-im-pfortnerhaus-511/": {
+"address": "Oberföhringer Straße 156, 81925 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Kindertheater in München - Kleines Theater im Pförtnerhaus am 13.12.2026 in München",
+"ts": 1796932388,
+"venue": "Kleines Theater im Pförtnerhaus"
+},
 "https://rausgegangen.de/events/kinky-party-kinky-karneval-festival-edition-20112026-liebers-0/": {
 "address": "Landsberger Straße 212, 80687 München",
 "cost": "kostenlos",
@@ -6486,6 +6594,15 @@
 "ts": 1796839609,
 "venue": "Krimi-Trail München Maxvorstadt"
 },
+"https://rausgegangen.de/events/krimi-trail-munchen-maxvorstadt-spektakularer-kunstraub-255/": {
+"address": "Königsplatz, 80333 München",
+"cost": "7.80 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Krimi-Trail München Maxvorstadt: Spektakulärer Kunstraub am 10.12.2026 in München",
+"ts": 1796932388,
+"venue": "Krimi-Trail München Maxvorstadt"
+},
 "https://rausgegangen.de/events/kuku-schrapnell-liest-gender-punks-0/": {
 "address": "Hans-Preißinger-Straße 8, 81379 München",
 "cost": "6.00 €",
@@ -6832,6 +6949,15 @@
 "lng": null,
 "pagetitle": "Kulinarische Stadtführung - Kultur & Kulinarik neu entdecken am 09.12.2026 in München",
 "ts": 1796839609,
+"venue": "Altstadt München"
+},
+"https://rausgegangen.de/events/kulinarische-stadtfuhrung-kultur-kulinarik-neu-entdecken-185/": {
+"address": "Konigsplatz 1, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Kulinarische Stadtführung - Kultur & Kulinarik neu entdecken am 10.12.2026 in München",
+"ts": 1796932388,
 "venue": "Altstadt München"
 },
 "https://rausgegangen.de/events/kunstharz-jesmonite-basic-workshop-in-munchen-4/": {
@@ -8037,6 +8163,15 @@
 "pagetitle": "SANVT Fit-Lab Pop Up am 14.11.2026 in München",
 "ts": 1794287697,
 "venue": null
+},
+"https://rausgegangen.de/events/saturday-book-club-munich-social-circle-1/": {
+"address": "St.-Anna-Straße 31, 80538 München",
+"cost": "4.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Saturday Book Club",
+"ts": 1796932386,
+"venue": "Laikey Teehaus Munich Social Circle"
 },
 "https://rausgegangen.de/events/saturday-tea-book-club-munich-social-circle-0/": {
 "address": "St.-Anna-Straße 31, 80538 München",
@@ -9322,6 +9457,15 @@
 "ts": 1795152194,
 "venue": "Kunstforum Arabellapark"
 },
+"https://rausgegangen.de/events/weihnachtsliederabend-2/": {
+"address": "Neuhauserstr. 6, 80331 München",
+"cost": "33.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Weihnachtsliederabend am 10.12.2026 in München",
+"ts": 1796932385,
+"venue": "Jesuitenkirche St. Michael"
+},
 "https://rausgegangen.de/events/weihnachtsmarkt-am-chinesischen-turm-11/": {
 "address": "Englischer Garten 3, 80538 München",
 "cost": "kostenlos",
@@ -9356,6 +9500,15 @@
 "lng": null,
 "pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 09.12.2026 in München",
 "ts": 1796657832,
+"venue": "Chinesischer Turm"
+},
+"https://rausgegangen.de/events/weihnachtsmarkt-am-chinesischen-turm-15/": {
+"address": "Englischer Garten 3, 80538 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 10.12.2026 in München",
+"ts": 1796932385,
 "venue": "Chinesischer Turm"
 },
 "https://rausgegangen.de/events/weihnachtsmarkt-am-chinesischen-turm-4/": {
@@ -10014,7 +10167,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "kein Tanz kein Fest Ticketshop",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": null
 },
 "https://t.rausgegangen.de/tickets/shop/p-ludwig-20-ceo-von-gottes-gnaden": {
@@ -10400,7 +10553,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "geister sind auch nur menschen",
-"ts": 1795671330,
+"ts": 1796932384,
 "venue": null
 },
 "https://theaterakademie.de/de/theater/programm/il-trionfo-inventar-eines-lebens": {
@@ -10916,7 +11069,7 @@
 "failed": true,
 "lat": null,
 "lng": null,
-"ts": 1795671319,
+"ts": 1796932377,
 "venue": null
 },
 "https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/2026-12-14-a-christmas-carol?appointment=1402": {
@@ -10994,6 +11147,15 @@
 "lat": null,
 "lng": null,
 "ts": 1793682788,
+"venue": null
+},
+"https://www.amerikahaus.de/ueber-uns/news/winterpause-2026-2027": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Das Amerikahaus geht in die Winterpause",
+"ts": 1796932377,
 "venue": null
 },
 "https://www.antike-am-koenigsplatz.mwn.de/en/event/upcoming-special-exhibition-collecting-with-style-caroline-murat-ludwig-i-and-antiquity/": {
@@ -12502,7 +12664,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "bayme vbm Training: Ergonomische Arbeitssysteme 1/2027",
-"ts": 1795671318,
+"ts": 1796932376,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Arbeitsorganisation/Ergonomie/Ergonomische-Arbeitssysteme-digital-2-2026.jsp": {
@@ -12661,7 +12823,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Trainingsreihe - Weiterbildung systematisch gestalten 2027",
-"ts": 1795671318,
+"ts": 1796932375,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/International/Beschaeftigung-weltweit/VA-Arbeitsrecht-in-Grossbritannien-2027.jsp": {
@@ -12868,6 +13030,15 @@
 "ts": 1796839568,
 "venue": null
 },
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Arbeitnehmerkommunikation/Industriemeistertage-2027.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Kooperation Industriemeistertag 2027 - Jetzt anmelden",
+"ts": 1796932376,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Entgelttransparenz/Das-Kienbaum-Pay-Equity-Tool-–-Eine-Option-fuer-die-Berichterstattung-1-2027.jsp": {
 "address": null,
 "cost": null,
@@ -12875,6 +13046,15 @@
 "lng": null,
 "pagetitle": "Das Kienbaum Pay Equity Tool – Eine Option für die Berichterstattung",
 "ts": 1796361815,
+"venue": null
+},
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Entgelttransparenz/Das-Kienbaum-Pay-Equity-Tool-–-Eine-Option-fuer-die-Berichterstattung-2-2027.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Das Kienbaum Pay Equity Tool – Eine Option für die Berichterstattung",
+"ts": 1796932376,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Leistungsbeurteilung-nach-dem-ERA-TV-–-Vertiefung-fuer-HR-und-Management-digital-1-2027.jsp": {
@@ -12892,7 +13072,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Digitalisierung der tariflichen Leistungsbeurteilung mit SAP",
-"ts": 1794808226,
+"ts": 1796932376,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Mit-Tarifbindung/ERA-Eingruppierung-–-Vertiefung-für-HR-Süd-2026.jsp": {
@@ -12910,7 +13090,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "bayme vbm Training: Eingruppierung nach dem ERA-Tarifvertrag (ERA-TV)",
-"ts": 1794374507,
+"ts": 1796932375,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Mit-Tarifbindung/Eingruppierung-nach-dem-ERA-TV-digital-5-2026.jsp": {
@@ -12940,6 +13120,15 @@
 "ts": 1796477536,
 "venue": null
 },
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Mit-Tarifbindung/Leistungsbeurteilung-nach-dem-ERA-TV-–-Vertiefung-fuer-HR-und-Management-digital-1-2027.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Leistungsbeurteilung nach dem ERA-TV – Vertiefung für HR + Management",
+"ts": 1796932376,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/Entgelt-Leistungen/Entgelt/Ohne-Tarifbindung/Vergüten-mit-System-Süd-2026.jsp": {
 "address": null,
 "cost": null,
@@ -12964,7 +13153,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Online-Format zur Vernetzung von Unternehmen für Personaltransfer",
-"ts": 1795671318,
+"ts": 1796932375,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/HR-organisieren/Arbeitsrecht-in-der-M-E-Industrie-1-2027-13.jsp": {
@@ -12974,6 +13163,15 @@
 "lng": null,
 "pagetitle": "bayme vbm zertifizierter Weiterbildungslehrgang M+E",
 "ts": 1796839568,
+"venue": null
+},
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/HR-organisieren/Arbeitsrecht-in-der-M-E-Industrie-1-2027-5.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "bayme vbm zertifizierter Weiterbildungslehrgang M+E",
+"ts": 1796932376,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/HR-organisieren/Arbeitsrecht-in-der-M-E-Industrie-3-2026-10.jsp": {
@@ -13078,7 +13276,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "bayme vbm Training: Leistungsbeurteilung nach dem ERA-TV",
-"ts": 1794547317,
+"ts": 1796932375,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Tarif/M-E-Flächentarifverträge/Tarif-Vergütung/Leistungsbeurteilung-nach-dem-ERA-TV-digital-4-2026.jsp": {
@@ -13167,6 +13365,15 @@
 "lng": null,
 "pagetitle": "bayme vbm Forum Personal München-Oberbayern 3/2026",
 "ts": 1794808225,
+"venue": null
+},
+"https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/Praxisnetzwerk-Personal-Schwaben-1-2027.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "bayme vbm Praxisnetzwerk Personal Schwaben 1/2027 am 23.02.2027",
+"ts": 1796932376,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/Psychologische-Grundlagen-fuer-Fuehrungskraefte.jsp": {
@@ -14098,7 +14305,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Champagner und Kulinarik mit Taittinger erleben  -  Bergson",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/champagne-and-dine-19-februar-2027": {
@@ -14242,7 +14449,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Harald Lesch & Axel Kleidon: Klima und Energie in der Bergson Akademie  -  Bergson",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/die-usa-nach-den-midterms": {
@@ -14902,6 +15109,24 @@
 "ts": 1793806623,
 "venue": "Bergson Kunstkraftwerk"
 },
+"https://www.bergson.com/event/lucky-punch-17-januar-2027": {
+"address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+"cost": "29 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Comedy im Bergson",
+"ts": 1796932390,
+"venue": "Bergson Kunstkraftwerk"
+},
+"https://www.bergson.com/event/lucky-punch-21-februar-2027": {
+"address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+"cost": "29 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Comedy im Bergson",
+"ts": 1796932390,
+"venue": "Bergson Kunstkraftwerk"
+},
 "https://www.bergson.com/event/lucky-punch-22-november-2026-1": {
 "address": "Am Bergson Kunstkraftwerk 2, 81245 München",
 "cost": null,
@@ -14944,7 +15169,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Meister Bumeder: Kabarett und Stand-Up Comedy  -  Bergson",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/melanie-raabe-daisy-und-all-deine-geheimnisse-werden-mir-gehoeren-14-januar-2027": {
@@ -14981,6 +15206,15 @@
 "lng": null,
 "pagetitle": "Live-Stand-up-Comedy von Münchens mehrfach ausgezeichnetem Comedian  -  Bergson",
 "ts": 1796361840,
+"venue": "Bergson Kunstkraftwerk"
+},
+"https://www.bergson.com/event/natalie-amiri-unsere-fantastische-freiheit-11-maerz-2027": {
+"address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+"cost": "20 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Ein kraftvoller Appell für Zivilcourage von Bestsellerautorin Natalie Amiri  -  Bergson",
+"ts": 1796932390,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/neujahrskonzert-der-bergson-phil-mit-neuem-programm": {
@@ -15698,7 +15932,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Datong",
-"ts": 1795671322,
+"ts": 1796932378,
 "venue": "Zum Jubiläum der Schenkung von zehn chinesischen Instrumenten vor 100 Jahren an das Deutsche Museum,"
 },
 "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/der-fingerabdruck-der-materie": {
@@ -15812,7 +16046,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "089 Kult Faschingsparty",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/acoustic-caravan-brillante/": {
@@ -16010,7 +16244,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Das Ratschkartell",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/das-ratschkartell-23-02-2027/": {
@@ -16019,7 +16253,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Das Ratschkartell",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/das-ratschkartell-26-11-2026/": {
@@ -16307,7 +16541,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kinderfasching",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/konzertante-aneignung-eine-musikalische-frechheit/": {
@@ -16595,7 +16829,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sebastian Fitzeks Die Einladung",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Theatersaal"
 },
 "https://www.deutsches-theater.de/sisters-in-crime/": {
@@ -16613,7 +16847,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sky du Mont – Best of",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/solaire/": {
@@ -16677,6 +16911,15 @@
 "lng": null,
 "pagetitle": "Patrick Stanke präsentiert: The Leading Ladies",
 "ts": 1795843433,
+"venue": "Silbersaal"
+},
+"https://www.deutsches-theater.de/the-munich-harmonists/": {
+"address": null,
+"cost": "29,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "„Als ich neulich durch München ging“",
+"ts": 1796932390,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/the-roaring-twenties-tanzgala/": {
@@ -16803,6 +17046,24 @@
 "lng": null,
 "pagetitle": "virtuelles DSW Anlegerforum",
 "ts": 1795671319,
+"venue": "Online"
+},
+"https://www.dsw-info.de/dsw-events/anlegerforen/detail/virtuelles-dsw-anlegerforum-mit-der-basf-se": {
+"address": null,
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Virtuelles DSW Anlegerforum mit der BASF SE",
+"ts": 1796932376,
+"venue": "Online"
+},
+"https://www.dsw-info.de/dsw-events/anlegerforen/detail/virtuelles-dsw-anlegerforum-mit-der-talanx-ag": {
+"address": null,
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Virtuelles DSW Anlegerforum mit der Talanx AG",
+"ts": 1796932376,
 "venue": "Online"
 },
 "https://www.eatutzing.de/veranstaltung/1-kammerkonzert-des-symphonieorchesters-des-br-10/": {
@@ -17302,7 +17563,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mo 14.12.2026 - The Tubs @ Feierwerk München",
-"ts": 1795671328,
+"ts": 1796932384,
 "venue": "Tickets Mo."
 },
 "https://www.feierwerk.de/konzert-kulturprogramm/detail/15-01-2027_gg-soprano-release-show": {
@@ -17509,6 +17770,15 @@
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
 "ts": 1796192975,
+"venue": null
+},
+"https://www.fraunhofertheater.de/spielplan/cpevent/2555e3d4-adc8-4f53-8dea-1806fa7ea0c8": {
+"address": "Fraunhoferstr. 9, 80469 München",
+"cost": "20 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Spielplan Theater im Fraunhofer",
+"ts": 1796932390,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/280532d7-f439-4cd6-90fd-e728a310e9d1": {
@@ -17751,7 +18021,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/60242558-fa3c-47d1-b4aa-ec110d5206b3": {
@@ -17977,6 +18247,24 @@
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
 "ts": 1793715583,
+"venue": null
+},
+"https://www.fraunhofertheater.de/spielplan/cpevent/9f49521c-9648-4460-ab6d-8c6119362480": {
+"address": "Fraunhoferstr. 9, 80469 München",
+"cost": "16 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Spielplan Theater im Fraunhofer",
+"ts": 1796932390,
+"venue": null
+},
+"https://www.fraunhofertheater.de/spielplan/cpevent/a106acd8-ef48-4555-97b1-a2e4efd7b01b": {
+"address": "Fraunhoferstr. 9, 80469 München",
+"cost": "20 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Spielplan Theater im Fraunhofer",
+"ts": 1796932390,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/a1a94f91-5274-4756-ae7b-ae2112f4c352": {
@@ -18237,7 +18525,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/e0e56d6a-9b77-4b8c-bae5-39519eabd670": {
@@ -18282,7 +18570,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1795671336,
+"ts": 1796932390,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/e77fe2ad-d660-42e6-af11-4997fe0e2798": {
@@ -18480,6 +18768,15 @@
 "ts": 1796839609,
 "venue": null
 },
+"https://www.gasteig.de/veranstaltungen/dezember-zusammen-mit-o-r-t/": {
+"address": "München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Dezember zusammen mit O.R.T. - Gasteig München",
+"ts": 1796932384,
+"venue": "Community Lab, Gasteig Motorama"
+},
 "https://www.gasteig.de/veranstaltungen/future-of-europe-the-city-we-share/": {
 "address": "München",
 "cost": "kostenlos",
@@ -18567,6 +18864,15 @@
 "lng": null,
 "pagetitle": "Olli Schulz - Gasteig München",
 "ts": 1794374511,
+"venue": null
+},
+"https://www.gasteig.de/veranstaltungen/opern-auf-bayrisch/": {
+"address": null,
+"cost": "39.8 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Opern auf Bayrisch: Der Ring in einem Aufwasch - Gasteig München",
+"ts": 1796932384,
 "venue": null
 },
 "https://www.gasteig.de/veranstaltungen/orchestre-national-de-france/": {
@@ -19323,6 +19629,15 @@
 "ts": 1795843412,
 "venue": "Hanns-Seidel-Stiftung e.V. Konferenzzentrum München"
 },
+"https://www.hss.de/veranstaltungen/innere-staerke-unter-extremen-druck-gesellschaftliche-resilienz-und-die-rolle-der-blaulichtorganisationen-3260304206": {
+"address": "Lazarettstr. 33, 80636 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungen",
+"ts": 1796932378,
+"venue": "Hanns-Seidel-Stiftung e.V. Konferenzzentrum München"
+},
 "https://www.hss.de/veranstaltungen/next-generation-erklaer-mir-mal-die-finanzwelt-3260302412/": {
 "address": "Lazarettstr. 33, 80636 München",
 "cost": null,
@@ -19399,7 +19714,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Einstiegsseminar für Existenzgründer im Handwerk in München",
-"ts": 1795671318,
+"ts": 1796932375,
 "venue": "Online"
 },
 "https://www.hwk-muenchen.de/termine/handwerk-trifft-forschung-universitaet-der-bundeswehr-74,0,evedetail.html?eve=5208": {
@@ -22609,6 +22924,15 @@
 "ts": 1795152190,
 "venue": "Hörsaal M 118 Geschwister-Scholl-Platz 1 80539 München"
 },
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/europas-verschobene-politik-0c2909db.html": {
+"address": null,
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Europas verschobene Politik",
+"ts": 1796932378,
+"venue": "Hörsaal M 118 Geschwister-Scholl-Platz 1 80539 München"
+},
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/evolution-oder-schoepfung-versuch-einer-synthese-b72bd557.html": {
 "address": null,
 "cost": null,
@@ -23371,6 +23695,15 @@
 "lng": null,
 "ts": 1793548407,
 "venue": "Innenhof"
+},
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/the-genetics-of-epigenetics-b51db730.html": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "The genetics of epigenetics",
+"ts": 1796932378,
+"venue": "Gene Center, Lynen Lecture Room Feodor-Lynen-Straße 25 81377 München"
 },
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/the-geography-of-resilience-d887f193.html": {
 "address": "Raum C106 Luisenstraße 37, 80333 München",
@@ -24381,6 +24714,15 @@
 "ts": 1796657829,
 "venue": "gehölz"
 },
+"https://www.meetup.com/social-circle-munich/events/317607051/": {
+"address": "Im Innenhof, Pfisterstraße 9+11, 80331 München, Germany, München, BY, München",
+"cost": "150.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Healthy Pub Crawl, Sat, Dec 12, 2026, 4:30 PM",
+"ts": 1796932384,
+"venue": "Bar Valentin"
+},
 "https://www.meetup.com/sremuc/events/317132304/": {
 "address": "Erika-Mann-Straße 33, 80636 München, Germany, München, BY, München",
 "cost": "150.00 €",
@@ -24912,6 +25254,15 @@
 "lng": null,
 "pagetitle": "Alfred Dorfer - Programm - Kammerspiele",
 "ts": 1796107344,
+"venue": null
+},
+"https://www.muenchner-kammerspiele.de/de/programm/31331-manuel-rubey-und-simon-schwarz-das-restaurant": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Manuel Rubey und Simon Schwarz – Das Restaurant - Programm - Kammerspiele",
+"ts": 1796932378,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/31331-manuel-rubey-und-simon-schwarz-das-restaurant?activity=50736": {
@@ -26876,7 +27227,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "16 Horsepower · 20.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/1986zig-2027-04-28": {
@@ -26885,7 +27236,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "1986zig · 28.04.2027 · Muffathalle (verlegt aus der Tonhalle) – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle (verlegt aus der Tonhalle)"
 },
 "https://www.muffatwerk.de/de/events/alexandra-kay-2027-04-01": {
@@ -26894,7 +27245,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Alexandra Kay · 01.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/alless-2027-04-18": {
@@ -26903,7 +27254,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Alless. · 18.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/altin-guen-2027-04-26": {
@@ -26912,7 +27263,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Altin Gün · 26.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/amble-2027-02-13": {
@@ -26921,7 +27272,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Amble · 13.02.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/ami-warning-2027-05-01": {
@@ -26930,7 +27281,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ami Warning · 01.05.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/anais-2027-01-15": {
@@ -26939,7 +27290,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "anaïs · 15.01.2027 · Technikum (verlegt aus dem Strom) – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Technikum (verlegt aus dem Strom)"
 },
 "https://www.muffatwerk.de/de/events/anda-morts-2027-03-04": {
@@ -26948,7 +27299,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Anda Morts · 04.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/anyalise-the-body-club-night-2027-01-29": {
@@ -26975,7 +27326,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Basement · 05.02.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/belle-sebastian-2026-12-01": {
@@ -26993,7 +27344,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Betterov · 07.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/blackout-problems-2026-12-19": {
@@ -27002,7 +27353,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Blackout Problems · 19.12.2026 · Muffathalle – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/blanco-white-2027-03-05": {
@@ -27011,7 +27362,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Blanco White · 05.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/boris-grebenshchikov-bg-2027-01-19": {
@@ -27029,7 +27380,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Briada & Schwestern · 15.12.2026 · Ampere – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/bulgarian-cartrader-2026-11-20": {
@@ -27047,7 +27398,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Buntspecht · 08.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/cardinal-black-2027-05-05": {
@@ -27056,7 +27407,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Cardinal Black · 05.05.2027 · Ampere – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/carla-ahad-2027-04-02": {
@@ -27065,7 +27416,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Carla Ahad · 02.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/carlo5-2027-04-15": {
@@ -27074,7 +27425,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Carlo5 · 15.04.2027 · Technikum – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Technikum"
 },
 "https://www.muffatwerk.de/de/events/caro-fux-2027-11-27": {
@@ -27092,7 +27443,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Cascada · 23.01.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/catt-2027-01-28": {
@@ -27101,7 +27452,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Catt · 28.01.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/chapo102-2026-11-27": {
@@ -27119,7 +27470,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Clara Louise · 07.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/culcha-candela-2027-03-19": {
@@ -27155,7 +27506,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Delta Goodrem · 12.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/deutsche-box-poetry-slam-meisterschaft-2027-2027-01-29": {
@@ -27164,17 +27515,17 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Deutsche Box-Poetry Slam-Meisterschaft 2027 · 29.01.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/dominik-hartz-2027-03-07": {
-"address": "Zellstraße 4, 81667 München",
+"address": "München",
 "cost": "43,50 €",
 "lat": null,
 "lng": null,
-"pagetitle": "Dominik Hartz · 07.03.2027 · Hansa 39 (verlegt aus der Muffathalle) – Muffatwerk",
-"ts": 1795671325,
-"venue": "Hansa 39 (verlegt aus der Muffathalle)"
+"pagetitle": "Dominik Hartz · 07.03.2027 · Hansa 39 – Muffatwerk",
+"ts": 1796932380,
+"venue": "Hansa 39"
 },
 "https://www.muffatwerk.de/de/events/doubtboy-goldy-mp3-2026-12-19": {
 "address": "Zellstraße 4, 81667 München",
@@ -27191,7 +27542,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Editors · 07.02.2027 · Zenith – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Zenith"
 },
 "https://www.muffatwerk.de/de/events/egofm-fest-2027-2027-04-03": {
@@ -27200,7 +27551,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "egoFM Fest 2027 · 03.04.2027 · Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Muffatwerk"
 },
 "https://www.muffatwerk.de/de/events/electric-light-orchestra-experience-feat-phil-bates-cutting-crew-2027-05-06": {
@@ -27209,7 +27560,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Electric Light Orchestra Experience feat. Phil Bates & Cutting Crew · 06.05.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/ella-stern-2026-11-29": {
@@ -27227,7 +27578,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ellice · 27.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/florian-kuenstler-2027-04-19": {
@@ -27236,7 +27587,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Florian Künstler · 19.04.2027 · Muffathalle (verlegt aus der Tonhalle) – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle (verlegt aus der Tonhalle)"
 },
 "https://www.muffatwerk.de/de/events/fortuna-ehrenfeld-2027-03-19": {
@@ -27245,7 +27596,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Fortuna Ehrenfeld · 19.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/get-well-soon-2027-02-02": {
@@ -27254,7 +27605,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Get Well Soon · 02.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/gisbert-zu-knyphausen-2027-05-06": {
@@ -27264,6 +27615,15 @@
 "lng": null,
 "pagetitle": "Gisbert zu Knyphausen · 06.05.2027 · Ampere – Muffatwerk",
 "ts": 1795843414,
+"venue": "Ampere"
+},
+"https://www.muffatwerk.de/de/events/gostosinho-brasil-experience-2026-12-19": {
+"address": "Zellstraße 4, 81667 München",
+"cost": "ab 15 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Gostosinho – Brasil Experience · 19.12.2026 · Ampere – Muffatwerk",
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/gotts-street-park-2026-12-07": {
@@ -27281,7 +27641,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Graveyard & Blues Pills · 13.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/gringo-mayer-und-die-kegelband-2027-02-24": {
@@ -27290,7 +27650,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gringo Mayer und die Kegelband · 24.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/hannes-wittmer-2027-04-05": {
@@ -27317,7 +27677,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Heather Nova · 26.02.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/henge-2027-02-16": {
@@ -27326,7 +27686,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Henge · 16.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/herbst-2027-03-24": {
@@ -27335,7 +27695,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "herbst · 24.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/ider-2027-04-16": {
@@ -27353,7 +27713,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Isar Slam · 14.12.2026 · Ampere – Muffatwerk",
-"ts": 1795671322,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/isar-slam-2027-01-18": {
@@ -27362,7 +27722,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Isar Slam · 18.01.2027 · Ampere – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/jadu-heart-2027-04-27": {
@@ -27380,7 +27740,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Jake Vaadeland and the Sturgeon River Boys · 03.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/jas-2026-11-26": {
@@ -27407,7 +27767,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Jazzkantine · 22.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/josh-2027-04-24": {
@@ -27434,7 +27794,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Julia Engelmann · 02.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/juse-ju-2027-02-05": {
@@ -27443,7 +27803,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Juse Ju · 05.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/kahraman-deniz-2027-02-14": {
@@ -27461,7 +27821,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kahraman Deniz · 14.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/kalle-nio-fernando-melo-2027-01-26": {
@@ -27479,7 +27839,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Karate Andi · 12.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/kaset-munich-2026-12-11": {
@@ -27497,7 +27857,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kat Frankie - B O D I E S · 14.02.2027 · Isarphilharmonie – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Isarphilharmonie"
 },
 "https://www.muffatwerk.de/de/events/katzenclub-x-greyscale-2027-02-19": {
@@ -27542,7 +27902,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Kokonelle & ROPA.,  MARY JANE, TrueMendous · 04.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/kool-g-rap-2027-03-19": {
@@ -27560,7 +27920,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lauren Sanderson · 17.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/laurenz-nikolaus-2027-04-21": {
@@ -27569,7 +27929,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Laurenz Nikolaus · 21.04.2027 · Muffathalle (verlegt aus dem Ampere) – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle (verlegt aus dem Ampere)"
 },
 "https://www.muffatwerk.de/de/events/leila-2027-03-03": {
@@ -27578,7 +27938,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Leila · 03.03.2027 · Kranhalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Kranhalle"
 },
 "https://www.muffatwerk.de/de/events/lena-linus-2027-02-25": {
@@ -27587,7 +27947,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lena&Linus · 25.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/leo-middea-2027-04-09": {
@@ -27596,7 +27956,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Leo Middea · 09.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/leoniden-2027-03-31": {
@@ -27605,7 +27965,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Leoniden · 31.03.2027 · Tonhalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Tonhalle"
 },
 "https://www.muffatwerk.de/de/events/leony-2027-04-06": {
@@ -27614,7 +27974,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Leony · 06.04.2027 · Tonhalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Tonhalle"
 },
 "https://www.muffatwerk.de/de/events/leslie-mandoki-2027-05-02": {
@@ -27623,7 +27983,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Leslie Mandoki · 02.05.2027 · Ampere – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/levin-liam-2027-01-20": {
@@ -27632,7 +27992,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Levin Liam · 20.01.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/levka-2027-02-23": {
@@ -27641,7 +28001,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Levka · 23.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/liaze-2027-02-22": {
@@ -27650,7 +28010,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Liaze · 22.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/lilli-2027-04-11": {
@@ -27659,7 +28019,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lilli · 11.04.2027 · Milla – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Milla"
 },
 "https://www.muffatwerk.de/de/events/lovesick-x-goats-2027-01-30": {
@@ -27668,7 +28028,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lovesick x GOATS · 30.01.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/luca-vasta-2027-03-07": {
@@ -27677,7 +28037,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Luca Vasta · 07.03.2027 · Technikum – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Technikum"
 },
 "https://www.muffatwerk.de/de/events/luna-simao-2027-04-11": {
@@ -27695,7 +28055,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Madeline Juno · 01.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/manfred-mann-s-earth-band-2027-01-14": {
@@ -27704,7 +28064,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Manfred Mann's Earth Band · 14.01.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/matt-simons-2027-05-15": {
@@ -27731,7 +28091,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Max von Milland & Die Brennenden Herzen · 04.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/mc-windhund-2027-02-11": {
@@ -27740,7 +28100,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "MC Windhund · 11.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/mcnd-devil-youth-club-2026-12-02": {
@@ -27758,7 +28118,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Michael Schulte · 15.02.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/midge-ure-band-electronica-2027-03-08": {
@@ -27767,7 +28127,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Midge Ure & Band Electronica · 08.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/mighty-oaks-2026-12-07": {
@@ -27785,7 +28145,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mika Noé · 15.12.2026 · Technikum – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Technikum"
 },
 "https://www.muffatwerk.de/de/events/mola-2026-12-20": {
@@ -27794,7 +28154,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mola · 20.12.2026 · Muffathalle – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/monet192-2027-04-22": {
@@ -27803,7 +28163,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Monet192 · 22.04.2027 · Tonhalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Tonhalle"
 },
 "https://www.muffatwerk.de/de/events/monika-roscher-bigband-2027-04-09": {
@@ -27812,7 +28172,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Monika Roscher Bigband · 09.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/mor-ve-oetesi-2026-12-13": {
@@ -27821,7 +28181,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mor ve Ötesi · 13.12.2026 · Muffathalle – Muffatwerk",
-"ts": 1795671322,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/mor-ve-oetesi-2026-12-14": {
@@ -27830,7 +28190,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Mor ve Ötesi · 14.12.2026 · Muffathalle – Muffatwerk",
-"ts": 1795671322,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/moritz-ostruschnjak-2027-01-12": {
@@ -27866,7 +28226,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Munich Rocks! - Fun For Free · 21.01.2027 · Ampere – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/naft-2027-03-30": {
@@ -27875,7 +28235,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Naft · 30.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/nahko-2027-03-21": {
@@ -27884,7 +28244,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Nahko · 21.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/ness-2027-03-11": {
@@ -27893,7 +28253,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Ness · 11.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/nouvelle-vague-2027-04-11": {
@@ -27902,7 +28262,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Nouvelle Vague · 11.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/og-lu-2027-02-09": {
@@ -27938,7 +28298,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Old but Gold · 12.12.2026 · Muffatwerk All-Area",
-"ts": 1795671322,
+"ts": 1796932378,
 "venue": "Muffatwerk All-Area"
 },
 "https://www.muffatwerk.de/de/events/palace-2027-03-14": {
@@ -27947,7 +28307,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Palace · 14.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/pascow-2027-05-07": {
@@ -27983,7 +28343,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Queenz Of Piano · 15.01.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/radio-gong-ue30-party-2026-12-05": {
@@ -28010,7 +28370,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Raf · 04.05.2027 · Ampere – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/rapk-2027-04-15": {
@@ -28019,7 +28379,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "RapK · 15.04.2027 · Ampere (verlegt aus dem Technikum) – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Ampere (verlegt aus dem Technikum)"
 },
 "https://www.muffatwerk.de/de/events/rave-love-muenchen-2027-2027-04-02": {
@@ -28037,7 +28397,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Razz · 20.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/riku-rajamaa-2027-04-14": {
@@ -28046,7 +28406,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Riku Rajamaa · 14.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/rin-2026-11-20": {
@@ -28064,7 +28424,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Robert Finley · 09.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/rodrigo-y-gabriela-2027-04-25": {
@@ -28073,7 +28433,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Rodrigo y Gabriela · 25.04.2027 · Technikum – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Technikum"
 },
 "https://www.muffatwerk.de/de/events/royal-blood-2027-03-03": {
@@ -28082,7 +28442,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Royal Blood · 03.03.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/russ-ballard-band-2027-04-29": {
@@ -28091,7 +28451,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Russ Ballard & Band · 29.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/sammy-rae-the-friends-2027-04-17": {
@@ -28100,7 +28460,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sammy Rae & The Friends · 17.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/samy-deluxe-x-dj-desue-2027-05-03": {
@@ -28109,7 +28469,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Samy Deluxe x DJ Desue · 03.05.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/saustoimusi-2026-12-20": {
@@ -28118,7 +28478,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Saustoimusi · 20.12.2026 · Ampere – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/scala-kolacny-brothers-2027-02-28": {
@@ -28127,7 +28487,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Scala & Kolacny Brothers · 28.02.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/schandmaul-2027-03-20": {
@@ -28145,7 +28505,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Silvesterparty · 31.12.2026 · Muffatwerk All-Area",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Muffatwerk All-Area"
 },
 "https://www.muffatwerk.de/de/events/so-soon-2027-01-30": {
@@ -28172,7 +28532,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Sophie Hunger · 05.04.2027 · Isarphilharmonie – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Isarphilharmonie"
 },
 "https://www.muffatwerk.de/de/events/soul-kitchen-band-2027-02-26": {
@@ -28181,7 +28541,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Soul Kitchen Band · 26.02.2027 · Ampere – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/staubkind-2027-01-23": {
@@ -28190,7 +28550,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Staubkind · 23.01.2027 · Ampere – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/the-coronas-2027-05-03": {
@@ -28199,7 +28559,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Coronas · 03.05.2027 · Ampere – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/the-pineapple-thief-2027-04-14": {
@@ -28208,7 +28568,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Pineapple Thief · 14.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/the-revival-tour-2026-12-02": {
@@ -28226,7 +28586,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Slow Show · 08.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932381,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/the-tallest-man-on-earth-2027-02-18": {
@@ -28235,7 +28595,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Tallest Man On Earth · 18.02.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/the-tiger-lillies-2027-04-26": {
@@ -28244,7 +28604,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Tiger Lillies · 26.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/thorsteinn-einarsson-2027-04-25": {
@@ -28253,7 +28613,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Thorsteinn Einarsson · 25.04.2027 · Strom – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Strom"
 },
 "https://www.muffatwerk.de/de/events/thylacine-2027-03-17": {
@@ -28262,7 +28622,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Thylacine · 17.03.2027 · Technikum – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Technikum"
 },
 "https://www.muffatwerk.de/de/events/tindersticks-2027-04-16": {
@@ -28271,7 +28631,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tindersticks · 16.04.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/tonic-walter-2026-12-06": {
@@ -28289,7 +28649,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tränen · 07.03.2027 · Ampere – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932380,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/trettmann-2027-04-02": {
@@ -28298,7 +28658,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Trettmann · 02.04.2027 · Zenith – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Zenith"
 },
 "https://www.muffatwerk.de/de/events/tricky-2027-01-30": {
@@ -28307,7 +28667,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tricky · 30.01.2027 · Muffathalle – Muffatwerk",
-"ts": 1795671324,
+"ts": 1796932379,
 "venue": "Muffathalle"
 },
 "https://www.muffatwerk.de/de/events/tulpe-2027-05-01": {
@@ -28316,7 +28676,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tulpe · 01.05.2027 · Ampere – Muffatwerk",
-"ts": 1795671327,
+"ts": 1796932383,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/venjent-2026-11-30": {
@@ -29924,7 +30284,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "viko & penglord · 13.12.2026 · Ampere – Muffatwerk",
-"ts": 1795671322,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/wishbone-ash-2027-01-25": {
@@ -29933,7 +30293,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Wishbone Ash · 25.01.2027 · Ampere – Muffatwerk",
-"ts": 1795671323,
+"ts": 1796932378,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/xavi-2027-04-20": {
@@ -29942,7 +30302,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Xavi · 20.04.2027 · Ampere – Muffatwerk",
-"ts": 1795671326,
+"ts": 1796932382,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/yosho-2027-03-19": {
@@ -29951,7 +30311,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Yosho · 19.03.2027 · Strom (verlegt vom Ampere) – Muffatwerk",
-"ts": 1795671325,
+"ts": 1796932381,
 "venue": "Strom (verlegt vom Ampere)"
 },
 "https://www.muffatwerk.de/de/events/zeck-2026-12-01": {
@@ -30155,7 +30515,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Healthcare Happy Hour – HHH",
-"ts": 1795671318,
+"ts": 1796932375,
 "venue": "M1 Munich Medical Alliance"
 },
 "https://www.munich-startup.de/events/how-to-boost-your-startups-value-with-patents": {
@@ -30607,7 +30967,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tutorial: Mitarbeiter einstellen, Arbeitsverhältnisse gestalten",
-"ts": 1795671318,
+"ts": 1796932375,
 "venue": "Online"
 },
 "https://www.munich-startup.de/events/tutorial-patentstrategien-fuer-startups": {
@@ -30788,12 +31148,48 @@
 "ts": 1796107324,
 "venue": "Online"
 },
+"https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-10": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Webinar: Erfolgreich gründen",
+"ts": 1796932375,
+"venue": "Online"
+},
+"https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-11": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Webinar: Erfolgreich gründen",
+"ts": 1796932375,
+"venue": "Online"
+},
 "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-1126": {
 "address": null,
 "cost": null,
 "lat": null,
 "lng": null,
 "ts": 1793548316,
+"venue": "Online"
+},
+"https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-12": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Webinar: Erfolgreich gründen",
+"ts": 1796932375,
+"venue": "Online"
+},
+"https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-13": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Webinar: Erfolgreich gründen",
+"ts": 1796932375,
 "venue": "Online"
 },
 "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-2": {
@@ -31080,6 +31476,24 @@
 "pagetitle": "| Petra Kelly Stiftung",
 "ts": 1796839569,
 "venue": "Impact Hub Traunstein (Im Lehmhaus am Campus St. Michael)"
+},
+"https://www.petrakellystiftung.de/de/afar/event/kontern-statt-schweigen-rechte-rhetorik-und-wie-wir-darauf-reagieren-koennen-1": {
+"address": "Schumannstraße 8, 10117 Berlin",
+"cost": "30 €",
+"lat": null,
+"lng": null,
+"pagetitle": "| Petra Kelly Stiftung",
+"ts": 1796932378,
+"venue": "▶ Online-Veranstaltung"
+},
+"https://www.petrakellystiftung.de/de/afar/event/nachgefragt-gespraeche-mit-unseren-auslandsbueros-6": {
+"address": "Schumannstraße 8, 10117 Berlin",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "| Petra Kelly Stiftung",
+"ts": 1796932378,
+"venue": "▶ Online-Veranstaltung"
 },
 "https://www.petrakellystiftung.de/de/afar/event/nasser-klimaschuetzer-das-murnauer-moos": {
 "address": "Schumannstraße 8, 10117 Berlin",
@@ -32686,6 +33100,15 @@
 "ts": 1793548600,
 "venue": "Kranhalle, Feierwerk"
 },
+"https://www.songkick.com/concerts/43091560-northlane-at-tonhalle-kultfabrik?utm_medium=organic&utm_source=microformat": {
+"address": "Grafinger Strasse 6, 81671 Munich",
+"cost": null,
+"lat": 48.12375,
+"lng": 11.60761,
+"pagetitle": "Northlane at Tonhalle - Kultfabrik (16 Dec 2026)",
+"ts": 1796932384,
+"venue": "Tonhalle - Kultfabrik"
+},
 "https://www.songkick.com/concerts/43094154-andreas-gabalier-at-deutsches-theater-munchen?utm_medium=organic&utm_source=microformat": {
 "address": "Schwanthaler Straße 13, 80336 Munich",
 "cost": "204.90 €",
@@ -32694,6 +33117,15 @@
 "pagetitle": "Andreas Gabalier at Deutsches Theater München (16 Nov 2026)",
 "ts": 1794374511,
 "venue": "Deutsches Theater München"
+},
+"https://www.songkick.com/concerts/43094838-dayseeker-at-tonhalle-munchen?utm_medium=organic&utm_source=microformat": {
+"address": "Atelierstraße 24, 81671 Munich",
+"cost": "50.25 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Dayseeker at TonHalle München (16 Dec 2026)",
+"ts": 1796932384,
+"venue": "TonHalle München"
 },
 "https://www.songkick.com/concerts/43097714-rising-insane-at-club-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
@@ -32877,6 +33309,15 @@
 "pagetitle": "Hi! Spencer at Halle, Backstage (14 Nov 2026)",
 "ts": 1794287695,
 "venue": "Halle, Backstage"
+},
+"https://www.songkick.com/concerts/43128213-briada-at-ampere-muffatwerk?utm_medium=organic&utm_source=microformat": {
+"address": "Zellstr. 4, 81667 Munich",
+"cost": "28.05 €",
+"lat": 48.13279,
+"lng": 11.58904,
+"pagetitle": "BRIADA at Ampere / Muffatwerk (15 Dec 2026)",
+"ts": 1796932384,
+"venue": "Ampere / Muffatwerk"
 },
 "https://www.songkick.com/concerts/43128216-kid-kapichi-at-strom?utm_medium=organic&utm_source=microformat": {
 "address": "Lindwurmstraße 88, 80337 Munich",
@@ -34119,6 +34560,15 @@
 "pagetitle": "Death Angel at Werk, Backstage (06 Dec 2026)",
 "ts": 1796107353,
 "venue": "Werk, Backstage"
+},
+"https://www.songkick.com/concerts/43327213-mika-noe-at-technikum?utm_medium=organic&utm_source=microformat": {
+"address": "Speicherstraße 26, 81671 Munich",
+"cost": "36.90 €",
+"lat": 48.12346,
+"lng": 11.60661,
+"pagetitle": "Mika Noé at Technikum (15 Dec 2026)",
+"ts": 1796932384,
+"venue": "Technikum"
 },
 "https://www.songkick.com/concerts/43328728-kidd-kawaki-at-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
@@ -35902,6 +36352,15 @@
 "ts": 1793548396,
 "venue": "Akademie der Bildenden Künste München"
 },
+"https://www.tum.de/aktuelles/veranstaltungen/details/theater-the-tempest": {
+"address": "Nadistraße 3, 80809 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Theater: The Tempest",
+"ts": 1796932378,
+"venue": "Forum2, München"
+},
 "https://www.tum.de/aktuelles/veranstaltungen/details/tum-adventskonzerte-2026": {
 "address": null,
 "cost": null,
@@ -36563,6 +37022,15 @@
 "ts": 1796839609,
 "venue": null
 },
+"https://www.unterfahrt.de/programm-detail.php?dateID=11728": {
+"address": null,
+"cost": "40 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Unterfahrt Tania Giannouli & Nils Petter Molvær Programminfo",
+"ts": 1796932384,
+"venue": null
+},
 "https://www.unterfahrt.de/programm-detail.php?dateID=14382": {
 "address": null,
 "cost": "36 €",
@@ -36796,6 +37264,15 @@
 "lng": null,
 "pagetitle": "Mehrheitsfindung in Zeiten zunehmender Polarisierung",
 "ts": 1795498022,
+"venue": "hbw"
+},
+"https://www.vbw-bayern.de/vbw/Termine/Digitale-Infrastruktur-fuer-Bayern-2.jsp": {
+"address": "Max-Joseph-Straße 5 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "vbw Kongress zur digitalen Infrastruktur in Bayern",
+"ts": 1796932375,
 "venue": "hbw"
 },
 "https://www.vbw-bayern.de/vbw/Termine/Erfahrungen-aus-der-Kommunalen-Waermeplanung.jsp": {
@@ -37197,6 +37674,15 @@
 "ts": 1794547317,
 "venue": "hbw"
 },
+"https://www.vbw-bayern.de/vbw/Themen-und-Services/Politik-Gesellschaft/Politischer-Dialog-Wahlen-Parteitage/Landesversammlung-der-Freien-Waehler.jsp": {
+"address": "Hochstraße 77 81541 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "vbw bei der Landesversammlung der Freien Wähler",
+"ts": 1796932375,
+"venue": "Paulaner am Nockherberg , Festsaal"
+},
 "https://www.vbw-bayern.de/vbw/Themen-und-Services/Politik-Gesellschaft/vbw-Stiftung-Lebensgrundlagen-Bayern-–-Förderpreisverleihung-2026.jsp": {
 "address": "Max-Joseph-Straße 5 80333 München",
 "cost": "kostenlos",
@@ -37585,6 +38071,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungskalender",
 "ts": 1796107335,
+"venue": null
+},
+"https://www.vdi-sued.de/veranstaltungen/veranstaltungskalender/4358/": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungskalender",
+"ts": 1796932378,
 "venue": null
 },
 "https://www.vdma.eu/kalender/-/event/view/124303": {

@@ -1,7 +1,15 @@
 {
- "generated": "2026-12-09T19:06:52+01:00",
- "total": 1897,
+ "generated": "2026-12-10T20:53:11+01:00",
+ "total": 1742,
  "sources": [
+  {
+   "id": "apb-tutzing",
+   "name": "Akademie für Politische Bildung Tutzing",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.apb-tutzing.de', port=443): Max retries exceeded with url: /programm/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.apb"
+  },
   {
    "id": "bachtrack",
    "name": "Bachtrack München",
@@ -59,12 +67,28 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
+   "id": "cap-lmu",
+   "name": "CAP an der LMU",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cap-lmu.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cap-lmu.de', po"
+  },
+  {
    "id": "dachau",
    "name": "Dachau",
    "found": 2,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
+   "id": "dcw",
+   "name": "Deutsch-Chinesische Wirtschaftsvereinigung (DCW)",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.dcw-ev.de', port=443): Max retries exceeded with url: /de/veranstaltungen/veranstaltungsuebersicht.html (Caused by NewConnectionEr"
   },
   {
    "id": "debattierclub",
@@ -109,7 +133,7 @@
   {
    "id": "fes",
    "name": "Friedrich-Ebert-Stiftung BayernForum",
-   "found": 20,
+   "found": 21,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -144,7 +168,7 @@
    "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+   "error": "keine Termine erkannt"
   },
   {
    "id": "helmholtz",
@@ -163,12 +187,12 @@
    "error": "keine Termine erkannt"
   },
   {
-   "id": "hss",
-   "name": "Hanns-Seidel-Stiftung",
+   "id": "hofspielhaus",
+   "name": "Hofspielhaus",
    "found": 0,
    "events": 0,
    "ok": false,
-   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://www.hss.de/veranstaltungen/"
+   "error": "keine Termine erkannt"
   },
   {
    "id": "ifo",
@@ -195,6 +219,14 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
+   "id": "kath-akademie",
+   "name": "Katholische Akademie in Bayern",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
+  },
+  {
    "id": "kunsthalle",
    "name": "Kunsthalle München",
    "found": 0,
@@ -205,10 +237,10 @@
   {
    "id": "kunstverein",
    "name": "Kunstverein München",
-   "found": 3,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.kunstverein-muenchen.de', port=443): Max retries exceeded with url: /de/programm (Caused by NewConnectionError(\"HTTPSConnection(ho"
   },
   {
    "id": "landkreis-muenchen",
@@ -245,7 +277,7 @@
   {
    "id": "mpg",
    "name": "Max-Planck-Gesellschaft",
-   "found": 13,
+   "found": 14,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -299,6 +331,14 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
+   "id": "unibw",
+   "name": "Universität der Bundeswehr München",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.unibw.de', port=443): Max retries exceeded with url: /home/events-search (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
+  },
+  {
    "id": "wirtschaftsbeirat",
    "name": "Wirtschaftsbeirat Bayern",
    "found": 0,
@@ -309,10 +349,10 @@
   {
    "id": "wirtschaftsrat",
    "name": "Wirtschaftsrat der CDU, Bayern",
-   "found": 4,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
   },
   {
    "id": "aktienclub",
@@ -325,39 +365,31 @@
   {
    "id": "amerikahaus",
    "name": "Amerikahaus",
-   "found": 14,
-   "events": 7,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "apb-tutzing",
-   "name": "Akademie für Politische Bildung Tutzing",
-   "found": 80,
-   "events": 69,
+   "found": 15,
+   "events": 9,
    "ok": true,
    "error": null
   },
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 63,
-   "events": 55,
+   "found": 66,
+   "events": 58,
    "ok": true,
    "error": null
   },
   {
    "id": "badw",
    "name": "Bayerische Akademie der Wissenschaften",
-   "found": 3,
-   "events": 3,
+   "found": 2,
+   "events": 2,
    "ok": true,
    "error": null
   },
   {
    "id": "bayern-innovativ",
    "name": "Bayern Innovativ",
-   "found": 78,
+   "found": 76,
    "events": 1,
    "ok": true,
    "error": null
@@ -365,7 +397,7 @@
   {
    "id": "baymevbm",
    "name": "bayme vbm",
-   "found": 314,
+   "found": 311,
    "events": 60,
    "ok": true,
    "error": null
@@ -373,7 +405,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 235,
+   "found": 243,
    "events": 150,
    "ok": true,
    "error": null
@@ -382,7 +414,7 @@
    "id": "blz",
    "name": "Bayerische Landeszentrale für politische Bildung",
    "found": 8,
-   "events": 3,
+   "events": 2,
    "ok": true,
    "error": null
   },
@@ -395,26 +427,10 @@
    "error": null
   },
   {
-   "id": "cap-lmu",
-   "name": "CAP an der LMU",
-   "found": 14,
-   "events": 1,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "chinaforum-bayern",
    "name": "ChinaForum Bayern e.V.",
-   "found": 4,
+   "found": 3,
    "events": 2,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "dcw",
-   "name": "Deutsch-Chinesische Wirtschaftsvereinigung (DCW)",
-   "found": 12,
-   "events": 1,
    "ok": true,
    "error": null
   },
@@ -430,22 +446,22 @@
    "id": "deutsches-theater",
    "name": "Deutsches Theater München",
    "found": 113,
-   "events": 82,
+   "events": 83,
    "ok": true,
    "error": null
   },
   {
    "id": "dev-events",
    "name": "dev.events München",
-   "found": 21,
-   "events": 7,
+   "found": 22,
+   "events": 8,
    "ok": true,
    "error": null
   },
   {
    "id": "dsw",
    "name": "DSW (Aktionärsschutz)",
-   "found": 4,
+   "found": 3,
    "events": 2,
    "ok": true,
    "error": null
@@ -454,7 +470,7 @@
    "id": "erding",
    "name": "Erding",
    "found": 6,
-   "events": 2,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -485,7 +501,7 @@
   {
    "id": "fraunhofer",
    "name": "Fraunhofer",
-   "found": 12,
+   "found": 11,
    "events": 1,
    "ok": true,
    "error": null
@@ -493,16 +509,16 @@
   {
    "id": "gasteig",
    "name": "Gasteig HP8 / Isarphilharmonie",
-   "found": 9,
-   "events": 8,
+   "found": 10,
+   "events": 10,
    "ok": true,
    "error": null
   },
   {
    "id": "haus-der-kunst",
    "name": "Haus der Kunst",
-   "found": 5,
-   "events": 5,
+   "found": 4,
+   "events": 4,
    "ok": true,
    "error": null
   },
@@ -517,48 +533,40 @@
   {
    "id": "hochx",
    "name": "HochX Theater und Live Art",
-   "found": 26,
-   "events": 22,
+   "found": 24,
+   "events": 21,
    "ok": true,
    "error": null
   },
   {
-   "id": "hofspielhaus",
-   "name": "Hofspielhaus",
-   "found": 79,
-   "events": 79,
+   "id": "hss",
+   "name": "Hanns-Seidel-Stiftung",
+   "found": 10,
+   "events": 1,
    "ok": true,
    "error": null
   },
   {
    "id": "hwk",
    "name": "Handwerkskammer für München und Oberbayern",
-   "found": 5,
-   "events": 4,
+   "found": 4,
+   "events": 3,
    "ok": true,
    "error": null
   },
   {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 106,
-   "events": 93,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "kath-akademie",
-   "name": "Katholische Akademie in Bayern",
-   "found": 24,
-   "events": 14,
+   "found": 105,
+   "events": 92,
    "ok": true,
    "error": null
   },
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 129,
-   "events": 120,
+   "found": 128,
+   "events": 119,
    "ok": true,
    "error": null
   },
@@ -573,8 +581,8 @@
   {
    "id": "literaturhaus",
    "name": "Literaturhaus München",
-   "found": 53,
-   "events": 52,
+   "found": 51,
+   "events": 50,
    "ok": true,
    "error": null
   },
@@ -589,8 +597,8 @@
   {
    "id": "meetup",
    "name": "Meetup München",
-   "found": 11,
-   "events": 8,
+   "found": 10,
+   "events": 7,
    "ok": true,
    "error": null
   },
@@ -629,7 +637,7 @@
   {
    "id": "muenchen-de",
    "name": "muenchen.de Veranstaltungen",
-   "found": 13,
+   "found": 15,
    "events": 4,
    "ok": true,
    "error": null
@@ -645,7 +653,7 @@
   {
    "id": "muffatwerk",
    "name": "Muffatwerk",
-   "found": 221,
+   "found": 227,
    "events": 150,
    "ok": true,
    "error": null
@@ -653,8 +661,8 @@
   {
    "id": "munich-startup",
    "name": "Munich Startup",
-   "found": 80,
-   "events": 59,
+   "found": 85,
+   "events": 62,
    "ok": true,
    "error": null
   },
@@ -717,7 +725,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 645,
+   "found": 654,
    "events": 24,
    "ok": true,
    "error": null
@@ -725,24 +733,24 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 520,
-   "events": 114,
+   "found": 524,
+   "events": 115,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 57,
-   "events": 56,
+   "found": 53,
+   "events": 52,
    "ok": true,
    "error": null
   },
   {
    "id": "schauburg",
    "name": "Schauburg – Theater für junges Publikum",
-   "found": 89,
-   "events": 77,
+   "found": 103,
+   "events": 91,
    "ok": true,
    "error": null
   },
@@ -773,24 +781,24 @@
   {
    "id": "stmwi",
    "name": "Bayerisches Wirtschaftsministerium",
-   "found": 22,
-   "events": 2,
+   "found": 20,
+   "events": 1,
    "ok": true,
    "error": null
   },
   {
    "id": "tams",
    "name": "TamS Theater",
-   "found": 14,
-   "events": 11,
+   "found": 10,
+   "events": 10,
    "ok": true,
    "error": null
   },
   {
    "id": "theater-fraunhofer",
    "name": "Theater im Fraunhofer",
-   "found": 77,
-   "events": 62,
+   "found": 80,
+   "events": 64,
    "ok": true,
    "error": null
   },
@@ -799,14 +807,6 @@
    "name": "TU München",
    "found": 16,
    "events": 12,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "unibw",
-   "name": "Universität der Bundeswehr München",
-   "found": 4,
-   "events": 3,
    "ok": true,
    "error": null
   },
@@ -829,16 +829,16 @@
   {
    "id": "vbw",
    "name": "vbw – Vereinigung der Bayerischen Wirtschaft",
-   "found": 30,
-   "events": 21,
+   "found": 29,
+   "events": 20,
    "ok": true,
    "error": null
   },
   {
    "id": "vdi",
    "name": "VDI Bezirksverein München",
-   "found": 15,
-   "events": 11,
+   "found": 16,
+   "events": 12,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 101,
-   "events": 95,
+   "found": 100,
+   "events": 94,
    "ok": true,
    "error": null
   },
