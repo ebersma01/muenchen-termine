@@ -101,6 +101,11 @@
 "lng": 11.5799
 },
 "alrighty roastery & coffee shop, münchen": null,
+"alte galerie, münchen": {
+"address": "Alte Galerie, 75, Kaulbachstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
+"lat": 48.15426,
+"lng": 11.58512
+},
 "alte heide, münchen": {
 "address": "Alte Heide, Ungererstraße, Domagkpark, Schwabing, Schwabing-Freimann, München, Bayern, 80805, Deutschland",
 "lat": 48.17855,
@@ -315,6 +320,7 @@
 "ampere —so 14.02. 20, münchen": null,
 "ampere —so 14.02., münchen": null,
 "ampere —so 14.03., münchen": null,
+"ampere —so 16.05., münchen": null,
 "ampere —so 18.04., münchen": null,
 "ampere —so 20.12., münchen": null,
 "ampere —so 21.03., münchen": null,
@@ -1055,6 +1061,7 @@
 "eck - platz für dein projekt, münchen": null,
 "ecke luisenstraße /brienner straße, münchen": null,
 "eclips kantine, münchen": null,
+"edeka stadler + honner, münchen": null,
 "edisonstraße 15, 74076 heilbronn, münchen": null,
 "ehem. zwangsarbeiter*innenlager an der ehrenbürgstraße, münchen": null,
 "ehrenbürgstraße 9, 81249 münchen": {
@@ -1433,6 +1440,11 @@
 "lng": 11.58062
 },
 "gewerkschaftshaus, münchen": null,
+"giesing": {
+"address": "Giesing, Giesinger Bahnhofplatz, Obergiesing, Obergiesing-Fasangarten, München, Bayern, 81539, Deutschland",
+"lat": 48.11113,
+"lng": 11.59608
+},
 "giesinger bahnhof, münchen": {
 "address": "Giesing, Giesinger Bahnhofplatz, Obergiesing, Obergiesing-Fasangarten, München, Bayern, 81539, Deutschland",
 "lat": 48.11113,
@@ -2006,6 +2018,7 @@
 "lng": 11.52633
 },
 "kirche christkönig, münchen": null,
+"kirche st. thomas münchen": null,
 "kirchliches zentrum preysingstraße 105, 81667 münchen": null,
 "kitchenhub von über den tellerrand münchen e.v.": null,
 "klangbüro, münchen": null,
@@ -2021,6 +2034,7 @@
 "lat": 48.1658,
 "lng": 11.6235
 },
+"kollektiv54 - visual storytelling, münchen": null,
 "kolpingplatz 1, 82515 wolfratshausen": {
 "address": "Erinnerungsort Badehaus, 1, Kolpingplatz, Waldram, Wolfratshausen, Landkreis Bad Tölz-Wolfratshausen, Bayern, 82515, Deutschland",
 "lat": 47.8995,
@@ -3227,6 +3241,11 @@
 "lat": 48.16871,
 "lng": 11.55036
 },
+"olympiapark süd, 80809 munich": {
+"address": "Oberwiesenfeld Süd, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80637, Deutschland",
+"lat": 48.16479,
+"lng": 11.54715
+},
 "olympiapark süd, münchen": {
 "address": "Oberwiesenfeld Süd, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80637, Deutschland",
 "lat": 48.16479,
@@ -3900,6 +3919,11 @@
 "lat": 48.18659,
 "lng": 11.59282
 },
+"speicherstr. 22, 81671 münchen": {
+"address": "22, Speicherstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
+"lat": 48.12388,
+"lng": 11.60603
+},
 "spin, münchen": {
 "address": "Spin Bar, 1, Theklastraße, Angerviertel, Altstadt-Lehel, München, Bayern, 80469, Deutschland",
 "lat": 48.13259,
@@ -4415,6 +4439,11 @@
 "werk3studio, münchen": null,
 "werk7 theater, münchen": null,
 "werk7, münchen": null,
+"werkhaus e.v., münchen": {
+"address": "Werkhaus e. V., 19, Leonrodstraße, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80634, Deutschland",
+"lat": 48.15364,
+"lng": 11.53547
+},
 "werkstattkino, münchen": {
 "address": "Werkstattkino, 9, Fraunhoferstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.13089,
