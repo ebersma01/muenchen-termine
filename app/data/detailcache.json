@@ -1607,6 +1607,15 @@
 "ts": 1797023132,
 "venue": "Dallmayr Coffee Club"
 },
+"https://rausgegangen.de/events/aperitivo-238/": {
+"address": "Dienerstraße 12, 80331 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Aperitivo im Dallmayr Coffee Club am 12.12.2026 in München",
+"ts": 1797105059,
+"venue": "Dallmayr Coffee Club"
+},
 "https://rausgegangen.de/events/apsilon-30/": {
 "address": "Zellstraße 4, 81667 München",
 "cost": "kostenlos",
@@ -2404,6 +2413,15 @@
 "ts": 1797023132,
 "venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
 },
+"https://rausgegangen.de/events/besichtigung-marstallmuseum-mit-museum-nymphenburger-porzell-871/": {
+"address": "Schloß Nymphenburg 208, 80638 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Besichtigung Marstallmuseum mit Museum \"Nymphenburger Porzellan\" am 12.12.2026 in München",
+"ts": 1797105059,
+"venue": "Marstallmuseum und Museum \"Nymphenburger Porzellan\" in Schloss Nymphenburg"
+},
 "https://rausgegangen.de/events/billie-bird-soledad-tour-2026-2/": {
 "address": "Holzstraße 28, 80469 München",
 "cost": "24.00 €",
@@ -2536,6 +2554,15 @@
 "lng": null,
 "pagetitle": "Brauereiführung im Giesinger Bräu Werk 2 am 05.12.2026 in München",
 "ts": 1796477544,
+"venue": "Brauerei Giesinger Bräu Werk 2"
+},
+"https://rausgegangen.de/events/brauereifuhrung-im-giesinger-brau-werk-2-124/": {
+"address": "Detmoldstraße 40, 80935 München",
+"cost": "35.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Brauereiführung im Giesinger Bräu Werk 2 am 12.12.2026 in München",
+"ts": 1797105059,
 "venue": "Brauerei Giesinger Bräu Werk 2"
 },
 "https://rausgegangen.de/events/brave-as-poetry-0/ ": {
@@ -2788,6 +2815,15 @@
 "lng": null,
 "pagetitle": "ClubArt: Gestalte deine eigene Stofftasche am 07.11.2026 in München",
 "ts": 1794028182,
+"venue": "ClubIn Internationaler Treff"
+},
+"https://rausgegangen.de/events/clubart-weihnachtskarten-geschenkanhanger-malen-0/": {
+"address": "Friedrich-Loy-Straße 16, 80796 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "ClubArt - Weihnachtskarten & Geschenkanhänger malen am 12.12.2026 in München",
+"ts": 1797105059,
 "venue": "ClubIn Internationaler Treff"
 },
 "https://rausgegangen.de/events/comedy-and-cake-0/": {
@@ -3424,6 +3460,15 @@
 "ts": 1796564535,
 "venue": "Kymata Modern"
 },
+"https://rausgegangen.de/events/dinner-party-im-kymata-modern-dj-bis-open-end-3/": {
+"address": "Margarethe-Danzi-Straße 25, 80639 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Dinner & Party im Kymata Modern: DJ bis Open End am 12.12.2026 in München",
+"ts": 1797105056,
+"venue": "Kymata Modern"
+},
 "https://rausgegangen.de/events/dinotastic-die-reise-zum-feuervulkan-8/": {
 "address": "Atelierstraße 24, 81671 München",
 "cost": "kostenlos",
@@ -3845,6 +3890,15 @@
 "ts": 1797023132,
 "venue": null
 },
+"https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-123/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797105059,
+"venue": null
+},
 "https://rausgegangen.de/events/escape-the-city-munchen-die-vermisste-opernsangerin-mit-echt-82/": {
 "address": "Max-Joseph-Platz, 80539 München",
 "cost": "79.90 €",
@@ -4003,6 +4057,15 @@
 "lng": null,
 "ts": 1794979410,
 "venue": null
+},
+"https://rausgegangen.de/events/eudaimonia-vol-5-melting-spice-0/": {
+"address": "Reitknechtstraße 6, 80639 München",
+"cost": "10.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Eudaimonia Vol. 5: Melting (sp)ice ❄️🥵 am 12.12.2026 in München",
+"ts": 1797105056,
+"venue": "Backstage Halle"
 },
 "https://rausgegangen.de/events/european-django-band-0/": {
 "address": "August-Exter-Straße 1, 81245 München",
@@ -4958,6 +5021,15 @@
 "ts": 1797023132,
 "venue": null
 },
+"https://rausgegangen.de/events/geschichte-live-erleben-mit-historischer-stadtfuhrung-munche-224/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797105059,
+"venue": null
+},
 "https://rausgegangen.de/events/geschichten-uber-fanny-b-0/": {
 "address": "Maximilianstraße 26, 80539 München",
 "cost": "kostenlos",
@@ -4965,6 +5037,15 @@
 "lng": null,
 "pagetitle": "WERKstatt Regie: Geschichten über Fanny B. am 11.12.2026 in München",
 "ts": 1796745722,
+"venue": "Münchner Kammerspiele"
+},
+"https://rausgegangen.de/events/geschichten-uber-fanny-b-1/": {
+"address": "Maximilianstraße 26, 80539 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "WERKstatt Regie: Geschichten über Fanny B. am 12.12.2026 in München",
+"ts": 1797105059,
 "venue": "Münchner Kammerspiele"
 },
 "https://rausgegangen.de/events/ginas-christmas-comedy-show-live-3/": {
@@ -5044,6 +5125,15 @@
 "pagetitle": "GO SING CHOIR in der Backstage Arena, München (15.11.) am 15.11.2026 in München",
 "ts": 1794460959,
 "venue": "Backstage Arena"
+},
+"https://rausgegangen.de/events/good-hours-die-fruhe-tanzparty-fur-erwachsene-2000er-edition-0/": {
+"address": "Lenbachplatz 1, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "GOOD HOURS – Early Clubbing für Erwachsene · 2000er Edition am 19.12.2026 in München",
+"ts": 1797105056,
+"venue": "794 Studio"
 },
 "https://rausgegangen.de/events/gottlosenstammtisch-des-bundes-fur-geistesfreiheit-munchen-19/": {
 "address": "Oettingenstraße 36, 80538 München",
@@ -5572,6 +5662,15 @@
 "ts": 1797023132,
 "venue": null
 },
+"https://rausgegangen.de/events/hippes-historisches-munchen-schwabing-stadtfuhrung-mit-deine-1060/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797105059,
+"venue": null
+},
 "https://rausgegangen.de/events/historischer-rundgang-im-ehemaligen-zwangsarbeiterinnenlager-2/": {
 "address": "Ehrenbürgstraße 9, 81249 München",
 "cost": "kostenlos",
@@ -5616,6 +5715,15 @@
 "lng": null,
 "ts": 1797023132,
 "venue": null
+},
+"https://rausgegangen.de/events/hullis-comedy-dinner-show-11/": {
+"address": "Sigmund-Riefler-Bogen, 81829 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "HULLIS - Comedy. Dinner. Show. am 12.12.2026 in München",
+"ts": 1797105059,
+"venue": "HULLIS Die Dinnershow"
 },
 "https://rausgegangen.de/events/hullis-comedy-dinner-show-13/": {
 "address": "Sigmund-Riefler-Bogen, 81829 München",
@@ -6153,6 +6261,15 @@
 "pagetitle": "Karaoke × House Party: Meet People & Sing Together am 20.11.2026 in München",
 "ts": 1794845771,
 "venue": "The Radio Wunder"
+},
+"https://rausgegangen.de/events/karaoke-mit-der-resident-alien-big-band-3/": {
+"address": "Ruth-Drexel-Straße, 81927 München",
+"cost": "5.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "„Karaoke mit der Resident Alien Big Band“ am 12.12.2026 in München",
+"ts": 1797105057,
+"venue": "Neue Ziegelei - Zentrum für Soziales und Kultur"
 },
 "https://rausgegangen.de/events/keith-murray-live-in-munchen-club-show-party-freitag-20-nov-0/": {
 "address": "Lenbachplatz 1, 80333 München",
@@ -6774,6 +6891,15 @@
 "ts": 1797023132,
 "venue": null
 },
+"https://rausgegangen.de/events/krimi-trail-munchen-maxvorstadt-spektakularer-kunstraub-257/": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797105059,
+"venue": null
+},
 "https://rausgegangen.de/events/kuku-schrapnell-liest-gender-punks-0/": {
 "address": "Hans-Preißinger-Straße 8, 81379 München",
 "cost": "6.00 €",
@@ -7140,6 +7266,15 @@
 "ts": 1797023132,
 "venue": null
 },
+"https://rausgegangen.de/events/kulinarische-stadtfuhrung-kultur-kulinarik-neu-entdecken-187/": {
+"address": "Konigsplatz 1, 80333 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Kulinarische Stadtführung - Kultur & Kulinarik neu entdecken am 12.12.2026 in München",
+"ts": 1797105059,
+"venue": "Altstadt München"
+},
 "https://rausgegangen.de/events/kunstharz-jesmonite-basic-workshop-in-munchen-4/": {
 "address": "Miesbacher Straße 3, 81547 München",
 "cost": "49.00 €",
@@ -7148,6 +7283,15 @@
 "pagetitle": "Kunstharz-Jesmonite Basic Workshop in München am 15.11.2026 in München",
 "ts": 1794719738,
 "venue": "Studio CRAFT.ART"
+},
+"https://rausgegangen.de/events/kunstworkshop-100/": {
+"address": "Hans-Sachs-Straße 9, 80469 München",
+"cost": "85,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Kunstworkshop am 12.12.2026 in München",
+"ts": 1797105059,
+"venue": "LIA Galerie"
 },
 "https://rausgegangen.de/events/kytes-indie-rave-tour-2026-2027-8/": {
 "address": "Zellstraße 4, 81667 München",
@@ -7247,6 +7391,15 @@
 "ts": 1795757501,
 "venue": null
 },
+"https://rausgegangen.de/events/lesung-und-diskussion-weg-von-der-sorglosigkeit-die-care-pol-0/": {
+"address": "Karolinenplatz 3, 80333 München",
+"cost": "7.00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Lesung und Diskussion: Weg von der Sorglosigkeit. Die  Care-Politik Brasiliens als Impuls für München am 15.12.2026 in München",
+"ts": 1797105059,
+"venue": "Stiftung Bayerisches Amerikahaus gGmbH"
+},
 "https://rausgegangen.de/events/lesung-und-mitmachprogramm-mit-michaela-koschak-0/": {
 "address": "Schloss Nymphenburg, 80638 München",
 "cost": "kostenlos",
@@ -7344,6 +7497,15 @@
 "ts": 1793942400,
 "venue": "Salon Pitzelberger"
 },
+"https://rausgegangen.de/events/live-rnb-pop-covers-salon-pitzelberger-gartnerplatz-1/": {
+"address": "Gärtnerplatz 3, 80469 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Live RnB & Pop Covers @Salon Pitzelberger Gärtnerplatz am 12.12.2026 in München",
+"ts": 1797105057,
+"venue": "Salon Pitzelberger"
+},
 "https://rausgegangen.de/events/lonesome-andy-his-one-man-band-1/": {
 "address": "Blumenstraße 7, 80331 München",
 "cost": "kostenlos",
@@ -7360,6 +7522,15 @@
 "lng": null,
 "pagetitle": "LUCKY PUNCH - English Comedy OPEN MIC @Buena Vista Bar am 17.11.2026 in München",
 "ts": 1794547317,
+"venue": "Buena Vista Bar"
+},
+"https://rausgegangen.de/events/lucky-punch-english-comedy-open-mic-buena-vista-bar-4/": {
+"address": "Am Einlaß 2a, 80469 München",
+"cost": "11.90 €",
+"lat": null,
+"lng": null,
+"pagetitle": "LUCKY PUNCH - English Comedy OPEN MIC @Buena Vista Bar am 15.12.2026 in München",
+"ts": 1797105056,
 "venue": "Buena Vista Bar"
 },
 "https://rausgegangen.de/events/mac-x-fos-party-anagramhausimtal-0/": {
@@ -7576,6 +7747,15 @@
 "ts": 1793682791,
 "venue": "Mariensäule am Marienplatz"
 },
+"https://rausgegangen.de/events/munchen-der-nationalsozialismus-stadtfuhrung-mit-alex-44/": {
+"address": "Marienplatz 22, 80331 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "München & der Nationalsozialismus - Stadtführung mit Alex am 12.12.2026 in München",
+"ts": 1797105056,
+"venue": "Mariensäule am Marienplatz"
+},
 "https://rausgegangen.de/events/munchen-fast-ausverkauft-mamma-mia-party-mitsing-konzert-abb-3/": {
 "address": "Odeonspl. 8, 80539 München, Deutschland, München",
 "cost": "kostenlos",
@@ -7602,6 +7782,15 @@
 "pagetitle": "München nachgefragt: Wie finanziert sich München? Mit Stadtkämmerer Christoph Frey am 02.12.2026 in München",
 "ts": 1795930100,
 "venue": "MVHS im Einstein 28"
+},
+"https://rausgegangen.de/events/munchen-old-but-gold-u30-hip-hop-party-on-3-floors-w-shai-us-0/": {
+"address": "Zellstraße 4, 81667 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "MÜNCHEN",
+"ts": 1797105059,
+"venue": "Muffathalle"
 },
 "https://rausgegangen.de/events/munchner-jazzsalon-john-coltrane-0/": {
 "address": "Schwanthalerstraße 13, 80336 München",
@@ -7961,6 +8150,15 @@
 "ts": 1794114756,
 "venue": "Olympiahalle München"
 },
+"https://rausgegangen.de/events/platzverweis-an-die-dunkelheie-musical-aftermovie-kostum-aus-0/": {
+"address": "Zenettistraße 2, 80337 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Platzverweis an die Dunkelheie - Musical-Aftermovie, Kostüm-Ausstellung & Vernetzungstreffen am 21.12.2026 in München",
+"ts": 1797105059,
+"venue": "Köşk München"
+},
 "https://rausgegangen.de/events/poetenstammtisch-buhne-frei-23/": {
 "address": "Fraunhoferstraße 9, 80469 München",
 "cost": "15.00 €",
@@ -8155,6 +8353,15 @@
 "pagetitle": "»Ragazze di Palermo« Eine Lesung mit Dacia Maraini am 24.11.2026 in München",
 "ts": 1795324731,
 "venue": "Literaturhaus München"
+},
+"https://rausgegangen.de/events/rea-garveys-christmas-calling-14/": {
+"address": "Spiridon-Louis-Ring 21, 80809 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Rea Garvey’s Christmas Calling am 12.12.2026 in München",
+"ts": 1797105057,
+"venue": "Olympiahalle München"
 },
 "https://rausgegangen.de/events/reason-to-rock-the-giants-of-rock-0/": {
 "address": "Servetstraße 1, 80999 München",
@@ -9522,6 +9729,15 @@
 "ts": 1797023128,
 "venue": "Feierwerk Farbenladen"
 },
+"https://rausgegangen.de/events/unter-haut-unter-blicken-2/": {
+"address": "Hansastraße 31, 81373 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "UNTER HAUT, UNTER BLICKEN am 12.12.2026 in München",
+"ts": 1797105057,
+"venue": "Feierwerk Farbenladen"
+},
 "https://rausgegangen.de/events/urban-comedy-open-mic-stand-up-0/": {
 "address": "Arnulfstraße 195-199, 80634 München",
 "cost": "14.00 €",
@@ -9788,6 +10004,15 @@
 "lng": null,
 "pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 11.12.2026 in München",
 "ts": 1797023129,
+"venue": "Chinesischer Turm"
+},
+"https://rausgegangen.de/events/weihnachtsmarkt-am-chinesischen-turm-17/": {
+"address": "Englischer Garten 3, 80538 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Weihnachtsmarkt am Chinesischen Turm am 12.12.2026 in München",
+"ts": 1797105059,
 "venue": "Chinesischer Turm"
 },
 "https://rausgegangen.de/events/weihnachtsmarkt-am-chinesischen-turm-4/": {
@@ -10536,7 +10761,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Bergentrückung & Great Acceleration – HochX Theater und Live Art",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/curioooous/2027-01-22/2/": {
@@ -10545,7 +10770,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "CuriOOOOus! – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/curioooous/2027-01-23/": {
@@ -10554,7 +10779,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "CuriOOOOus! – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/curioooous/2027-01-24/": {
@@ -10563,7 +10788,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "CuriOOOOus! – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/curioooous/2027-01-25/": {
@@ -10572,7 +10797,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "CuriOOOOus! – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/der-wal-im-garten/": {
@@ -10698,7 +10923,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Phantom – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/phantom/2027-02-07/": {
@@ -10707,7 +10932,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Phantom – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/pink-lady-2-0/2027-02-26/": {
@@ -10716,7 +10941,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Pink Lady 2.0 – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/pink-lady-2-0/2027-02-27/": {
@@ -10725,7 +10950,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Pink Lady 2.0 – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/real/2026-12-08/2/": {
@@ -10752,7 +10977,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tanzwald – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/tanzwald-2/2027-02-18/": {
@@ -10761,7 +10986,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tanzwald – HochX Theater und Live Art",
-"ts": 1795843427,
+"ts": 1797105071,
 "venue": null
 },
 "https://theater-hochx.de/veranstaltung/vlogging-ego/2026-11-12/": {
@@ -10993,7 +11218,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Unser Sitzplatz im Dunkeln",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": null
 },
 "https://tickets.annonci.de/vlun/sitz/691/": {
@@ -11057,6 +11282,15 @@
 "lng": null,
 "pagetitle": "Unser Sitzplatz im Dunkeln",
 "ts": 1796564543,
+"venue": null
+},
+"https://tickets.annonci.de/vlun/sitz/702/": {
+"address": "theater VIEL LÄRM UM NICHTS in der Pasinger Fabrik",
+"cost": "25,00 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Unser Sitzplatz im Dunkeln",
+"ts": 1797105078,
 "venue": null
 },
 "https://tickets.annonci.de/vlun/woy/": {
@@ -11412,6 +11646,15 @@
 "lat": null,
 "lng": null,
 "ts": 1796477537,
+"venue": null
+},
+"https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/2026-12-31-dinner-for-one?appointment=1404": {
+"address": null,
+"cost": null,
+"failed": true,
+"lat": null,
+"lng": null,
+"ts": 1797105053,
 "venue": null
 },
 "https://www.amerikahaus.de/ausstellungen-und-veranstaltungen/ausstellung-johnny-miller-unequal-scenes-salt-works": {
@@ -12860,6 +13103,15 @@
 "ts": 1796017087,
 "venue": null
 },
+"https://www.backstage.eu/event/df77134c-9a0c-4df4-90c0-265f85c67a94": {
+"address": null,
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Website",
+"ts": 1797105055,
+"venue": null
+},
 "https://www.backstage.eu/event/dfc86994-94ee-449a-8035-b6a80d596c79": {
 "address": null,
 "cost": null,
@@ -12992,6 +13244,15 @@
 "ts": 1793548413,
 "venue": "Airbus Defence and Space GmbH Willy-Messerschmitt-Straße 1 82024 Taufkirchen Deutschland In Google M"
 },
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Arbeitsorganisation/Arbeitssicherheit-schutz/Praxisnah-und-effizient-Arbeitsschutz-fuer-kleine-und-mittlere-Unternehmen-2027.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Praxisnah und effizient: Arbeitsschutz für KMU",
+"ts": 1797105052,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Arbeitsorganisation/Arbeitssicherheit-schutz/Update-Arbeitsschutz-in-der-betrieblichen-Praxis-1-2027.jsp": {
 "address": null,
 "cost": null,
@@ -13094,7 +13355,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Treffpunkt Ausbildung - Auszubildende als Mentoren einsetzen",
-"ts": 1795843412,
+"ts": 1797105052,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Ausbildung-PE/Ausbildung/Nachwuchs-gewinnen/Trainingsreihe-systematisch-gestalten.jsp": {
@@ -13132,6 +13393,15 @@
 "ts": 1793548339,
 "venue": null
 },
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Ausbildung-PE/Personalentwicklung/Personalentwicklung/Mentale-Gesundheit.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Digitaler Erfahrungsaustausch „Mentale Gesundheit am Arbeitsplatz stär",
+"ts": 1797105052,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Ausbildung-PE/Personalentwicklung/Personalentwicklung/Persoenlichkeitskompetenzen-staerken.jsp": {
 "address": null,
 "cost": null,
@@ -13156,7 +13426,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Workshop",
-"ts": 1795843412,
+"ts": 1797105052,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Ausbildung-PE/Personalentwicklung/Personalentwicklung/Psychologische-Grundlagen-fuer-Fuehrungskraefte.jsp": {
@@ -13272,7 +13542,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Treffpunkt Nachhaltigkeit - ESG-Regulatorik im Check",
-"ts": 1795843412,
+"ts": 1797105052,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Nachhaltigkeit/Klima/Treffpunkt-Nachhaltigkeit-101.jsp": {
@@ -13525,6 +13795,15 @@
 "ts": 1796932376,
 "venue": null
 },
+"https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/HR-organisieren/Arbeitsrecht-in-der-M-E-Industrie-1-2027-9.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "bayme vbm zertifizierter Weiterbildungslehrgang M+E",
+"ts": 1797105052,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/ServiceCenter/Personal/HR-organisieren/Arbeitsrecht-in-der-M-E-Industrie-3-2026-10.jsp": {
 "address": null,
 "cost": null,
@@ -13718,6 +13997,15 @@
 "ts": 1794808225,
 "venue": null
 },
+"https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/Praxisnetzwerk-Personal-München-Oberbayern-1-2027-2.jsp": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Praxisnetzwerk Personal München-Oberbayern 1/2027",
+"ts": 1797105052,
+"venue": null
+},
 "https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/Praxisnetzwerk-Personal-Schwaben-1-2027.jsp": {
 "address": null,
 "cost": null,
@@ -13785,7 +14073,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Jetzt anmelden zum bayme vbm Treffpunkt Arbeitsrecht Schwaben",
-"ts": 1795843412,
+"ts": 1797105052,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/Treffpunkt-Arbeitsrecht-–-Muenchen-Oberbayern-5.jsp": {
@@ -13803,7 +14091,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Treffpunkt Arbeitsrecht München-Oberbayern am 05.02.2026",
-"ts": 1795843412,
+"ts": 1797105052,
 "venue": null
 },
 "https://www.baymevbm.de/baymevbm/Termine-Veranstaltungen/bayme-vbm-Regionalversammlungen-Muenchen-Oberbayern-2-2026.jsp": {
@@ -14512,7 +14800,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Shannon Barnett erzählt mit ihrem Quartett musikalische Geschichten über das Menschsein  -  Bergson",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/brunch-im-bergson-07-februar-2027": {
@@ -14899,7 +15187,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tanzspaß von Disco Fox bis Walzer auf dem Bergson Faschingsball  -  Bergson",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/faschingsball-der-bergson-phil-06-februar-2027": {
@@ -14908,7 +15196,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Tanzspaß von Disco Fox bis Walzer auf dem Bergson Faschingsball  -  Bergson",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/fatih-cevikkollu-ki-kritische-intelligenz": {
@@ -15487,6 +15775,15 @@
 "ts": 1796932390,
 "venue": "Bergson Kunstkraftwerk"
 },
+"https://www.bergson.com/event/lucky-punch-21-maerz-2027": {
+"address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+"cost": "29 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Comedy im Bergson",
+"ts": 1797105078,
+"venue": "Bergson Kunstkraftwerk"
+},
 "https://www.bergson.com/event/lucky-punch-22-november-2026-1": {
 "address": "Am Bergson Kunstkraftwerk 2, 81245 München",
 "cost": null,
@@ -15817,7 +16114,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "San2 & Soul Patrol: Eine Nacht voller Soul, Blues und großer Stimmen  -  Bergson",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": "Bergson Kunstkraftwerk"
 },
 "https://www.bergson.com/event/sasa-hanten-talent-zum-glueck-17-dezember-2026": {
@@ -16292,7 +16589,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Besondere Schätze aus dem Archiv",
-"ts": 1795843412,
+"ts": 1797105055,
 "venue": "Hauptpforte"
 },
 "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/datong": {
@@ -16319,7 +16616,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Musikalisch-chemisches Weihnachtsmenü",
-"ts": 1795843412,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.deutsches-museum.de/museumsinsel/programm/veranstaltung/freie-maschinen": {
@@ -17054,7 +17351,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Münchner Tanznacht",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/notenlos-dein-wunschmusical-2027/": {
@@ -17279,7 +17576,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Patrick Stanke präsentiert: The Leading Ladies",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": "Silbersaal"
 },
 "https://www.deutsches-theater.de/the-munich-harmonists/": {
@@ -17297,8 +17594,8 @@
 "lat": null,
 "lng": null,
 "pagetitle": "The Roaring Twenties Tanzgala",
-"ts": 1795843433,
-"venue": "Theatersaal"
+"ts": 1797105078,
+"venue": "Ballsaal"
 },
 "https://www.deutsches-theater.de/tour-de-france-131126/": {
 "address": null,
@@ -18201,7 +18498,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Spielplan Theater im Fraunhofer",
-"ts": 1795843433,
+"ts": 1797105078,
 "venue": null
 },
 "https://www.fraunhofertheater.de/spielplan/cpevent/32a71d20-b432-48ba-ae85-6de322f877d9": {
@@ -19162,6 +19459,15 @@
 "lat": null,
 "lng": null,
 "ts": 1793548604,
+"venue": null
+},
+"https://www.gasteig.de/veranstaltungen/chefsache-2170b/": {
+"address": null,
+"cost": "13 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Chefsache – Probenarbeit mit Lahav Shani - Gasteig München",
+"ts": 1797105056,
 "venue": null
 },
 "https://www.gasteig.de/veranstaltungen/chelsea-wolfe/": {
@@ -20234,6 +20540,15 @@
 "pagetitle": "Lewis Major Productions TRIPTYCH in München - Termine 2026",
 "ts": 1795238220,
 "venue": "Tollwood Winter"
+},
+"https://www.in-muenchen.de/events/polarwelten-die-immersive-ausstellung-uber-arktis-und-antarktis.html": {
+"address": "Arnulfstraße 195, 80634 München",
+"cost": null,
+"lat": 48.1489272,
+"lng": 11.5237988,
+"pagetitle": "POLARWELTEN – Die immersive Ausstellung in München - Termine 2026",
+"ts": 1797105055,
+"venue": "Pineapple Park (Alte Paketposthalle)"
 },
 "https://www.in-muenchen.de/events/serienkiller-die-true-crime-ausstellung.html": {
 "address": "Arnulfstraße 195, 80634 München",
@@ -22399,7 +22714,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "SWINGING WITH DJANGO!",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/du-musst-das-leben-nicht-verstehen-rilkes-tage-und-traeume/": {
@@ -22529,29 +22844,29 @@
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/imaginarium-12/": {
 "address": null,
-"cost": "16 / 10 €",
+"cost": "16 / 1 €",
 "lat": null,
 "lng": null,
 "pagetitle": "IMAGINARIUM",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/imaginarium-13/": {
 "address": null,
-"cost": "16 / 10 €",
+"cost": "16 / 1 €",
 "lat": null,
 "lng": null,
 "pagetitle": "IMAGINARIUM",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/imaginarium-14/": {
 "address": null,
-"cost": "16 / 10 €",
+"cost": "16 / 1 €",
 "lat": null,
 "lng": null,
 "pagetitle": "IMAGINARIUM",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/imaginarium-8/": {
@@ -22628,7 +22943,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "LESTER LEAPS IN!",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/lester-leaps-in/": {
@@ -22770,7 +23085,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "THE KINGS OF CLARINET SWING",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/trotzdem-weiter/": {
@@ -22788,7 +23103,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "A TISKET, A TRUMPET",
-"ts": 1795843414,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.literaturhaus-muenchen.de/veranstaltung/tukan-preis-2026/": {
@@ -23673,6 +23988,15 @@
 "lng": null,
 "pagetitle": "Lyrik Kabinett: Gaudí der Lyrik – Joan Maragall",
 "ts": 1796839570,
+"venue": null
+},
+"https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/lyrik-kabinett-love-after-love-d1c7c6b5.html": {
+"address": "Lyrik Kabinett Amalienstraße 83a, 80799 München",
+"cost": "kostenlos",
+"lat": null,
+"lng": null,
+"pagetitle": "Lyrik Kabinett: Love after love",
+"ts": 1797105055,
 "venue": null
 },
 "https://www.lmu.de/de/newsroom/veranstaltungskalender/veranstaltung/lyrik-kabinett-lunchtime-readings-229511b4.html": {
@@ -25433,6 +25757,15 @@
 "ts": 1796564533,
 "venue": "Stadtbibliothek Sendling (Am Harras)"
 },
+"https://www.mphil.de/konzerte-und-karten/kalender/konzerte/frag-die-profis-blechblaeser-2027-01-16-16-30-00": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Münchner Philharmoniker, »Frag die Profis«- Blechblasinstrumente, 16.01.2027 16:30h",
+"ts": 1797105056,
+"venue": "Saal X"
+},
 "https://www.mphil.de/konzerte-und-karten/kalender/konzerte/frag-die-profis-streicher-2026-12-05-16-30-00": {
 "address": null,
 "cost": null,
@@ -26292,7 +26625,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "(Münchner) Verkehr - Programm - Kammerspiele",
-"ts": 1795671322,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/51761-munchner-verkehr?activity=55696": {
@@ -26875,7 +27208,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Michel Friedman spricht mit Melanie Amann - Programm - Kammerspiele",
-"ts": 1795843413,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/55013-michel-friedman-spricht-mit-carolin-amlinger": {
@@ -26934,7 +27267,8 @@
 "cost": "15 €",
 "lat": null,
 "lng": null,
-"ts": 1793548433,
+"pagetitle": "Überlegenheitsfantasien - Programm - Kammerspiele",
+"ts": 1797105055,
 "venue": null
 },
 "https://www.muenchner-kammerspiele.de/de/programm/55043-uberlegenheitsfantasien?activity=55046": {
@@ -27245,7 +27579,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Freddy & Friends #4",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/grosse-matinee-der-saubande": {
@@ -27290,7 +27624,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Lausbub und Brandfackel: Ludwig Thomas Widersprüche",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/mareike-fallwickl": {
@@ -27344,7 +27678,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Richard Wagner – Wie viel Hitler steckt in Wagner?",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/robert-koch-arzt-ohne-grenzen": {
@@ -27353,7 +27687,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Robert Koch – Arzt ohne Grenzen?",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/salon-sonnenberg-8": {
@@ -27434,7 +27768,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Volksshow #29",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/extra/volkstour": {
@@ -27452,7 +27786,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Wenn die Sprache kippt. Vom Wandel der Kommunikation in Öffentlichkeit, Politik und Medien",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "19:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/appropriate-was-sich-gehoert": {
@@ -27488,7 +27822,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Der aufhaltsame Aufstieg des Arturo Ui",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/der-blinde-passagier": {
@@ -27533,7 +27867,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Die Nashörner",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "19:30 Uhr Bühne 1"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/die-panne": {
@@ -27587,7 +27921,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "ELEKTRA – 750 PS Vergangenheitsüberwältigung",
-"ts": 1795843420,
+"ts": 1797105061,
 "venue": "20:00 Uhr Bühne 2"
 },
 "https://www.muenchner-volkstheater.de/programm/schauspiel/felix-krull": {
@@ -28118,7 +28452,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Gisbert zu Knyphausen · 06.05.2027 · Ampere – Muffatwerk",
-"ts": 1795843414,
+"ts": 1797105056,
 "venue": "Ampere"
 },
 "https://www.muffatwerk.de/de/events/gostosinho-brasil-experience-2026-12-19": {
@@ -31438,6 +31772,15 @@
 "ts": 1796107324,
 "venue": "Online"
 },
+"https://www.munich-startup.de/events/tutorial-ip-bei-software-und-kuenstlicher-intelligenz": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Tutorial: IP bei Software und Künstlicher Intelligenz (KI) – Was ist patentrechtlich möglich?",
+"ts": 1797105052,
+"venue": "Online"
+},
 "https://www.munich-startup.de/events/tutorial-ip-bei-software-und-kuenstlicher-intelligenz-ki-was-ist-patentrechtlich-moeglich": {
 "address": null,
 "cost": null,
@@ -32483,6 +32826,15 @@
 "ts": 1796107362,
 "venue": null
 },
+"https://www.schauburg.net/de/labs/monster-lab": {
+"address": null,
+"cost": "10 bis 150 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Monster LAB",
+"ts": 1797105061,
+"venue": null
+},
 "https://www.schauburg.net/de/labs/pen-paper": {
 "address": null,
 "cost": "10 bis 150 €",
@@ -32490,6 +32842,15 @@
 "lng": null,
 "pagetitle": "Pen & Paper LAB",
 "ts": 1794979421,
+"venue": null
+},
+"https://www.schauburg.net/de/labs/rache-der-boesewichte": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Rache der Bösewichte",
+"ts": 1797105062,
 "venue": null
 },
 "https://www.schauburg.net/de/labs/schau-spiel-lab": {
@@ -32569,8 +32930,8 @@
 "cost": null,
 "lat": null,
 "lng": null,
-"pagetitle": "Schauburg",
-"ts": 1793715540,
+"pagetitle": "Die Kuh Rosmarie | Schauburg",
+"ts": 1797105062,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/drunter-drueber": {
@@ -32580,6 +32941,24 @@
 "lng": null,
 "pagetitle": "Drunter & Drüber",
 "ts": 1796192951,
+"venue": null
+},
+"https://www.schauburg.net/de/programm/endland": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Endland | Schauburg",
+"ts": 1797105062,
+"venue": null
+},
+"https://www.schauburg.net/de/programm/erika": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Erik*a  aus der Schauburg",
+"ts": 1797105062,
 "venue": null
 },
 "https://www.schauburg.net/de/programm/fight-or-flight": {
@@ -32771,6 +33150,15 @@
 "ts": 1796564543,
 "venue": null
 },
+"https://www.schauburg.net/de/programm/wie-das-flunkert": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Wie das flunkert | Schauburg",
+"ts": 1797105061,
+"venue": null
+},
 "https://www.schauburg.net/de/programm/workshop-haende-bewegung": {
 "address": null,
 "cost": null,
@@ -32788,6 +33176,15 @@
 "pagetitle": "Zu Hause ist es am schönsten,",
 "ts": 1796192951,
 "venue": null
+},
+"https://www.songkick.com/concerts/42324567-azet-at-filmcasino-munchen?utm_medium=organic&utm_source=microformat": {
+"address": "Odeonsplatz 8-10, 80539 Munich",
+"cost": "30.00 – 55.00 €",
+"lat": 48.14387,
+"lng": 11.57866,
+"pagetitle": "Azet at Filmcasino München (18 Dec 2026)",
+"ts": 1797105056,
+"venue": "Filmcasino München"
 },
 "https://www.songkick.com/concerts/42461451-gregorian-at-kleine-olympiahalle?utm_medium=organic&utm_source=microformat": {
 "address": "80809 Munich",
@@ -33277,6 +33674,15 @@
 "ts": 1796017087,
 "venue": "Strom"
 },
+"https://www.songkick.com/concerts/42959611-john-diva-and-the-rockets-of-love-at-halle-backstage?utm_medium=organic&utm_source=microformat": {
+"address": "Reitknechtstrasse 6, 80639 Munich",
+"cost": "37.70 €",
+"lat": 48.14491,
+"lng": 11.52166,
+"pagetitle": "John Diva & The Rockets Of Love at Halle, Backstage (18 Dec 2026)",
+"ts": 1797105056,
+"venue": "Halle, Backstage"
+},
 "https://www.songkick.com/concerts/42959677-glueboys-at-werk-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
 "cost": "40.40 €",
@@ -33578,6 +33984,15 @@
 "ts": 1794374511,
 "venue": "Backstage"
 },
+"https://www.songkick.com/concerts/43081274-indecent-behavior-at-club-backstage?utm_medium=organic&utm_source=microformat": {
+"address": "Reitknechtstrasse 6, 80639 Munich",
+"cost": "28.10 €",
+"lat": 48.14498,
+"lng": 11.52191,
+"pagetitle": "Indecent Behavior at Club, Backstage (18 Dec 2026)",
+"ts": 1797105056,
+"venue": "Club, Backstage"
+},
 "https://www.songkick.com/concerts/43081304-baby-lasagna-at-technikum?utm_medium=organic&utm_source=microformat": {
 "address": "Speicherstraße 26, 81671 Munich",
 "cost": "38.75 €",
@@ -33770,6 +34185,15 @@
 "pagetitle": "MASTER BOOT RECORD at Halle, Backstage (06 Dec 2026)",
 "ts": 1796107353,
 "venue": "Halle, Backstage"
+},
+"https://www.songkick.com/concerts/43114370-killerpilze-at-werk-backstage?utm_medium=organic&utm_source=microformat": {
+"address": "Reitknechtstrasse 6, 80639 Munich",
+"cost": "42.85 €",
+"lat": 48.14491,
+"lng": 11.52166,
+"pagetitle": "Killerpilze at Werk, Backstage (18 Dec 2026)",
+"ts": 1797105056,
+"venue": "Werk, Backstage"
 },
 "https://www.songkick.com/concerts/43117956-kodaline-at-muffathalle?utm_medium=organic&utm_source=microformat": {
 "address": "Zellstr. 4, 81667 Munich",
@@ -35509,6 +35933,15 @@
 "ts": 1796657829,
 "venue": "Rote Sonne"
 },
+"https://www.songkick.com/concerts/43453211-cold-silence-at-kranhalle-feierwerk?utm_medium=organic&utm_source=microformat": {
+"address": "Hansastr. 39, 81373 Munich",
+"cost": "23.69 €",
+"lat": 48.12875,
+"lng": 11.53441,
+"pagetitle": "Cold Silence at Kranhalle, Feierwerk (18 Dec 2026)",
+"ts": 1797105056,
+"venue": "Kranhalle, Feierwerk"
+},
 "https://www.songkick.com/concerts/43453212-mor-ve-otesi-at-muffathalle?utm_medium=organic&utm_source=microformat": {
 "address": "Zellstr. 4, 81667 Munich",
 "cost": "62.00 €",
@@ -35605,6 +36038,15 @@
 "pagetitle": "Uli Sailor at Sehnsucht (11 Dec 2026)",
 "ts": 1796564532,
 "venue": "Sehnsucht"
+},
+"https://www.songkick.com/concerts/43468394-vera-klima-at-groundlift-studios?utm_medium=organic&utm_source=microformat": {
+"address": "Landsbergerstrasse 57  Stegen am Ammersee, 82266 Munich",
+"cost": null,
+"lat": 48.0763,
+"lng": 11.13887,
+"pagetitle": "Vera Klima at Groundlift Studios (17 Dec 2026)",
+"ts": 1797105056,
+"venue": "Groundlift Studios"
 },
 "https://www.songkick.com/concerts/43468682-phil-campbell-and-the-bastard-sons-at-backstage?utm_medium=organic&utm_source=microformat": {
 "address": "Reitknechtstrasse 6, 80639 Munich",
@@ -35784,6 +36226,15 @@
 "ts": 1796361825,
 "venue": "Strom"
 },
+"https://www.songkick.com/concerts/43540927-frise-lumiere-at-klang-im-dach?utm_medium=organic&utm_source=microformat": {
+"address": "Munich",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Frise Lumière at Klang im Dach (17 Dec 2026)",
+"ts": 1797105056,
+"venue": "Klang im Dach"
+},
 "https://www.songkick.com/concerts/43544752-kirill-troussov-at-allerheiligen-hofkirche?utm_medium=organic&utm_source=microformat": {
 "address": "Residenzstraße 1, 80333 Munich",
 "cost": "38.12 – 67.15 €",
@@ -35792,6 +36243,15 @@
 "pagetitle": "Kirill Troussov and Silke Avenhaus at Allerheiligen Hofkirche (16 Dec 2026)",
 "ts": 1797023125,
 "venue": "Allerheiligen Hofkirche"
+},
+"https://www.songkick.com/concerts/43552706-paranoized-at-giesinger-bahnhof?utm_medium=organic&utm_source=microformat": {
+"address": "Giesinger Bahnhofplatz 1, 81539 Munich",
+"cost": "10 €",
+"lat": 48.11031,
+"lng": 11.59612,
+"pagetitle": "Paranoized at Giesinger Bahnhof (18 Dec 2026)",
+"ts": 1797105056,
+"venue": "Giesinger Bahnhof"
 },
 "https://www.songkick.com/festivals/2058714-alien-disko/id/43404177-alien-disko-2026?utm_medium=organic&utm_source=microformat": {
 "address": "Tumblingerstraße 29, 80337 Munich",
@@ -36665,6 +37125,15 @@
 "ts": 1793548400,
 "venue": "Center for Applied Policy Research (CAP), München"
 },
+"https://www.tum.de/aktuelles/veranstaltungen/details/filmreihe-diversity-anatomie-eines-falls": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Filmreihe Diversity: „Anatomie eines Falls“",
+"ts": 1797105055,
+"venue": "Hochschule für Fernsehen und Film (HFF), München"
+},
 "https://www.tum.de/aktuelles/veranstaltungen/details/filmreihe-diversity-otherlife": {
 "address": null,
 "cost": null,
@@ -36796,6 +37265,15 @@
 "pagetitle": "KinderUni München an der TUM: Pflanzen als Vorbilder. Kann künstliche Photosynthese das Klima retten?",
 "ts": 1796361821,
 "venue": "Garching"
+},
+"https://www.tum.de/aktuelles/veranstaltungen/details/kinderuni-wie-bleibe-ich-fit-und-gesund": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "KinderUni München an der TUM: Wie bleibe ich fit und gesund?",
+"ts": 1797105055,
+"venue": "München"
 },
 "https://www.tum.de/aktuelles/veranstaltungen/details/kinderuni-wie-veraendert-kuenstliche-intelligenz-die-welt-der-bilder-und-videos?utm_source=newsletter&utm_medium=email&utm_term=2026-11-17&utm_campaign=Join+us+for+upcoming+events+before+the+year+ends+": {
 "address": null,
@@ -37661,6 +38139,15 @@
 "ts": 1797023125,
 "venue": null
 },
+"https://www.unterfahrt.de/programm-detail.php?dateID=11730": {
+"address": null,
+"cost": "30 €",
+"lat": null,
+"lng": null,
+"pagetitle": "Unterfahrt Lisa Wahlandt Programminfo",
+"ts": 1797105056,
+"venue": null
+},
 "https://www.unterfahrt.de/programm-detail.php?dateID=14382": {
 "address": null,
 "cost": "36 €",
@@ -37757,6 +38244,15 @@
 "pagetitle": "Co-Innovationsprojekt: Truck Charging",
 "ts": 1795757492,
 "venue": "Deutsches Museum Verkehrszentrum"
+},
+"https://www.unternehmertum.de/events/forum-unternehmertum-2027/": {
+"address": "Freddie-Mercury-Straße 5, 80797 München",
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Forum UnternehmerTUM 2027",
+"ts": 1797105053,
+"venue": "Munich Urban Colab"
 },
 "https://www.unternehmertum.de/events/industrial-edge-workshops-for-startups-and-smes-2-2": {
 "address": null,
@@ -38106,7 +38602,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "KI im Unternehmen anwenden für nachhaltigen Geschäftserfolg",
-"ts": 1795843412,
+"ts": 1797105052,
 "venue": null
 },
 "https://www.vbw-bayern.de/vbw/Themen-und-Services/Digitalisierung/Technologien-und-Geschaeftsfelder/Marketing-zum-Anfassen-Wie-man-mit-VR-AR-und-3D-Scanning-Kunden-begeistert.jsp": {
@@ -38682,7 +39178,7 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Veranstaltungskalender",
-"ts": 1795843412,
+"ts": 1797105055,
 "venue": null
 },
 "https://www.vdi-sued.de/veranstaltungen/veranstaltungskalender/4353/": {
@@ -38710,6 +39206,15 @@
 "lng": null,
 "pagetitle": "Veranstaltungskalender",
 "ts": 1796932378,
+"venue": null
+},
+"https://www.vdi-sued.de/veranstaltungen/veranstaltungskalender/4359/": {
+"address": null,
+"cost": null,
+"lat": null,
+"lng": null,
+"pagetitle": "Veranstaltungskalender",
+"ts": 1797105055,
 "venue": null
 },
 "https://www.vdma.eu/kalender/-/event/view/124303": {
@@ -38983,8 +39488,8 @@
 "lat": null,
 "lng": null,
 "pagetitle": "Deutscher Corporate M&A-Kongress",
-"ts": 1795843412,
-"venue": "München"
+"ts": 1797105053,
+"venue": null
 },
 "https://www.zvei.org/presse-medien/termine/electronica-2026": {
 "address": null,

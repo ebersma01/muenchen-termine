@@ -38,6 +38,11 @@
 "lat": 48.14293,
 "lng": 11.54077
 },
+"794 studio, münchen": {
+"address": "Studiostraße, Tele Columbus, Unterföhring, Landkreis München, Bayern, 85774, Deutschland",
+"lat": 48.19144,
+"lng": 11.65479
+},
 "794club, münchen": null,
 "80333 münchen": {
 "address": "80333, Maxvorstadt, München, Bayern, Deutschland",
@@ -509,6 +514,7 @@
 "bacibaci café & tagesbar, münchen": null,
 "backstage arena, münchen": null,
 "backstage club, münchen": null,
+"backstage halle, münchen": null,
 "backstage kultur- und veranstaltungszentrum, münchen": null,
 "backstage werk, münchen": null,
 "bahnhofsplatz 5, 81241 münchen": {
@@ -701,6 +707,11 @@
 "address": "TUM School of Computation, Information and Technology (CIT), Departments Informatik und Mathematik, 3, Boltzmannstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
 "lat": 48.26255,
 "lng": 11.66804
+},
+"botanischer garten münchen-nymphenburg": {
+"address": "Botanischer Garten München-Nymphenburg, 65, Neuhausen-Nymphenburg, München, Bayern, 80638, Deutschland",
+"lat": 48.16327,
+"lng": 11.49983
 },
 "botanista café club, münchen": null,
 "bothestr. 11, münchen, al, münchen": null,
@@ -901,6 +912,7 @@
 "lat": 48.25182,
 "lng": 11.63514
 },
+"club sauna, münchen": null,
 "clubin internationaler treff, münchen": null,
 "coart academy & events, münchen": null,
 "cocoon hotel sendlinger tor, münchen": null,
@@ -1592,6 +1604,11 @@
 "lng": 11.55402
 },
 "hans-preißinger-straße 8, 81379 münchen, germany, gasteig hp8 +49 89 480980 https://goo.gl/maps/j2ogrgz2wbrnfd9e6, münchen, münchen": null,
+"hans-sachs-straße 9, 80469 münchen": {
+"address": "9, Hans-Sachs-Straße, Am Alten Südlichen Friedhof, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.12964,
+"lng": 11.57008
+},
 "hansa 39 (verlegt aus der muffathalle) —so 07.03., münchen": null,
 "hansa 39 (verlegt aus der muffathalle), münchen": null,
 "hansa 39 —so 07.03., münchen": null,
@@ -2446,6 +2463,7 @@
 "lat": 48.16184,
 "lng": 11.5897
 },
+"lyrik kabinett amalienstraße 83a, 80799 münchen": null,
 "lyrik kabinett, münchen": {
 "address": "Stiftung Lyrik Kabinett, 83a, Amalienstraße, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80799, Deutschland",
 "lat": 48.15137,
@@ -3566,6 +3584,11 @@
 "lat": 48.13625,
 "lng": 11.57344
 },
+"rindermarkt, münchen": {
+"address": "Rindermarkt, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.1363,
+"lng": 11.57477
+},
 "rio filmpalast, münchen": {
 "address": "Rio Filmpalast, 46, Rosenheimer Straße, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81669, Deutschland",
 "lat": 48.12864,
@@ -3945,6 +3968,12 @@
 "address": "St. Karl Borromäus, Genfer Platz, Fürstenried Ost, Kreuzhof, Fürstenried, Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, München, Bayern, 81476, Deutschland",
 "lat": 48.09424,
 "lng": 11.49172
+},
+"st. korbinian kirche, münchen": null,
+"st. paulus münchen": {
+"address": "St. Paulus, 21, Sebastian-Bauer-Straße, Perlach, Ramersdorf-Perlach, München, Bayern, 81737, Deutschland",
+"lat": 48.09736,
+"lng": 11.62972
 },
 "st. vinzenz, münchen": {
 "address": "Sankt Vinzenz, 16, Klarastraße, St. Vinzenz-Viertel, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
