@@ -139,6 +139,7 @@
 "lng": 11.55626
 },
 "alte utting - sternenflotte // eisstockbahn": null,
+"alte westend apotheke, münchen": null,
 "alter botanischer garten münchen": {
 "address": "Alter Botanischer Garten, St. Benno-Viertel, Maxvorstadt, München, Bayern, Deutschland",
 "lat": 48.14174,
@@ -511,6 +512,7 @@
 "lat": 48.13332,
 "lng": 11.58197
 },
+"bachmeier genussfreuden, münchen": null,
 "bacibaci café & tagesbar, münchen": null,
 "backstage arena, münchen": null,
 "backstage club, münchen": null,
@@ -536,6 +538,11 @@
 "bambi bar, münchen": null,
 "bambule! bar, münchen": null,
 "bar 360 cocktail lounge clup, münchen": null,
+"bar fredo, münchen": {
+"address": "Bar Fredo, 87, Amalienstraße, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80799, Deutschland",
+"lat": 48.1514,
+"lng": 11.57899
+},
 "bar gabriele, münchen": {
 "address": "Bar Gabriele, 7, Hirschbergstraße, Postversuchssiedlung, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80634, Deutschland",
 "lat": 48.14881,
@@ -638,6 +645,11 @@
 },
 "biom biotech cluster development gmbh, martinsried": null,
 "blackbox i alexander tutsek-stiftung, münchen": null,
+"blaschke haus, münchen": {
+"address": "Blaschke Haus, 8, Kreuzstraße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13591,
+"lng": 11.5676
+},
 "blodigstraße 4, 80933 münchen": {
 "address": "4, Blodigstraße, Hasenbergl-Süd, Hasenbergl, Feldmoching-Hasenbergl, München, Bayern, 80933, Deutschland",
 "lat": 48.21352,
@@ -878,6 +890,11 @@
 "lng": 11.5921
 },
 "chirpfood, münchen": null,
+"christoph-rapparini-bogen, 80639 münchen": {
+"address": "Christoph-Rapparini-Bogen, Nymphenburg Süd, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80639, Deutschland",
+"lat": 48.14594,
+"lng": 11.50538
+},
 "cinema filmtheater, münchen": {
 "address": "CINEMA Filmtheater, 31, Nymphenburger Straße, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80335, Deutschland",
 "lat": 48.14827,
@@ -1081,6 +1098,11 @@
 "lat": 48.14254,
 "lng": 11.41319
 },
+"ehrengutstraße 6, 80469 münchen": {
+"address": "6, Ehrengutstraße, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.12121,
+"lng": 11.55854
+},
 "ehrengutstraße 6, münchen, münchen": {
 "address": "6, Ehrengutstraße, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.12121,
@@ -1183,6 +1205,7 @@
 "lat": 48.13219,
 "lng": 11.62721
 },
+"evang.-luth. lutherkirche münchen": null,
 "evang.-luth. passionskirche münchen": null,
 "evangelische st. markus kirche, gabelsbergerstraße 6, 80333 münchen": null,
 "evangelische universitätskirche st. markus gabelsbergerstr. 6, 80333 münchen": null,
@@ -1720,6 +1743,7 @@
 "lat": 48.1288,
 "lng": 11.5556
 },
+"herzog-max-straße 4, 80333 münchen, germany, münchen, by, münchen": null,
 "herzog-wilhelm-str. 15, 80331 münchen": {
 "address": "15, Herzog-Wilhelm-Straße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13624,
@@ -1798,6 +1822,7 @@
 },
 "hullis die dinnershow, münchen": null,
 "hybrid: online via microsoft teams und in der handwerkskammer für münchen und oberbayern": null,
+"hörsaal im dr. von haunerschen kinderspital (lmu klinikum), münchen": null,
 "hörsaal mathematisches institut theresienstraße 39, 80333 münchen": null,
 "iberl bühne, münchen": {
 "address": "Iberl Bühne, Herzogspitalstraße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
@@ -2189,6 +2214,7 @@
 "lng": 11.55859
 },
 "kunstpavillon im alten botanischen garten, münchen": null,
+"kunstrasenfeld hirschgarten, münchen": null,
 "kymata modern, münchen": null,
 "kölner platz 1, 80804 münchen": {
 "address": "München Klinik Schwabing, 1, Kölner Platz, Schwabing-West, Schwabing, München, Bayern, 80804, Deutschland",
@@ -2517,6 +2543,7 @@
 "lng": 11.57536
 },
 "mariensäule am marienplatz, münchen": null,
+"markuskirche, münchen": null,
 "marriott hotel city west, münchen": null,
 "marsstraße 43, 80335 münchen": {
 "address": "Circus Krone, 43, Marsstraße, Marsfeld, Maxvorstadt, München, Bayern, 80335, Deutschland",
@@ -3083,6 +3110,11 @@
 "lng": 11.61299
 },
 "nachbarschaftstreff südpark, münchen": null,
+"nachtgalerie, münchen": {
+"address": "Nachtgalerie, 185, Landsberger Straße, Neu-Friedenheim, Friedenheim, Laim, München, Bayern, 80687, Deutschland",
+"lat": 48.14001,
+"lng": 11.52269
+},
 "nachtkantine, münchen": {
 "address": "NachtKantine, 17, Speicherstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
 "lat": 48.12365,
@@ -3352,6 +3384,11 @@
 "lng": 11.55074
 },
 "paulaner brauhaus am kapuzinerplatz, münchen": {
+"address": "Paulaner Bräuhaus, 5, Kapuzinerplatz, Am Alten Südlichen Friedhof, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
+"lat": 48.12604,
+"lng": 11.55952
+},
+"paulaner bräuhaus münchen": {
 "address": "Paulaner Bräuhaus, 5, Kapuzinerplatz, Am Alten Südlichen Friedhof, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
 "lat": 48.12604,
 "lng": 11.55952
@@ -3736,6 +3773,11 @@
 "lng": 11.50329
 },
 "schlossanlage schleißheim, münchen": null,
+"schlossberghalle starnberg": {
+"address": "Schlossberghalle, 2, Vogelanger, Neusöcking, Percha, Starnberg, Landkreis Starnberg, Bayern, 82319, Deutschland",
+"lat": 47.99926,
+"lng": 11.34051
+},
 "schlosspalais no. 1, münchen": {
 "address": "Eventlocation Schlosspalais No. 1, 1, Südliches Schloßrondell, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80638, Deutschland",
 "lat": 48.15781,
@@ -3959,6 +4001,11 @@
 },
 "spiritual touch, münchen": null,
 "spotlight studios, münchen": null,
+"st. clemens, münchen": {
+"address": "Sankt Clemens, 7, Renatastraße, Postversuchssiedlung, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80634, Deutschland",
+"lat": 48.14803,
+"lng": 11.5288
+},
 "st. hildegard - pasing": {
 "address": "St. Hildegard, Omptedastraße, Waldkolonie Pasing, Pasing, Pasing-Obermenzing, München, Bayern, 81243, Deutschland",
 "lat": 48.1429,
@@ -4473,6 +4520,7 @@
 "lat": 48.15364,
 "lng": 11.53547
 },
+"werksend, münchen": null,
 "werkstattkino, münchen": {
 "address": "Werkstattkino, 9, Fraunhoferstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.13089,
@@ -4564,6 +4612,7 @@
 "xolo bar, münchen": null,
 "yogaraum pasing": null,
 "yogastudio elisabethplatz, münchen": null,
+"you eventlocation, münchen": null,
 "you loft, münchen": null,
 "yours club of wine, münchen": null,
 "z'sam, münchen": {
