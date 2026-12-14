@@ -1208,6 +1208,11 @@
 "evang.-luth. lutherkirche münchen": null,
 "evang.-luth. passionskirche münchen": null,
 "evangelische st. markus kirche, gabelsbergerstraße 6, 80333 münchen": null,
+"evangelische stadtakademie münchen": {
+"address": "Evangelisches Bildungszentrum, 24, Herzog-Wilhelm-Straße, Hackenviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13538,
+"lng": 11.56657
+},
 "evangelische universitätskirche st. markus gabelsbergerstr. 6, 80333 münchen": null,
 "evangelische universitätskirche st. markus gabelsbergerstraße 6, 80333 münchen": null,
 "event center messe münchen lilienthalallee 40, 80939 münchen": null,
@@ -2063,6 +2068,11 @@
 "kirche st. thomas münchen": null,
 "kirchliches zentrum preysingstraße 105, 81667 münchen": null,
 "kitchenhub von über den tellerrand münchen e.v.": null,
+"kizztalk, münchen": {
+"address": "Kizztalk Dance Academy, 3, Martin-Behaim-Straße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
+"lat": 48.12471,
+"lng": 11.53728
+},
 "klangbüro, münchen": null,
 "kleine olympiahalle, münchen": {
 "address": "Kleine Olympiahalle, 5, Spiridon-Louis-Ring, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
@@ -2815,6 +2825,9 @@
 "muffathalle —so 13.12., münchen": null,
 "muffathalle —so 14.03., münchen": null,
 "muffathalle —so 20.12., münchen": null,
+"muffathalle —so 21.03., münchen": null,
+"muffathalle —so 23.05., münchen": null,
+"muffathalle —so 25.04., münchen": null,
 "muffathalle —so 28.02., münchen": null,
 "muffathalle —so 28.11., münchen": null,
 "muffathalle, münchen": {
@@ -2907,6 +2920,11 @@
 "lng": 11.57534
 },
 "münchen, deutschland, münchen": null,
+"münchen, gärtnerplatzviertel": {
+"address": "Gärtnerplatzviertel, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.13179,
+"lng": 11.5759
+},
 "münchen, karl-müller-weg": {
 "address": "Karl-Müller-Weg, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81667, Deutschland",
 "lat": 48.13279,
@@ -3270,6 +3288,11 @@
 "lat": 48.13386,
 "lng": 11.53477
 },
+"olympia reitanlage, münchen": {
+"address": "Olympia Reitanlage, Schichtlstraße, 15.1, Trudering-Riem, München, Bayern, 81929, Deutschland",
+"lat": 48.14542,
+"lng": 11.66847
+},
 "olympiadorf, münchen": {
 "address": "Olympisches Dorf, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
 "lat": 48.18175,
@@ -3337,6 +3360,11 @@
 },
 "out of the blox - lego bauraum für erwachsene. und kids., münchen": null,
 "out of the blox, münchen": null,
+"p1, münchen": {
+"address": "P1 (Besucher), Seybothstraße, Untergiesing-Harlaching, Harlaching, München, Bayern, 81545, Deutschland",
+"lat": 48.08757,
+"lng": 11.55791
+},
 "paketposthalle münchen pineapple park": null,
 "palais club, münchen": {
 "address": "Palais Club & Bar, 16, Arnulfstraße, Marsfeld, Maxvorstadt, München, Bayern, 80335, Deutschland",
@@ -3487,6 +3515,7 @@
 "lat": 48.13273,
 "lng": 11.60326
 },
+"printhouse, münchen": null,
 "prinz eugen buch, münchen": {
 "address": "Prinz Eugen Buch, 3, Eugen-Jochum-Straße, Prinz-Eugen-Park, Priel, Oberföhring, Bogenhausen, München, Bayern, 81927, Deutschland",
 "lat": 48.16289,
@@ -3692,6 +3721,11 @@
 "address": "2, Rumfordstraße, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.13322,
 "lng": 11.57524
+},
+"rumfordstraße 32, 80469 münchen": {
+"address": "32, Rumfordstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80469, Deutschland",
+"lat": 48.13372,
+"lng": 11.57973
 },
 "ruth-drexel-straße, 81927 münchen": {
 "address": "Ruth-Drexel-Straße, Prinz-Eugen-Park, Priel, Oberföhring, Bogenhausen, München, Bayern, 81927, Deutschland",
@@ -3946,6 +3980,11 @@
 "lng": 11.6185
 },
 "slash net business gmbh riesenfeldstraße 75, 80809 münchen": null,
+"soccarena olympiapark, münchen": {
+"address": "Olympiapark Soccarena, Walther-Bathe-Weg, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
+"lat": 48.17502,
+"lng": 11.55623
+},
 "sofia luna keramik, münchen": null,
 "sofia.shik, münchen": null,
 "solâ, münchen": {
