@@ -245,6 +245,7 @@
 "ampere —di 01.12., münchen": null,
 "ampere —di 02.02., münchen": null,
 "ampere —di 04.05., münchen": null,
+"ampere —di 08.06., münchen": null,
 "ampere —di 09.03., münchen": null,
 "ampere —di 11.05., münchen": null,
 "ampere —di 13.04. 19:30, münchen": null,
@@ -317,6 +318,7 @@
 "ampere —sa 30.01. 19:30, münchen": null,
 "ampere —sa 30.01., münchen": null,
 "ampere —so 02.05., münchen": null,
+"ampere —so 04.04., münchen": null,
 "ampere —so 06.12., münchen": null,
 "ampere —so 07.03., münchen": null,
 "ampere —so 09.05., münchen": null,
@@ -813,6 +815,11 @@
 "lat": 48.17086,
 "lng": 11.75478
 },
+"cafe blücher, münchen": {
+"address": "O Portugal, 87, Keferloherstraße, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80807, Deutschland",
+"lat": 48.18188,
+"lng": 11.57024
+},
 "cafe wildwuchs im werkhaus, münchen": null,
 "café berta, münchen": {
 "address": "Café Berta, 11, Haimhauserstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
@@ -1205,6 +1212,11 @@
 "lat": 48.13219,
 "lng": 11.62721
 },
+"etisch., münchen": {
+"address": "Etisch, 38, Kazmairstraße, Theresienhöhe, Westend, Schwanthalerhöhe, München, Bayern, 80339, Deutschland",
+"lat": 48.13487,
+"lng": 11.53985
+},
 "evang.-luth. lutherkirche münchen": null,
 "evang.-luth. passionskirche münchen": null,
 "evangelische st. markus kirche, gabelsbergerstraße 6, 80333 münchen": null,
@@ -1260,6 +1272,11 @@
 "address": "Kranhalle, 39, Hansastraße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
 "lat": 48.1295,
 "lng": 11.53344
+},
+"feierwerk münchen": {
+"address": "Feierwerk Zentrale, 41, Hansastraße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
+"lat": 48.12856,
+"lng": 11.5346
 },
 "feierwerk, münchen": {
 "address": "Feierwerk Zentrale, 41, Hansastraße, Hansapark, Sendling-Westpark, München, Bayern, 81373, Deutschland",
@@ -1717,6 +1734,11 @@
 "lng": 11.5888
 },
 "herkulessaal der residenz münchen": null,
+"herkulessaal münchen": {
+"address": "Herkulessaal, Hofgartenstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
+"lat": 48.14174,
+"lng": 11.57957
+},
 "herkulessaal, münchen": {
 "address": "Herkulessaal, Hofgartenstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
 "lat": 48.14174,
@@ -2491,6 +2513,11 @@
 "lng": 11.55323
 },
 "luise-ullrich-straße 14, 80636 münchen, germany, münchen, by, münchen": null,
+"luise-ullrich-straße 14, münchen, by, münchen": {
+"address": "Reply AG, 14, Luise-Ullrich-Straße, St. Vinzenz-Viertel, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
+"lat": 48.14493,
+"lng": 11.53822
+},
 "luitpoldblock, münchen": null,
 "luma club, münchen": null,
 "lumo studios, münchen": null,
@@ -2551,6 +2578,11 @@
 "address": "Neues Rathaus, 8, Marienplatz, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13779,
 "lng": 11.57536
+},
+"marienplatz, münchen": {
+"address": "Marienplatz, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13714,
+"lng": 11.5754
 },
 "mariensäule am marienplatz, münchen": null,
 "markuskirche, münchen": null,
@@ -2920,6 +2952,7 @@
 "lng": 11.57534
 },
 "münchen, deutschland, münchen": null,
+"münchen, friedrich-ebert-stiftung": null,
 "münchen, gärtnerplatzviertel": {
 "address": "Gärtnerplatzviertel, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.13179,
@@ -3684,6 +3717,11 @@
 "lat": 48.16994,
 "lng": 11.53483
 },
+"rosenheimer str. 192, 81669 münchen": {
+"address": "192, Rosenheimer Straße, Ramersdorf, Ramersdorf-Perlach, München, Bayern, 81669, Deutschland",
+"lat": 48.11686,
+"lng": 11.61057
+},
 "rosenkavalierplatz 16, 81925 münchen": {
 "address": "16, Rosenkavalierplatz, Arabellapark, Priel, Bogenhausen, München, Bayern, 81925, Deutschland",
 "lat": 48.15179,
@@ -3774,6 +3812,7 @@
 "lng": 11.53253
 },
 "sce creative hall, münchen": null,
+"schauburg labor café, münchen": null,
 "schellingstraße 45, 80799 munich, germany, munich, munich": null,
 "schellingstraße 45, 80799 münchen, germany, münchen, by, münchen": null,
 "schlachthof münchen": {
@@ -4200,6 +4239,7 @@
 "sv münchen west e.v.": null,
 "sylvie eder jewelry, münchen": null,
 "t29 – dance space, münchen": null,
+"tagungszentrum kolpinghaus, münchen": null,
 "tal 24, 80331 münchen": {
 "address": "Haus Im Tal, 24, Tal, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
 "lat": 48.13575,
@@ -4580,6 +4620,7 @@
 "lat": 48.12536,
 "lng": 11.60529
 },
+"werneckwiese im englischen garten, münchen": null,
 "werner-heisenberg-weg 39, 85577 neubiberg": {
 "address": "Universitätsbibliothek der Universität der Bundeswehr München, 39, Werner-Heisenberg-Weg, Unterbiberg, Neubiberg, Landkreis München, Bayern, 85579, Deutschland",
 "lat": 48.08021,
@@ -4601,6 +4642,7 @@
 "winterquartier, münchen": null,
 "winterzauber am viktualienmarkt, münchen": null,
 "wird noch bekannt gegeben, münchen": null,
+"wirtsbudenstraße 1, 80336 münchen, germany, münchen, by, münchen": null,
 "wirtshaus zum isartal, münchen": {
 "address": "Wirtshaus zum Isartal, 2, Brudermühlstraße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
 "lat": 48.11257,
