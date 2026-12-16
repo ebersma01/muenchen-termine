@@ -6,6 +6,11 @@
 "lat": 48.13711,
 "lng": 11.57538
 },
+".12.26, münchen": {
+"address": "München, Bayern, Deutschland",
+"lat": 48.13711,
+"lng": 11.57538
+},
 "089 bar & lounge, münchen": null,
 "089 bar & pacha club, münchen": null,
 "10.00 uhr, münchen": {
@@ -444,6 +449,11 @@
 "lng": 11.55135
 },
 "atelierloft machwerk ev, münchen": null,
+"atelierstraße 1, 81671 münchen": {
+"address": "Pfanni Museum, 1, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
+"lat": 48.12561,
+"lng": 11.60584
+},
 "atelierstraße 10, 81671 münchen": {
 "address": "We Like Bikes, 10, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
 "lat": 48.12517,
@@ -1937,6 +1947,7 @@
 "lat": 48.1739,
 "lng": 11.62273
 },
+"isarphilharmonie im gasteig hp8, münchen": null,
 "isarphilharmonie —mo 05.04., münchen": null,
 "isarphilharmonie —so 14.02., münchen": null,
 "isarphilharmonie, münchen": {
@@ -2015,6 +2026,7 @@
 "lat": 48.12179,
 "lng": 11.54569
 },
+"kaminzimmer, kulturzentrum mohr-villa freimann": null,
 "kamishovka ceramics studio, münchen": null,
 "kammerkonzert „meister und mäzen“, münchen": null,
 "kammerkonzert „vortreffliche harmonie-musik“, münchen": null,
@@ -2517,6 +2529,11 @@
 "address": "Reply AG, 14, Luise-Ullrich-Straße, St. Vinzenz-Viertel, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
 "lat": 48.14493,
 "lng": 11.53822
+},
+"luisenstraße 33, 80333 münchen": {
+"address": "Lenbachhaus, 33, Luisenstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14694,
+"lng": 11.5635
 },
 "luitpoldblock, münchen": null,
 "luma club, münchen": null,
@@ -3375,6 +3392,11 @@
 "lat": 48.12848,
 "lng": 11.5347
 },
+"orleansstr. 10-12, 81669 münchen": {
+"address": "Orleansstraße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81669, Deutschland",
+"lat": 48.1243,
+"lng": 11.59773
+},
 "orleansstraße 10-12, 81669 münchen": {
 "address": "Orleansstraße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81669, Deutschland",
 "lat": 48.1243,
@@ -3497,6 +3519,11 @@
 },
 "pfarrsaal sankt wolfgang, münchen": null,
 "pfarrzentrum johannes evangelist, münchen": null,
+"pfisterstraße 9, 80331 münchen": {
+"address": "Valentin, 9, Pfisterstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13836,
+"lng": 11.58003
+},
 "pinakothek der moderne, münchen": {
 "address": "Pinakothek der Moderne, 40, Barer Straße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14716,
@@ -4250,6 +4277,7 @@
 "lat": 48.13495,
 "lng": 11.58165
 },
+"talente der hmtm young academy live erleben, münchen": null,
 "talente der hochschule für musik und theater münchen live erleben": null,
 "tam tam treppenbar, münchen": {
 "address": "Tam Tam Treppenbar, Hildegardstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
@@ -4614,6 +4642,11 @@
 "address": "Werksviertel-Mitte Kunst, 4, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
 "lat": 48.12536,
 "lng": 11.60529
+},
+"werksviertel münchen münchen": {
+"address": "Werksviertel München, Berg am Laim, München, Bayern, Deutschland",
+"lat": 48.12393,
+"lng": 11.60721
 },
 "werksviertel-mitte, münchen": {
 "address": "Werksviertel-Mitte Kunst, 4, Atelierstraße, Werksviertel München, Berg am Laim, München, Bayern, 81671, Deutschland",
