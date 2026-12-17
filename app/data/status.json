@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T16:33:30+01:00",
- "total": 1942,
+ "generated": "2026-12-17T12:06:22+01:00",
+ "total": 1852,
  "sources": [
   {
    "id": "bachtrack",
@@ -53,10 +53,10 @@
   {
    "id": "cap-lmu",
    "name": "CAP an der LMU",
-   "found": 14,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "keine Termine erkannt"
   },
   {
    "id": "dachau",
@@ -107,12 +107,28 @@
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.einstein-kultur.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.einstei"
   },
   {
+   "id": "erding",
+   "name": "Erding",
+   "found": 6,
+   "events": 0,
+   "ok": false,
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
    "id": "eu-kommission",
    "name": "EU-Kommission, Vertretung München",
    "found": 0,
    "events": 0,
    "ok": false,
    "error": "keine Termine erkannt"
+  },
+  {
+   "id": "fes",
+   "name": "Friedrich-Ebert-Stiftung BayernForum",
+   "found": 27,
+   "events": 0,
+   "ok": false,
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "fnst",
@@ -163,12 +179,36 @@
    "error": "keine Termine erkannt"
   },
   {
+   "id": "hofspielhaus",
+   "name": "Hofspielhaus",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
+  },
+  {
    "id": "hss",
    "name": "Hanns-Seidel-Stiftung",
    "found": 10,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+  },
+  {
+   "id": "hwk",
+   "name": "Handwerkskammer für München und Oberbayern",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
+  },
+  {
+   "id": "ifo",
+   "name": "ifo Institut",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
   },
   {
    "id": "ihk",
@@ -185,6 +225,14 @@
    "events": 0,
    "ok": false,
    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.in-muenchen.de/"
+  },
+  {
+   "id": "kath-akademie",
+   "name": "Katholische Akademie in Bayern",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
   },
   {
    "id": "kunsthalle",
@@ -243,14 +291,6 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "mucbook",
-   "name": "Mucbook",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "keine Termine erkannt"
-  },
-  {
    "id": "pinakotheken",
    "name": "Pinakotheken",
    "found": 0,
@@ -270,14 +310,6 @@
    "id": "sinologie-lmu",
    "name": "LMU Institut für Sinologie",
    "found": 2,
-   "events": 0,
-   "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
-  },
-  {
-   "id": "starnberg",
-   "name": "Starnberg",
-   "found": 5,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -309,8 +341,8 @@
   {
    "id": "amerikahaus",
    "name": "Amerikahaus",
-   "found": 14,
-   "events": 10,
+   "found": 15,
+   "events": 11,
    "ok": true,
    "error": null
   },
@@ -349,7 +381,7 @@
   {
    "id": "baymevbm",
    "name": "bayme vbm",
-   "found": 308,
+   "found": 306,
    "events": 60,
    "ok": true,
    "error": null
@@ -413,7 +445,7 @@
   {
    "id": "deutsches-theater",
    "name": "Deutsches Theater München",
-   "found": 111,
+   "found": 110,
    "events": 81,
    "ok": true,
    "error": null
@@ -423,14 +455,6 @@
    "name": "dev.events München",
    "found": 21,
    "events": 10,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "erding",
-   "name": "Erding",
-   "found": 6,
-   "events": 1,
    "ok": true,
    "error": null
   },
@@ -459,14 +483,6 @@
    "error": null
   },
   {
-   "id": "fes",
-   "name": "Friedrich-Ebert-Stiftung BayernForum",
-   "found": 25,
-   "events": 1,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "fraunhofer",
    "name": "Fraunhofer",
    "found": 12,
@@ -477,8 +493,8 @@
   {
    "id": "gasteig",
    "name": "Gasteig HP8 / Isarphilharmonie",
-   "found": 10,
-   "events": 10,
+   "found": 9,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -507,50 +523,18 @@
    "error": null
   },
   {
-   "id": "hofspielhaus",
-   "name": "Hofspielhaus",
-   "found": 75,
-   "events": 75,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "hwk",
-   "name": "Handwerkskammer für München und Oberbayern",
-   "found": 1,
-   "events": 1,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "ifo",
-   "name": "ifo Institut",
-   "found": 10,
-   "events": 3,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 114,
-   "events": 103,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "kath-akademie",
-   "name": "Katholische Akademie in Bayern",
-   "found": 25,
-   "events": 15,
+   "found": 113,
+   "events": 102,
    "ok": true,
    "error": null
   },
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 121,
-   "events": 112,
+   "found": 120,
+   "events": 111,
    "ok": true,
    "error": null
   },
@@ -565,8 +549,8 @@
   {
    "id": "literaturhaus",
    "name": "Literaturhaus München",
-   "found": 44,
-   "events": 43,
+   "found": 43,
+   "events": 42,
    "ok": true,
    "error": null
   },
@@ -581,8 +565,8 @@
   {
    "id": "meetup",
    "name": "Meetup München",
-   "found": 12,
-   "events": 10,
+   "found": 11,
+   "events": 7,
    "ok": true,
    "error": null
   },
@@ -597,8 +581,8 @@
   {
    "id": "metropoltheater",
    "name": "Metropoltheater",
-   "found": 49,
-   "events": 49,
+   "found": 47,
+   "events": 47,
    "ok": true,
    "error": null
   },
@@ -619,9 +603,17 @@
    "error": null
   },
   {
+   "id": "mucbook",
+   "name": "Mucbook",
+   "found": 1,
+   "events": 1,
+   "ok": true,
+   "error": null
+  },
+  {
    "id": "muenchen-de",
    "name": "muenchen.de Veranstaltungen",
-   "found": 13,
+   "found": 12,
    "events": 3,
    "ok": true,
    "error": null
@@ -637,7 +629,7 @@
   {
    "id": "muffatwerk",
    "name": "Muffatwerk",
-   "found": 235,
+   "found": 237,
    "events": 150,
    "ok": true,
    "error": null
@@ -645,8 +637,8 @@
   {
    "id": "munich-startup",
    "name": "Munich Startup",
-   "found": 72,
-   "events": 51,
+   "found": 82,
+   "events": 62,
    "ok": true,
    "error": null
   },
@@ -709,7 +701,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 618,
+   "found": 615,
    "events": 24,
    "ok": true,
    "error": null
@@ -717,24 +709,24 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 518,
-   "events": 111,
+   "found": 520,
+   "events": 114,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 32,
-   "events": 31,
+   "found": 30,
+   "events": 29,
    "ok": true,
    "error": null
   },
   {
    "id": "schauburg",
    "name": "Schauburg – Theater für junges Publikum",
-   "found": 150,
-   "events": 135,
+   "found": 149,
+   "events": 139,
    "ok": true,
    "error": null
   },
@@ -749,8 +741,8 @@
   {
    "id": "staatsoper",
    "name": "Bayerische Staatsoper",
-   "found": 38,
-   "events": 33,
+   "found": 36,
+   "events": 31,
    "ok": true,
    "error": null
   },
@@ -759,6 +751,14 @@
    "name": "Stadt München, Bürgerversammlungen",
    "found": 30,
    "events": 10,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "starnberg",
+   "name": "Starnberg",
+   "found": 4,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -773,7 +773,7 @@
   {
    "id": "stmwi",
    "name": "Bayerisches Wirtschaftsministerium",
-   "found": 21,
+   "found": 20,
    "events": 1,
    "ok": true,
    "error": null
@@ -797,8 +797,8 @@
   {
    "id": "tum",
    "name": "TU München",
-   "found": 16,
-   "events": 12,
+   "found": 15,
+   "events": 11,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 89,
-   "events": 83,
+   "found": 87,
+   "events": 81,
    "ok": true,
    "error": null
   },

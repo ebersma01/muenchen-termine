@@ -269,6 +269,7 @@
 "ampere —do 11.02., münchen": null,
 "ampere —do 21.01., münchen": null,
 "ampere —do 25.02., münchen": null,
+"ampere —do 27.05., münchen": null,
 "ampere —do 28.01., münchen": null,
 "ampere —fr 02.04., münchen": null,
 "ampere —fr 05.02., münchen": null,
@@ -687,6 +688,11 @@
 "lat": 48.1769,
 "lng": 11.55907
 },
+"bmw welt, münchen": {
+"address": "BMW Welt, 1, Am Olympiapark, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
+"lat": 48.17722,
+"lng": 11.55638
+},
 "boazn – öffentliche bedürfnisanstalt, münchen": {
 "address": "Boazn - Öffentliche Bedürfnisanstalt, 2, Karl-Müller-Weg, Obere Au, Au, Au-Haidhausen, München, Bayern, 81667, Deutschland",
 "lat": 48.13171,
@@ -1064,6 +1070,11 @@
 "lng": 11.57545
 },
 "diazzopress, münchen": null,
+"die goldene bar, münchen": {
+"address": "Goldene Bar im Haus der Kunst, Prinzregentenstraße, Lehel, Altstadt-Lehel, München, Bayern, 80538, Deutschland",
+"lat": 48.14418,
+"lng": 11.58671
+},
 "die krake bar, münchen": {
 "address": "Die Krake, 22, Reichenbachstraße, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.13026,
@@ -1791,6 +1802,11 @@
 "lat": 48.15393,
 "lng": 11.55772
 },
+"heßstraße 132, 80797 münchen": {
+"address": "Utopia, 132, Heßstraße, Schwabing-West, St. Benno-Viertel, München, Bayern, 80797, Deutschland",
+"lat": 48.15828,
+"lng": 11.55458
+},
 "hff - hochschule für fernsehen und film, münchen": {
 "address": "Hochschule für Fernsehen und Film München, 1, Bernd-Eichinger-Platz, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14664,
@@ -2120,6 +2136,7 @@
 "lat": 48.1658,
 "lng": 11.6235
 },
+"klenzemarkt im glockenbachviertel, münchen": null,
 "kollektiv54 - visual storytelling, münchen": null,
 "kolpingplatz 1, 82515 wolfratshausen": {
 "address": "Erinnerungsort Badehaus, 1, Kolpingplatz, Waldram, Wolfratshausen, Landkreis Bad Tölz-Wolfratshausen, Bayern, 82515, Deutschland",
@@ -2237,6 +2254,7 @@
 "kulturzentrum ubo9, münchen": null,
 "kunst block balve, münchen": null,
 "kunstareal - luisenstraße 33, 80333 münchen": null,
+"kunstareal. geschwister-scholl-platz 1, 80539 münchen": null,
 "kunstforum arabellapark, münchen": {
 "address": "Kunstforum Arabellapark, Rosenkavalierplatz, Arabellapark, Priel, Bogenhausen, München, Bayern, 81925, Deutschland",
 "lat": 48.15166,
@@ -2461,6 +2479,7 @@
 "lat": 48.15652,
 "lng": 11.58328
 },
+"lmu ludwigs-maximilian-universität münchen": null,
 "lmu, münchen": {
 "address": "Klinikum Großhadern, 15, Marchioninistraße, Großhadern, Hadern, München, Bayern, 81377, Deutschland",
 "lat": 48.11071,
@@ -2786,6 +2805,11 @@
 "mtc world of fashion gmbh, münchen": null,
 "mtc world of fashion, münchen": null,
 "mtz münchen | e1 im 1.og agnes-pockels-bogen 1 80992 münchen": null,
+"mtz, münchen": {
+"address": "Münchner Technologiezentrum - MTZ, Agnes-Pockels-Bogen, Moosach, München, Bayern, 80992, Deutschland",
+"lat": 48.17393,
+"lng": 11.53223
+},
 "mucca, münchen": {
 "address": "MUCCA, 2c, Schwere-Reiter-Straße, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80637, Deutschland",
 "lat": 48.15961,
@@ -4051,6 +4075,11 @@
 "lat": 48.17502,
 "lng": 11.55623
 },
+"soccerworld münchen": {
+"address": "Soccerworld München, Georg-Kainz-Straße, Alt-Moosach, Moosach, München, Bayern, 80993, Deutschland",
+"lat": 48.19022,
+"lng": 11.50541
+},
 "sofia luna keramik, münchen": null,
 "sofia.shik, münchen": null,
 "solâ, münchen": {
@@ -4122,6 +4151,11 @@
 "lng": 11.49172
 },
 "st. korbinian kirche, münchen": null,
+"st. michael berg am laim": {
+"address": "St. Michael, Johann-Michael-Fischer-Platz, Josephsburg, Berg am Laim, München, Bayern, 81673, Deutschland",
+"lat": 48.1251,
+"lng": 11.63043
+},
 "st. paulus münchen": {
 "address": "St. Paulus, 21, Sebastian-Bauer-Straße, Perlach, Ramersdorf-Perlach, München, Bayern, 81737, Deutschland",
 "lat": 48.09736,
@@ -4443,6 +4477,7 @@
 "lng": 11.60691
 },
 "tonhalle —di 06.04., münchen": null,
+"tonhalle —di 15.02., münchen": null,
 "tonhalle —do 22.04., münchen": null,
 "tonhalle —mi 26.05., münchen": null,
 "tonhalle —mi 31.03., münchen": null,
