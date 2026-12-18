@@ -527,6 +527,7 @@
 },
 "bachmeier genussfreuden, münchen": null,
 "bacibaci café & tagesbar, münchen": null,
+"backstage arena —sa 24.04., münchen": null,
 "backstage arena, münchen": null,
 "backstage club, münchen": null,
 "backstage halle, münchen": null,
@@ -1336,6 +1337,11 @@
 "lat": 48.06536,
 "lng": 11.51474
 },
+"francesca, münchen": {
+"address": "Francesca, 30, Franz-Joseph-Straße, Schwabing-West, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80801, Deutschland",
+"lat": 48.15798,
+"lng": 11.57868
+},
 "franz-joseph-straße 20, 80801 münchen": {
 "address": "20, Franz-Joseph-Straße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80801, Deutschland",
 "lat": 48.15789,
@@ -1818,6 +1824,11 @@
 "address": "Münchner Kammerspiele | Werkraum, 1, Hildegardstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
 "lat": 48.13767,
 "lng": 11.58188
+},
+"hiltenspergerstraße 57, 80796 münchen": {
+"address": "Kreuzkirche, 57, Hiltenspergerstraße, Schwabing-West, Schwabing, München, Bayern, 80796, Deutschland",
+"lat": 48.1625,
+"lng": 11.566
 },
 "hirmer tagesbar, münchen": null,
 "historisches kolleg kaulbachstraße 15, 80539 münchen": null,
@@ -3284,6 +3295,11 @@
 "lat": 48.15678,
 "lng": 11.51191
 },
+"ns-dokumentationszentrum münchen, münchen": {
+"address": "NS-Dokumentationszentrum, 1, Brienner Straße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14537,
+"lng": 11.56772
+},
 "ns-dokumentationszentrum münchen, max-mannheimer-platz 1, 80333 münchen & livestream": null,
 "ns-dokumentationszentrum, münchen": {
 "address": "NS-Dokumentationszentrum, 1, Brienner Straße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
@@ -4457,6 +4473,11 @@
 "lat": 48.13258,
 "lng": 11.57297
 },
+"theresienstr. 63,, munich, munich": {
+"address": "z'sam, 63, Theresienstraße, Maßmannbergl, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.15116,
+"lng": 11.56374
+},
 "theresienwiese, 80336 münchen": {
 "address": "Theresienwiese, Sankt-Pauls-Platz, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
 "lat": 48.13567,
@@ -4512,6 +4533,11 @@
 "treffpunkt social night out münchen – brunnenbuberl": null,
 "treffpunkt theaterpforte falckenbergstr. 2, 80539 münchen": null,
 "treffpunkt: u-bahnstation theresienwiese, bei den wc’s, münchen": null,
+"treibhaus, münchen": {
+"address": "Treibhaus, 39, Züricher Straße, Kreuzhof, Forstenried, Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, München, Bayern, 81476, Deutschland",
+"lat": 48.09475,
+"lng": 11.49847
+},
 "trudering-riem, aula gymnasium trudering, friedenspromenade 64, 81827 münchen": null,
 "trägerkreis einewelthaus münchen e.v.": {
 "address": "Trägerkreis EineWeltHaus München e.V., 80, Schwanthalerstraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
@@ -4825,5 +4851,6 @@
 "address": "Ägäis, 102, Heinrich-Wieland-Straße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81735, Deutschland",
 "lat": 48.11358,
 "lng": 11.64527
-}
+},
+"ökologisches bildungszentrum öbz, münchen": null
 }
