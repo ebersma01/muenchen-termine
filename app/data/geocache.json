@@ -259,6 +259,7 @@
 "ampere —di 16.02., münchen": null,
 "ampere —di 20.04., münchen": null,
 "ampere —di 23.02., münchen": null,
+"ampere —di 23.03., münchen": null,
 "ampere —di 27.04., münchen": null,
 "ampere —di 30.03., münchen": null,
 "ampere —do 01.04., münchen": null,
@@ -300,6 +301,7 @@
 "ampere —mo 07.12., münchen": null,
 "ampere —mo 10.05., münchen": null,
 "ampere —mo 14.12., münchen": null,
+"ampere —mo 15.02., münchen": null,
 "ampere —mo 18.01., münchen": null,
 "ampere —mo 22.02., münchen": null,
 "ampere —mo 24.05., münchen": null,
@@ -1363,6 +1365,11 @@
 "lat": 48.13072,
 "lng": 11.57261
 },
+"fraunhoferstraße 9, münchen, münchen": {
+"address": "Gaststätte Fraunhofer, 9, Fraunhoferstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.13072,
+"lng": 11.57261
+},
 "freddie-mercury straße 5, 80797 münchen": {
 "address": "EIT Urban Mobility Innovation Hub Central, 5, Freddie-Mercury-Straße, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80797, Deutschland",
 "lat": 48.157,
@@ -1865,6 +1872,11 @@
 "address": "Hoftheater, 6, Plinganserstraße, Sendlinger Berg, Untersendling, Sendling, München, Bayern, 81369, Deutschland",
 "lat": 48.12179,
 "lng": 11.54026
+},
+"hohenlindenerstr. 4, munich, munich": {
+"address": "DIE GAMEREI, 4, Hohenlindener Straße, Gewerbegebiet Zamdorf, Parkstadt Bogenhausen, Bogenhausen, München, Bayern, 81677, Deutschland",
+"lat": 48.13645,
+"lng": 11.62572
 },
 "holiday inn express münchen city west": null,
 "holiday inn, münchen": {
@@ -2862,6 +2874,7 @@
 "muffathalle —do 20.01., münchen": null,
 "muffathalle —do 20.05., münchen": null,
 "muffathalle —do 22.04., münchen": null,
+"muffathalle —do 27.05., münchen": null,
 "muffathalle —do 29.04., münchen": null,
 "muffathalle —fr 02.04., münchen": null,
 "muffathalle —fr 05.02., münchen": null,
@@ -2998,6 +3011,11 @@
 "lng": 11.55694
 },
 "münchen hoch5": null,
+"münchen pep einkaufszentrum": {
+"address": "pep München-Neuperlach, 6, Ollenhauerstraße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81737, Deutschland",
+"lat": 48.10099,
+"lng": 11.6445
+},
 "münchen, am marienplatz": {
 "address": "HNO-Praxis am Marienplatz, 11, Weinstraße, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
 "lat": 48.13881,
@@ -3393,6 +3411,7 @@
 "lat": 48.1749,
 "lng": 11.55002
 },
+"olympiahalle —do 17.06., münchen": null,
 "olympiahalle —fr 20.11. 20, münchen": null,
 "olympiahalle, münchen": {
 "address": "Olympiahalle, Coubertinplatz, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
@@ -4258,6 +4277,7 @@
 },
 "studio ackermann - kreativgarage, münchen": null,
 "studio am mangfallplatz, münchen": null,
+"studio at peace, münchen": null,
 "studio craft.art, münchen": null,
 "studio maali, münchen": null,
 "studio mildenberger, münchen": null,
@@ -4292,6 +4312,11 @@
 },
 "städtisches thomas-mann-gymnasium münchen": null,
 "sub e.v. - schwul in münchen": null,
+"substanz münchen": {
+"address": "Substanz, 28, Ruppertstraße, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
+"lat": 48.12474,
+"lng": 11.55067
+},
 "substanz, münchen": {
 "address": "Substanz, 28, Ruppertstraße, Am Schlachthof, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80337, Deutschland",
 "lat": 48.12474,
@@ -4416,6 +4441,7 @@
 "lng": 11.56988
 },
 "the collective flow, münchen": null,
+"the craft collective, münchen": null,
 "the hedgehog, münchen": null,
 "the jungle comedy club, münchen": null,
 "the keg bar, münchen": {
@@ -4786,6 +4812,7 @@
 },
 "xolo bar, münchen": null,
 "yogaraum pasing": null,
+"yogashala münchen": null,
 "yogastudio elisabethplatz, münchen": null,
 "you eventlocation, münchen": null,
 "you loft, münchen": null,
