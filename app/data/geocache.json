@@ -359,6 +359,11 @@
 "lat": 48.16492,
 "lng": 11.47399
 },
+"aperitivo bar, münchen": {
+"address": "Stazione di Aperitivo, 5, Kaufingerstraße, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.137,
+"lng": 11.57312
+},
 "arabellastr. 17, 81925 münchen": {
 "address": "PD Dr. med. Maximilian Eder, 17, Arabellastraße, Arabellapark, Parkstadt Bogenhausen, Bogenhausen, München, Bayern, 81925, Deutschland",
 "lat": 48.15034,
@@ -916,6 +921,7 @@
 "lng": 11.5921
 },
 "chirpfood, münchen": null,
+"christoph-rapparini-bogen 23, 80639 münchen-neuhausen-nymphenburg, germany, münchen, by, münchen": null,
 "christoph-rapparini-bogen, 80639 münchen": {
 "address": "Christoph-Rapparini-Bogen, Nymphenburg Süd, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80639, Deutschland",
 "lat": 48.14594,
@@ -1523,6 +1529,11 @@
 "address": "63, Georgenstraße, Am alten nördlichen Friedhof, Maxvorstadt, München, Bayern, 80799, Deutschland",
 "lat": 48.15612,
 "lng": 11.57144
+},
+"germering": {
+"address": "Germering, Landkreis Fürstenfeldbruck, Bayern, 82110, Deutschland",
+"lat": 48.13736,
+"lng": 11.36143
 },
 "geschlossene schulvorstellung, münchen": null,
 "geschwister-scholl-platz, münchen": {
@@ -2966,6 +2977,11 @@
 "lat": 48.13752,
 "lng": 11.58578
 },
+"museum für abgüsse, münchen": {
+"address": "Museum für Abgüsse klassischer Bildwerke, 10, Katharina-von-Bora-Straße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14469,
+"lng": 11.56673
+},
 "museum mensch und natur, münchen": {
 "address": "Museum Mensch und Natur, Maria-Ward-Straße, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80638, Deutschland",
 "lat": 48.16028,
@@ -4084,6 +4100,7 @@
 "lng": 11.61719
 },
 "showroom 33, münchen": null,
+"siegenburger str. 41, 81373 münchen-sendling-westpark, germany, münchen, by, münchen": null,
 "siegestor, münchen": {
 "address": "Siegestor, 2, Leopoldstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
 "lat": 48.15235,

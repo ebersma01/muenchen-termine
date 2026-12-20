@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T11:14:06+01:00",
- "total": 1965,
+ "generated": "2026-12-20T11:19:27+01:00",
+ "total": 1926,
  "sources": [
   {
    "id": "bachtrack",
@@ -187,6 +187,14 @@
    "error": "keine Termine erkannt"
   },
   {
+   "id": "hochx",
+   "name": "HochX Theater und Live Art",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='theater-hochx.de', port=443): Read timed out. (read timeout=40)"
+  },
+  {
    "id": "hss",
    "name": "Hanns-Seidel-Stiftung",
    "found": 10,
@@ -225,14 +233,6 @@
    "events": 0,
    "ok": false,
    "error": "keine Termine erkannt"
-  },
-  {
-   "id": "kunstverein",
-   "name": "Kunstverein München",
-   "found": 3,
-   "events": 0,
-   "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "landkreis-muenchen",
@@ -349,8 +349,8 @@
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 66,
-   "events": 63,
+   "found": 67,
+   "events": 64,
    "ok": true,
    "error": null
   },
@@ -381,7 +381,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 236,
+   "found": 231,
    "events": 150,
    "ok": true,
    "error": null
@@ -429,7 +429,7 @@
   {
    "id": "deutsches-theater",
    "name": "Deutsches Theater München",
-   "found": 112,
+   "found": 111,
    "events": 83,
    "ok": true,
    "error": null
@@ -446,7 +446,7 @@
    "id": "ev-akademie-tutzing",
    "name": "Evangelische Akademie Tutzing",
    "found": 15,
-   "events": 14,
+   "events": 13,
    "ok": true,
    "error": null
   },
@@ -485,8 +485,8 @@
   {
    "id": "haus-der-kunst",
    "name": "Haus der Kunst",
-   "found": 5,
-   "events": 5,
+   "found": 7,
+   "events": 7,
    "ok": true,
    "error": null
   },
@@ -499,18 +499,10 @@
    "error": null
   },
   {
-   "id": "hochx",
-   "name": "HochX Theater und Live Art",
-   "found": 23,
-   "events": 22,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "hofspielhaus",
    "name": "Hofspielhaus",
-   "found": 74,
-   "events": 74,
+   "found": 72,
+   "events": 72,
    "ok": true,
    "error": null
   },
@@ -525,8 +517,8 @@
   {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 111,
-   "events": 100,
+   "found": 110,
+   "events": 99,
    "ok": true,
    "error": null
   },
@@ -541,8 +533,8 @@
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 118,
-   "events": 109,
+   "found": 116,
+   "events": 107,
    "ok": true,
    "error": null
   },
@@ -551,6 +543,14 @@
    "name": "Konfuzius-Institut München",
    "found": 11,
    "events": 5,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "kunstverein",
+   "name": "Kunstverein München",
+   "found": 3,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -573,8 +573,8 @@
   {
    "id": "meetup",
    "name": "Meetup München",
-   "found": 10,
-   "events": 8,
+   "found": 11,
+   "events": 7,
    "ok": true,
    "error": null
   },
@@ -589,8 +589,8 @@
   {
    "id": "metropoltheater",
    "name": "Metropoltheater",
-   "found": 45,
-   "events": 45,
+   "found": 44,
+   "events": 44,
    "ok": true,
    "error": null
   },
@@ -622,7 +622,7 @@
    "id": "muenchen-de",
    "name": "muenchen.de Veranstaltungen",
    "found": 12,
-   "events": 3,
+   "events": 4,
    "ok": true,
    "error": null
   },
@@ -637,7 +637,7 @@
   {
    "id": "muffatwerk",
    "name": "Muffatwerk",
-   "found": 241,
+   "found": 238,
    "events": 150,
    "ok": true,
    "error": null
@@ -685,7 +685,7 @@
   {
    "id": "pathos",
    "name": "Pathos Theater",
-   "found": 45,
+   "found": 44,
    "events": 40,
    "ok": true,
    "error": null
@@ -717,7 +717,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 624,
+   "found": 618,
    "events": 29,
    "ok": true,
    "error": null
@@ -725,24 +725,24 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 518,
-   "events": 127,
+   "found": 516,
+   "events": 121,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 25,
-   "events": 24,
+   "found": 22,
+   "events": 21,
    "ok": true,
    "error": null
   },
   {
    "id": "schauburg",
    "name": "Schauburg – Theater für junges Publikum",
-   "found": 140,
-   "events": 130,
+   "found": 139,
+   "events": 129,
    "ok": true,
    "error": null
   },
@@ -750,7 +750,7 @@
    "id": "songkick",
    "name": "Songkick München",
    "found": 50,
-   "events": 48,
+   "events": 47,
    "ok": true,
    "error": null
   },
@@ -782,15 +782,15 @@
    "id": "tams",
    "name": "TamS Theater",
    "found": 22,
-   "events": 20,
+   "events": 18,
    "ok": true,
    "error": null
   },
   {
    "id": "theater-fraunhofer",
    "name": "Theater im Fraunhofer",
-   "found": 83,
-   "events": 70,
+   "found": 82,
+   "events": 69,
    "ok": true,
    "error": null
   },
@@ -829,8 +829,8 @@
   {
    "id": "vbw",
    "name": "vbw – Vereinigung der Bayerischen Wirtschaft",
-   "found": 25,
-   "events": 16,
+   "found": 24,
+   "events": 15,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 106,
-   "events": 102,
+   "found": 103,
+   "events": 100,
    "ok": true,
    "error": null
   },
