@@ -2629,6 +2629,7 @@
 "lat": 48.14687,
 "lng": 11.49727
 },
+"margit alt -raum für wandel - studio für yoga, meditation & mindful coaching, münchen": null,
 "mariahilfplatz 18, 81541 münchen": {
 "address": "Grundschule am Mariahilfplatz, 18, Mariahilfplatz, Nockherberg, Untere Au, Au, Au-Haidhausen, München, Bayern, 81541, Deutschland",
 "lat": 48.12471,
@@ -2689,6 +2690,7 @@
 "lat": 48.1398,
 "lng": 11.57808
 },
+"max-joseph-saal in residenz münchen": null,
 "max-joseph-str. 4, 80333 münchen": {
 "address": "Handwerkskammer für München und Oberbayern, 4, Max-Joseph-Straße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14337,
@@ -3021,6 +3023,7 @@
 "lat": 48.13711,
 "lng": 11.57538
 },
+"münchen giesing bf. (hst. linie o7)": null,
 "münchen hauptbahnhof": {
 "address": "München Hauptbahnhof, Paul-Heyse-Unterführung, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80335, Deutschland",
 "lat": 48.14073,
@@ -3285,6 +3288,11 @@
 "address": "Neues Maxim, 33, Landshuter Allee, St. Vinzenz-Viertel, Neuhausen-Nymphenburg, München, Bayern, 80637, Deutschland",
 "lat": 48.14974,
 "lng": 11.53638
+},
+"neues rathaus münchen": {
+"address": "Neues Rathaus, 8, Marienplatz, Kreuzviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.13779,
+"lng": 11.57536
 },
 "neues rottmann, münchen": {
 "address": "Neues Rottmann, 15, Rottmannstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
@@ -3599,6 +3607,16 @@
 "lat": 48.13836,
 "lng": 11.58003
 },
+"pilgersheimer str. 8, 81543, münchen, münchen": {
+"address": "8, Pilgersheimer Straße, Untergiesing-Harlaching, Giesing, München, Bayern, 81543, Deutschland",
+"lat": 48.11925,
+"lng": 11.57495
+},
+"pimpernel, münchen": {
+"address": "Pimpernel, 56, Müllerstraße, Angerviertel, Altstadt-Lehel, München, Bayern, 80469, Deutschland",
+"lat": 48.13234,
+"lng": 11.56726
+},
 "pinakothek der moderne, münchen": {
 "address": "Pinakothek der Moderne, 40, Barer Straße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14716,
@@ -3747,6 +3765,11 @@
 "address": "1, Residenzstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
 "lat": 48.14217,
 "lng": 11.57787
+},
+"residenzstrasse 1, 80333 münchen": {
+"address": "Hofapotheke in der Residenz, 1, Residenzstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
+"lat": 48.14152,
+"lng": 11.5778
 },
 "residenzstraße 1, 80333 münchen": {
 "address": "Hofapotheke in der Residenz, 1, Residenzstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80333, Deutschland",
