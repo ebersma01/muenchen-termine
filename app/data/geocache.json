@@ -54,6 +54,11 @@
 "lat": 48.1452,
 "lng": 11.56873
 },
+"80802 münchen": {
+"address": "80802, Schwabing-Freimann, München, Bayern, Deutschland",
+"lat": 48.15945,
+"lng": 11.59088
+},
 "81735 münchen": {
 "address": "81735, Ramersdorf-Perlach, München, Bayern, Deutschland",
 "lat": 48.10992,
@@ -285,6 +290,7 @@
 "ampere —fr 19.02., münchen": null,
 "ampere —fr 19.03., münchen": null,
 "ampere —fr 20.11. 19:30, münchen": null,
+"ampere —fr 23.04., münchen": null,
 "ampere —fr 26.02., münchen": null,
 "ampere —fr 29.01., münchen": null,
 "ampere —mi 02.12., münchen": null,
@@ -1467,6 +1473,11 @@
 "lng": 11.59343
 },
 "galli theater amalienpassage, münchen": null,
+"galopprennbahn münchen": {
+"address": "Galopprennbahn Műnchen, Irmgard-Gylstorff-Straße, 15.1, Trudering-Riem, München, Bayern, 81929, Deutschland",
+"lat": 48.14548,
+"lng": 11.67394
+},
 "ganghofer80, münchen": {
 "address": "Ganghofer80, 80, Ganghoferstraße, Untersendling, Sendling, München, Bayern, 81373, Deutschland",
 "lat": 48.12808,
@@ -2010,6 +2021,7 @@
 "lat": 48.13489,
 "lng": 11.58212
 },
+"isi munich ohmstraße 8, 80802 münchen": null,
 "ismaninger str. 116, münchen-bogenhausen, deutschland, 81675 münchen": null,
 "ismaninger straße 29, 81675 munich": {
 "address": "Freies Musikzentrum, 29, Ismaninger Straße, Haidhausen-Nord, Haidhausen, Au-Haidhausen, München, Bayern, 81675, Deutschland",
@@ -2856,6 +2868,7 @@
 "lat": 48.12982,
 "lng": 11.57043
 },
+"muffatcafé —do 28.01., münchen": null,
 "muffatcafé —fr 07.05., münchen": null,
 "muffatcafé —sa 28.11., münchen": null,
 "muffatcafé, münchen": {
