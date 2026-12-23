@@ -290,6 +290,7 @@
 "ampere —fr 19.02., münchen": null,
 "ampere —fr 19.03., münchen": null,
 "ampere —fr 20.11. 19:30, münchen": null,
+"ampere —fr 21.05., münchen": null,
 "ampere —fr 23.04., münchen": null,
 "ampere —fr 26.02., münchen": null,
 "ampere —fr 29.01., münchen": null,
@@ -354,6 +355,7 @@
 "lat": 48.13289,
 "lng": 11.58949
 },
+"amuseum of contemporary art, münchen": null,
 "an der führichstraße 53, 81671 münchen": {
 "address": "Grund- und Mittelschule an der Führichstraße 53, 53, Führichstraße, Ramersdorf, Ramersdorf-Perlach, München, Bayern, 81669, Deutschland",
 "lat": 48.11596,
@@ -1351,6 +1353,7 @@
 "lat": 48.06536,
 "lng": 11.51474
 },
+"fql akademie /, münchen": null,
 "francesca, münchen": {
 "address": "Francesca, 30, Franz-Joseph-Straße, Schwabing-West, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80801, Deutschland",
 "lat": 48.15798,
@@ -1459,6 +1462,11 @@
 "address": "Ottonenhaus, 24, Gabelsbergerstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14862,
 "lng": 11.56507
+},
+"gabelsbergerstraße 35, 80333 münchen": {
+"address": "Staatliches Museum Ägyptischer Kunst, 35, Gabelsbergerstraße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14699,
+"lng": 11.56828
 },
 "gabelsbergerstraße 6, 80333 münchen": {
 "address": "St. Markus, 6, Gabelsbergerstraße, Maxvorstadt, München, Bayern, 80333, Deutschland",
@@ -2334,6 +2342,7 @@
 "lat": 48.14515,
 "lng": 11.56507
 },
+"königsplatz in münchen": null,
 "königsplatz, 80333 münchen": {
 "address": "Königsplatz, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14567,
@@ -2602,6 +2611,7 @@
 },
 "luitpoldblock, münchen": null,
 "luma club, münchen": null,
+"luma, münchen": null,
 "lumo studios, münchen": null,
 "lustspielhaus, münchen": {
 "address": "Lustspielhaus, 8, Occamstraße, Alt-Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80802, Deutschland",
@@ -4556,6 +4566,11 @@
 "address": "z'sam, 63, Theresienstraße, Maßmannbergl, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.15116,
 "lng": 11.56374
+},
+"theresienstraße 54, münchen, münchen": {
+"address": "54, Theresienstraße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14853,
+"lng": 11.57374
 },
 "theresienwiese, 80336 münchen": {
 "address": "Theresienwiese, Sankt-Pauls-Platz, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80336, Deutschland",
