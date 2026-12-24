@@ -43,6 +43,7 @@
 "lat": 48.14293,
 "lng": 11.54077
 },
+"333 club, münchen": null,
 "794 studio, münchen": {
 "address": "Studiostraße, Tele Columbus, Unterföhring, Landkreis München, Bayern, 85774, Deutschland",
 "lat": 48.19144,
@@ -754,6 +755,11 @@
 "lat": 48.26255,
 "lng": 11.66804
 },
+"boogie bären, münchen": {
+"address": "Boogie-Bären München, 16, Gneisenaustraße, Alt-Moosach, Moosach, München, Bayern, 80992, Deutschland",
+"lat": 48.17851,
+"lng": 11.53182
+},
 "botanischer garten münchen-nymphenburg": {
 "address": "Botanischer Garten München-Nymphenburg, 65, Neuhausen-Nymphenburg, München, Bayern, 80638, Deutschland",
 "lat": 48.16327,
@@ -1278,6 +1284,11 @@
 "lat": 48.1475,
 "lng": 11.5644
 },
+"fallstraße 26, 81369 münchen": {
+"address": "TCM & Akupunktur Veronika Bartscherer, 26, Fallstraße, Mittersendling, Sendling, München, Bayern, 81369, Deutschland",
+"lat": 48.10862,
+"lng": 11.53855
+},
 "familienhäuschen gabriela, münchen": null,
 "familienkreis hl. familie, münchen": null,
 "favorit bar, münchen": {
@@ -1595,6 +1606,11 @@
 "address": "Glockenbachbuchhandlung, 11, Hans-Sachs-Straße, Am Alten Südlichen Friedhof, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
 "lat": 48.1295,
 "lng": 11.57001
+},
+"gloria palast, münchen": {
+"address": "Gloria Palast, 5, Karlsplatz (Stachus), Hackenviertel, Altstadt-Lehel, München, Bayern, 80335, Deutschland",
+"lat": 48.13966,
+"lng": 11.56649
 },
 "glow bar, münchen": null,
 "gls-gemeinschaftsbank bruderstr. 5a, 80538 münchen": null,
@@ -2496,6 +2512,11 @@
 "lat": 48.39747,
 "lng": 11.73774
 },
+"lindenschmitstraße 1, munich, munich": {
+"address": "1, Lindenschmitstraße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
+"lat": 48.11824,
+"lng": 11.54735
+},
 "lindwurmstraße 189, 80337 münchen": {
 "address": "189, Lindwurmstraße, Sendlinger Berg, Untersendling, Sendling, München, Bayern, 80337, Deutschland",
 "lat": 48.12264,
@@ -2899,6 +2920,7 @@
 "muffathalle —di 08.12., münchen": null,
 "muffathalle —di 19.01., münchen": null,
 "muffathalle —di 20.04., münchen": null,
+"muffathalle —di 22.06., münchen": null,
 "muffathalle —di 27.04., münchen": null,
 "muffathalle —do 04.03., münchen": null,
 "muffathalle —do 06.05., münchen": null,
@@ -3486,6 +3508,7 @@
 "lat": 48.11848,
 "lng": 11.57427
 },
+"onu space, münchen": null,
 "opernstudio, münchen": null,
 "optimal records, münchen": {
 "address": "Optimal Records, 6, Kolosseumstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
@@ -3949,6 +3972,7 @@
 "lng": 11.5748
 },
 "sammlung goetz /schaufenster, münchen": null,
+"sanasté, münchen": null,
 "sap garden, münchen": {
 "address": "SAP Garden, 4, Toni-Merkens-Weg, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
 "lat": 48.16987,
