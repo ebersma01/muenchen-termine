@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T12:41:13+01:00",
- "total": 1897,
+ "generated": "2026-12-25T12:41:56+01:00",
+ "total": 1974,
  "sources": [
   {
    "id": "bachtrack",
@@ -187,14 +187,6 @@
    "error": "keine Termine erkannt"
   },
   {
-   "id": "ifo",
-   "name": "ifo Institut",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "keine Termine erkannt"
-  },
-  {
    "id": "ihk",
    "name": "IHK für München und Oberbayern",
    "found": 0,
@@ -251,36 +243,12 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "mko",
-   "name": "Münchener Kammerorchester",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.m-k-o.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.m-k-o.eu', port=4"
-  },
-  {
    "id": "mpg",
    "name": "Max-Planck-Gesellschaft",
    "found": 15,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
-  },
-  {
-   "id": "pathos",
-   "name": "Pathos Theater",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='pathos-muenchen.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='pathos-muenchen"
-  },
-  {
-   "id": "presseclub",
-   "name": "PresseClub München",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.presseclub-muenchen.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pre"
   },
   {
    "id": "sdi-muenchen",
@@ -299,28 +267,12 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "staatsoper",
-   "name": "Bayerische Staatsoper",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "keine Termine erkannt"
-  },
-  {
    "id": "starnberg",
    "name": "Starnberg",
    "found": 5,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
-  },
-  {
-   "id": "sternwarte",
-   "name": "Volkssternwarte München",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='sternwarte-muenchen.de', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sternwarte-"
   },
   {
    "id": "wirtschaftsbeirat",
@@ -350,7 +302,7 @@
    "id": "amerikahaus",
    "name": "Amerikahaus",
    "found": 14,
-   "events": 11,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -509,8 +461,8 @@
   {
    "id": "gasteig",
    "name": "Gasteig HP8 / Isarphilharmonie",
-   "found": 8,
-   "events": 8,
+   "found": 9,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -543,6 +495,14 @@
    "name": "Hofspielhaus",
    "found": 70,
    "events": 70,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ifo",
+   "name": "ifo Institut",
+   "found": 10,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -590,7 +550,7 @@
    "id": "literaturhaus",
    "name": "Literaturhaus München",
    "found": 58,
-   "events": 57,
+   "events": 58,
    "ok": true,
    "error": null
   },
@@ -606,7 +566,7 @@
    "id": "meetup",
    "name": "Meetup München",
    "found": 11,
-   "events": 11,
+   "events": 8,
    "ok": true,
    "error": null
   },
@@ -623,6 +583,14 @@
    "name": "Metropoltheater",
    "found": 43,
    "events": 43,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "mko",
+   "name": "Münchener Kammerorchester",
+   "found": 14,
+   "events": 12,
    "ok": true,
    "error": null
   },
@@ -645,7 +613,7 @@
   {
    "id": "muenchen-de",
    "name": "muenchen.de Veranstaltungen",
-   "found": 9,
+   "found": 8,
    "events": 3,
    "ok": true,
    "error": null
@@ -670,7 +638,7 @@
    "id": "munich-startup",
    "name": "Munich Startup",
    "found": 81,
-   "events": 63,
+   "events": 64,
    "ok": true,
    "error": null
   },
@@ -707,6 +675,14 @@
    "error": null
   },
   {
+   "id": "pathos",
+   "name": "Pathos Theater",
+   "found": 41,
+   "events": 37,
+   "ok": true,
+   "error": null
+  },
+  {
    "id": "petra-kelly",
    "name": "Petra-Kelly-Stiftung",
    "found": 2,
@@ -718,7 +694,15 @@
    "id": "pinakotheken",
    "name": "Pinakotheken",
    "found": 5,
-   "events": 5,
+   "events": 4,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "presseclub",
+   "name": "PresseClub München",
+   "found": 44,
+   "events": 3,
    "ok": true,
    "error": null
   },
@@ -733,8 +717,8 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 509,
-   "events": 125,
+   "found": 513,
+   "events": 132,
    "ok": true,
    "error": null
   },
@@ -763,10 +747,26 @@
    "error": null
   },
   {
+   "id": "staatsoper",
+   "name": "Bayerische Staatsoper",
+   "found": 16,
+   "events": 13,
+   "ok": true,
+   "error": null
+  },
+  {
    "id": "stadt-muenchen",
    "name": "Stadt München, Bürgerversammlungen",
    "found": 30,
    "events": 12,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "sternwarte",
+   "name": "Volkssternwarte München",
+   "found": 12,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -781,7 +781,7 @@
   {
    "id": "tams",
    "name": "TamS Theater",
-   "found": 24,
+   "found": 18,
    "events": 18,
    "ok": true,
    "error": null

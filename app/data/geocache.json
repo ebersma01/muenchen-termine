@@ -523,6 +523,11 @@
 "lat": 48.1475,
 "lng": 11.56224
 },
+"augustenstraße 97, 80798 münchen": {
+"address": "97, Augustenstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80798, Deutschland",
+"lat": 48.15258,
+"lng": 11.5649
+},
 "augustenstraße 97,, 80798 münchen": {
 "address": "97, Augustenstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80798, Deutschland",
 "lat": 48.15258,
@@ -3700,6 +3705,7 @@
 "lat": 48.13648,
 "lng": 11.59071
 },
+"praxis \"spiritual touch\", münchen": null,
 "praxis lustgewinn stachus, münchen": null,
 "praxisräume hebammengemeinschaft, münchen": null,
 "presseclub münchen": null,
