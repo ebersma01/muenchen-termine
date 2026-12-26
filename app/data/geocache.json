@@ -1380,6 +1380,11 @@
 "lat": 48.15789,
 "lng": 11.58075
 },
+"frau im mond, münchen": {
+"address": "Frau im Mond, 1, Museumsinsel, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80538, Deutschland",
+"lat": 48.12918,
+"lng": 11.58195
+},
 "fraunhofer aisec, münchen": {
 "address": "Fraunhofer AISEC, 11, Lichtenbergstraße, Hochschul- und Forschungszentrum, Garching bei München, Landkreis München, Bayern, 85748, Deutschland",
 "lat": 48.26697,
@@ -1624,6 +1629,7 @@
 "lat": 48.13646,
 "lng": 11.55842
 },
+"goethestraße 51, 80336 münchen-ludwigsvorstadt-isarvorstadt, germany, münchen, by, münchen": null,
 "goldberg studios, münchen": null,
 "graf rumford bar & galerie, münchen": null,
 "graf rumford, münchen": {
@@ -1929,6 +1935,7 @@
 "lat": 48.13645,
 "lng": 11.62572
 },
+"hold space, münchen": null,
 "holiday inn express münchen city west": null,
 "holiday inn, münchen": {
 "address": "Holiday Inn Munich - City Centre, 3, Hochstraße, Motorama Ladenstadt, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81669, Deutschland",
@@ -2023,6 +2030,11 @@
 "address": "Instituto Cervantes München, 7, Alfons-Goppel-Straße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80539, Deutschland",
 "lat": 48.14071,
 "lng": 11.58068
+},
+"interim laim": {
+"address": "Bürgertreff Laim e. V. – Interim, 2, Am Laimer Anger, Laim, München, Bayern, 80687, Deutschland",
+"lat": 48.13946,
+"lng": 11.49917
 },
 "intermezzo, münchen": {
 "address": "Intermezzo, 100, Graubündener Straße, Fürstenried West, Maxhof, Fürstenried, Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln, München, Bayern, 81475, Deutschland",
@@ -4861,6 +4873,7 @@
 "winterzauber am viktualienmarkt, münchen": null,
 "wird noch bekannt gegeben, münchen": null,
 "wirtsbudenstraße 1, 80336 münchen, germany, münchen, by, münchen": null,
+"wirtshaus leiberheim, münchen": null,
 "wirtshaus zum isartal, münchen": {
 "address": "Wirtshaus zum Isartal, 2, Brudermühlstraße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
 "lat": 48.11257,
