@@ -71,11 +71,13 @@
 "lat": 48.12169,
 "lng": 11.54577
 },
+"absolutely upside east, münchen": null,
 "acatech forum am karolinenplatz 4!, münchen": null,
 "acatech geschäftsstelle, münchen": null,
 "adams-lehmann-straße 44, 80797 münchen-schwabing-west, germany, münchen, by, münchen": null,
 "aditas ateiler, münchen": null,
 "aditas atelier, münchen": null,
+"aev münchen": null,
 "agentur prins juric münchen": null,
 "agnes-pockels-bogen 1, 80992 münchen": {
 "address": "1, Agnes-Pockels-Bogen, Moosach, München, Bayern, 80992, Deutschland",
@@ -1948,6 +1950,11 @@
 "lng": 11.56431
 },
 "holzstraße 10, rgb. , 80469  münchen": null,
+"homegirl store, münchen": {
+"address": "Homegirl Store, 30, Reichenbachstraße, Gärtnerplatz, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.12959,
+"lng": 11.57561
+},
 "hotel weisses lamm kirchstraße 24, 97209 veitshöchheim, münchen": null,
 "hugendubel münchen stachus": {
 "address": "Hugendubel, 11, Karlsplatz, Karlsplatz (Stachus), Hackenviertel, Altstadt-Lehel, München, Bayern, 80335, Deutschland",
@@ -1976,6 +1983,7 @@
 "lng": 11.52804
 },
 "ihk für münchen und oberbayern": null,
+"ikarus festival, münchen": null,
 "im dazwischen, münchen": null,
 "im haus, münchen": {
 "address": "Caritas Don Bosco Schulen im Salesianum Haus 10, 19, Auerfeldstraße, Haidhausen-Süd, Au, Au-Haidhausen, München, Bayern, 81541, Deutschland",
@@ -1992,6 +2000,11 @@
 "address": "Impact Hub, 8, Gotzinger Straße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
 "lat": 48.12118,
 "lng": 11.55016
+},
+"implerstraße 2, munich, munich": {
+"address": "Moschee Kosova e.V., 2, Implerstraße, Sendlinger Feld, Sendling, München, Bayern, 81371, Deutschland",
+"lat": 48.12364,
+"lng": 11.54845
 },
 "import export münchen": {
 "address": "Import Export, 2h, Schwere-Reiter-Straße, Kasernenviertel, Ebenau, Neuhausen-Nymphenburg, München, Bayern, 80637, Deutschland",
@@ -2734,6 +2747,11 @@
 "address": "Mathäser Filmpalast, 3-5, Bayerstraße, Klinikviertel, Ludwigsvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80335, Deutschland",
 "lat": 48.13889,
 "lng": 11.56375
+},
+"max & moritz - social club, münchen": {
+"address": "Max & Moritz - Social Club, 150, Leopoldstraße, Berliner Viertel, Parkstadt Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80804, Deutschland",
+"lat": 48.16977,
+"lng": 11.58703
 },
 "max & moritz social club, münchen": {
 "address": "Max & Moritz - Social Club, 150, Leopoldstraße, Berliner Viertel, Parkstadt Schwabing, Schwabing, Schwabing-Freimann, München, Bayern, 80804, Deutschland",
@@ -3758,11 +3776,17 @@
 "lat": 48.14444,
 "lng": 11.58528
 },
+"prinzregentenstraße 120, 81677 münchen": {
+"address": "120, Prinzregentenstraße, Steinhausen, Haidhausen, Au-Haidhausen, München, Bayern, 81677, Deutschland",
+"lat": 48.13787,
+"lng": 11.61504
+},
 "prinzregentenstraße 28, 80538 münchen": {
 "address": "Bayerisches Staatsministerium für Wirtschaft, Landesentwicklung und Energie, 28, Prinzregentenstraße, Lehel, Altstadt-Lehel, München, Bayern, 80538, Deutschland",
 "lat": 48.14239,
 "lng": 11.58998
 },
+"prinzregentenstraße 3, 80538 münchen-altstadt-lehel, germany, münchen, by, münchen": null,
 "prinzregententheater prinzregentenplatz 12, 81675 münchen": {
 "address": "Prinzregententheater, 12, Prinzregentenplatz, Altbogenhausen, Bogenhausen, München, Bayern, 81675, Deutschland",
 "lat": 48.13897,

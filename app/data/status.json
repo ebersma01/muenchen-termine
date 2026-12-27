@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T12:06:00+01:00",
- "total": 1950,
+ "generated": "2026-12-27T12:22:49+01:00",
+ "total": 1926,
  "sources": [
   {
    "id": "bachtrack",
@@ -85,10 +85,10 @@
   {
    "id": "dlr",
    "name": "DLR Oberpfaffenhofen",
-   "found": 21,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.dlr.de', port=443): Max retries exceeded with url: /de/aktuelles/veranstaltungen (Caused by ConnectTimeoutError(<HTTPSConnection(h"
   },
   {
    "id": "dsw",
@@ -152,7 +152,7 @@
    "found": 0,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
   },
   {
    "id": "helmholtz",
@@ -187,20 +187,12 @@
    "error": "keine Termine erkannt"
   },
   {
-   "id": "ifo",
-   "name": "ifo Institut",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "keine Termine erkannt"
-  },
-  {
    "id": "ihk",
    "name": "IHK für München und Oberbayern",
    "found": 0,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
   },
   {
    "id": "in-muenchen",
@@ -283,6 +275,14 @@
    "error": "keine Termine erkannt"
   },
   {
+   "id": "stadt-muenchen",
+   "name": "Stadt München, Bürgerversammlungen",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='stadt.muenchen.de', port=443): Max retries exceeded with url: /news/buergerversammlungstermine.html (Caused by NewConnectionError(\"HTT"
+  },
+  {
    "id": "starnberg",
    "name": "Starnberg",
    "found": 5,
@@ -334,14 +334,14 @@
    "id": "apb-tutzing",
    "name": "Akademie für Politische Bildung Tutzing",
    "found": 72,
-   "events": 70,
+   "events": 71,
    "ok": true,
    "error": null
   },
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 62,
+   "found": 61,
    "events": 59,
    "ok": true,
    "error": null
@@ -430,15 +430,15 @@
    "id": "deutsches-theater",
    "name": "Deutsches Theater München",
    "found": 114,
-   "events": 87,
+   "events": 88,
    "ok": true,
    "error": null
   },
   {
    "id": "dev-events",
    "name": "dev.events München",
-   "found": 22,
-   "events": 15,
+   "found": 23,
+   "events": 16,
    "ok": true,
    "error": null
   },
@@ -517,16 +517,24 @@
   {
    "id": "hofspielhaus",
    "name": "Hofspielhaus",
-   "found": 69,
-   "events": 69,
+   "found": 68,
+   "events": 68,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ifo",
+   "name": "ifo Institut",
+   "found": 10,
+   "events": 1,
    "ok": true,
    "error": null
   },
   {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 116,
-   "events": 101,
+   "found": 115,
+   "events": 100,
    "ok": true,
    "error": null
   },
@@ -541,8 +549,8 @@
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 111,
-   "events": 102,
+   "found": 109,
+   "events": 101,
    "ok": true,
    "error": null
   },
@@ -581,8 +589,8 @@
   {
    "id": "meetup",
    "name": "Meetup München",
-   "found": 11,
-   "events": 10,
+   "found": 12,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -710,7 +718,7 @@
    "id": "pinakotheken",
    "name": "Pinakotheken",
    "found": 5,
-   "events": 4,
+   "events": 3,
    "ok": true,
    "error": null
   },
@@ -725,7 +733,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 603,
+   "found": 597,
    "events": 32,
    "ok": true,
    "error": null
@@ -733,24 +741,24 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 509,
-   "events": 134,
+   "found": 507,
+   "events": 127,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 11,
-   "events": 11,
+   "found": 9,
+   "events": 9,
    "ok": true,
    "error": null
   },
   {
    "id": "schauburg",
    "name": "Schauburg – Theater für junges Publikum",
-   "found": 133,
-   "events": 122,
+   "found": 131,
+   "events": 121,
    "ok": true,
    "error": null
   },
@@ -759,14 +767,6 @@
    "name": "Songkick München",
    "found": 50,
    "events": 46,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "stadt-muenchen",
-   "name": "Stadt München, Bürgerversammlungen",
-   "found": 30,
-   "events": 12,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 104,
-   "events": 101,
+   "found": 102,
+   "events": 99,
    "ok": true,
    "error": null
   },
