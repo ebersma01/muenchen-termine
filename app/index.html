@@ -6,7 +6,7 @@
 <title>München Termine</title>
 <meta name="description" content="Veranstaltungskalender für München und das MVV-Gebiet">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#16324f">
+<meta name="theme-color" content="#f5f7f9">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="München Termine">
@@ -19,34 +19,41 @@
 <body>
 <header class="top">
   <div class="title-row">
-    <h1>München Termine</h1>
-    <div class="top-actions">
-      <button id="refreshBtn" class="icon-btn" title="Neu laden" aria-label="Termine neu laden">↻</button>
-      <button id="settingsBtn" class="icon-btn" title="Kategorien und Quellen" aria-label="Kategorien und Quellen verwalten">⚙︎</button>
+    <div>
+      <p id="eyebrow" class="eyebrow">Diese Woche</p>
+      <h1>Was ist los in München?</h1>
     </div>
+    <button id="refreshBtn" class="icon-btn" title="Neu laden" aria-label="Termine neu laden"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>
   </div>
-  <input id="search" type="search" placeholder="Suchen: Titel, Ort, Beschreibung …" aria-label="Suchen">
-  <nav class="tabs" role="tablist">
-    <button data-range="week" class="tab active" role="tab">Diese Woche</button>
-    <button data-range="upcoming" class="tab" role="tab">Demnächst</button>
-    <button data-range="all" class="tab" role="tab">Alle</button>
-    <button data-range="fav" class="tab" role="tab">★ Favoriten</button>
+  <label class="search"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="search" type="search" placeholder="Suchen: Titel, Ort, Beschreibung …" aria-label="Suchen"></label>
+  <nav class="ranges" aria-label="Zeitraum">
+    <button data-range="week" class="range active">Diese Woche</button>
+    <button data-range="upcoming" class="range">Demnächst</button>
+    <button data-range="all" class="range">Alle</button>
   </nav>
-  <div id="chips" class="chips" aria-label="Kategorien"></div>
-  <div class="view-row">
-    <span id="count" class="muted"></span>
-    <div class="seg">
-      <button data-view="list" class="seg-btn active">Liste</button>
-      <button data-view="map" class="seg-btn">Karte</button>
-    </div>
-  </div>
+  <div id="days" class="days" aria-label="Tag wählen"></div>
 </header>
 
 <main>
+  <section id="catSection" class="cat-section">
+    <h2 class="sec-title">Kategorie wählen</h2>
+    <div id="chips" class="tiles" aria-label="Kategorien"></div>
+  </section>
+  <div class="list-head">
+    <h2 id="listTitle" class="list-title"></h2>
+    <span id="count" class="muted small"></span>
+  </div>
   <section id="listView"></section>
   <section id="mapView" hidden><div id="map"></div></section>
   <p id="stamp" class="muted stamp"></p>
 </main>
+
+<nav class="tabbar" aria-label="Ansicht">
+  <button data-tab="list" class="tabbtn active"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Termine</button>
+  <button data-tab="map" class="tabbtn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Karte</button>
+  <button data-tab="fav" class="tabbtn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg>Favoriten</button>
+  <button id="settingsBtn" class="tabbtn"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.6-2-3.4-2.4 1a7 7 0 0 0-2-1.2L14 3h-4l-.5 2.6a7 7 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6a7 7 0 0 0 0 2.4l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 2 1.2L10 21h4l.5-2.6a7 7 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6c.1-.4.1-.8.1-1.2z"/></svg>Einstellungen</button>
+</nav>
 
 <dialog id="settings">
   <form method="dialog" class="dlg-head">
