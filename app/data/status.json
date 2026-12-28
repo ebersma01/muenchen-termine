@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T12:22:49+01:00",
- "total": 1926,
+ "generated": "2026-12-28T14:21:45+01:00",
+ "total": 1912,
  "sources": [
   {
    "id": "bachtrack",
@@ -61,7 +61,7 @@
   {
    "id": "dachau",
    "name": "Dachau",
-   "found": 1,
+   "found": 2,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -85,10 +85,10 @@
   {
    "id": "dlr",
    "name": "DLR Oberpfaffenhofen",
-   "found": 0,
+   "found": 21,
    "events": 0,
    "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.dlr.de', port=443): Max retries exceeded with url: /de/aktuelles/veranstaltungen (Caused by ConnectTimeoutError(<HTTPSConnection(h"
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "dsw",
@@ -171,6 +171,14 @@
    "error": "keine Termine erkannt"
   },
   {
+   "id": "hochx",
+   "name": "HochX Theater und Live Art",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='theater-hochx.de', port=443): Read timed out. (read timeout=40)"
+  },
+  {
    "id": "hss",
    "name": "Hanns-Seidel-Stiftung",
    "found": 10,
@@ -187,12 +195,20 @@
    "error": "keine Termine erkannt"
   },
   {
+   "id": "ifo",
+   "name": "ifo Institut",
+   "found": 0,
+   "events": 0,
+   "ok": false,
+   "error": "keine Termine erkannt"
+  },
+  {
    "id": "ihk",
    "name": "IHK für München und Oberbayern",
    "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
+   "error": "keine Termine erkannt"
   },
   {
    "id": "in-muenchen",
@@ -275,28 +291,12 @@
    "error": "keine Termine erkannt"
   },
   {
-   "id": "stadt-muenchen",
-   "name": "Stadt München, Bürgerversammlungen",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='stadt.muenchen.de', port=443): Max retries exceeded with url: /news/buergerversammlungstermine.html (Caused by NewConnectionError(\"HTT"
-  },
-  {
    "id": "starnberg",
    "name": "Starnberg",
    "found": 5,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
-  },
-  {
-   "id": "unibw",
-   "name": "Universität der Bundeswehr München",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.unibw.de', port=443): Max retries exceeded with url: /home/events-search (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
   },
   {
    "id": "wirtschaftsbeirat",
@@ -341,8 +341,8 @@
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 61,
-   "events": 59,
+   "found": 59,
+   "events": 56,
    "ok": true,
    "error": null
   },
@@ -373,7 +373,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 220,
+   "found": 214,
    "events": 150,
    "ok": true,
    "error": null
@@ -429,8 +429,8 @@
   {
    "id": "deutsches-theater",
    "name": "Deutsches Theater München",
-   "found": 114,
-   "events": 88,
+   "found": 113,
+   "events": 87,
    "ok": true,
    "error": null
   },
@@ -485,8 +485,8 @@
   {
    "id": "gasteig",
    "name": "Gasteig HP8 / Isarphilharmonie",
-   "found": 7,
-   "events": 7,
+   "found": 8,
+   "events": 8,
    "ok": true,
    "error": null
   },
@@ -507,33 +507,17 @@
    "error": null
   },
   {
-   "id": "hochx",
-   "name": "HochX Theater und Live Art",
-   "found": 20,
-   "events": 19,
-   "ok": true,
-   "error": null
-  },
-  {
    "id": "hofspielhaus",
    "name": "Hofspielhaus",
-   "found": 68,
-   "events": 68,
-   "ok": true,
-   "error": null
-  },
-  {
-   "id": "ifo",
-   "name": "ifo Institut",
-   "found": 10,
-   "events": 1,
+   "found": 66,
+   "events": 66,
    "ok": true,
    "error": null
   },
   {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 115,
+   "found": 114,
    "events": 100,
    "ok": true,
    "error": null
@@ -549,8 +533,8 @@
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 109,
-   "events": 101,
+   "found": 107,
+   "events": 100,
    "ok": true,
    "error": null
   },
@@ -590,7 +574,7 @@
    "id": "meetup",
    "name": "Meetup München",
    "found": 12,
-   "events": 9,
+   "events": 10,
    "ok": true,
    "error": null
   },
@@ -605,8 +589,8 @@
   {
    "id": "metropoltheater",
    "name": "Metropoltheater",
-   "found": 43,
-   "events": 43,
+   "found": 42,
+   "events": 42,
    "ok": true,
    "error": null
   },
@@ -637,8 +621,8 @@
   {
    "id": "muenchen-de",
    "name": "muenchen.de Veranstaltungen",
-   "found": 8,
-   "events": 3,
+   "found": 4,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -733,7 +717,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 597,
+   "found": 588,
    "events": 32,
    "ok": true,
    "error": null
@@ -741,16 +725,16 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 507,
-   "events": 127,
+   "found": 505,
+   "events": 128,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 9,
-   "events": 9,
+   "found": 7,
+   "events": 7,
    "ok": true,
    "error": null
   },
@@ -767,6 +751,14 @@
    "name": "Songkick München",
    "found": 50,
    "events": 46,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "stadt-muenchen",
+   "name": "Stadt München, Bürgerversammlungen",
+   "found": 30,
+   "events": 12,
    "ok": true,
    "error": null
   },
@@ -807,6 +799,14 @@
    "name": "TU München",
    "found": 15,
    "events": 11,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "unibw",
+   "name": "Universität der Bundeswehr München",
+   "found": 4,
+   "events": 3,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 102,
-   "events": 99,
+   "found": 99,
+   "events": 97,
    "ok": true,
    "error": null
   },

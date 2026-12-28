@@ -1,6 +1,11 @@
 {
 "\"fesch\" wirtshaus & stehausschank, münchen": null,
 "(institut für pathologie, klinikum schwabing isoldenstraße haus 32": null,
+", munich, by, munich": {
+"address": "Technische Universität München, 21, Arcisstraße, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
+"lat": 48.14907,
+"lng": 11.56745
+},
 ".11.26, münchen": {
 "address": "München, Bayern, Deutschland",
 "lat": 48.13711,
@@ -948,6 +953,7 @@
 "lat": 48.14594,
 "lng": 11.50538
 },
+"chroma deli & gift shop, münchen": null,
 "cinema filmtheater, münchen": {
 "address": "CINEMA Filmtheater, 31, Nymphenburger Straße, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80335, Deutschland",
 "lat": 48.14827,
@@ -1428,6 +1434,11 @@
 "address": "Freiham, Aubing-Lochhausen-Langwied, München, Bayern, 81248, Deutschland",
 "lat": 48.14208,
 "lng": 11.40659
+},
+"freiheitshalle münchen": {
+"address": "Freiheitshalle, 1, Rainer-Werner-Fassbinder-Platz, Postversuchssiedlung, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
+"lat": 48.14384,
+"lng": 11.53666
 },
 "freiheitshalle, münchen": {
 "address": "Freiheitshalle, 1, Rainer-Werner-Fassbinder-Platz, Postversuchssiedlung, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",
@@ -2692,6 +2703,7 @@
 },
 "m1 munich medical alliance": null,
 "magic bavaria - münchens verblüffendes erlebnismuseum, münchen": null,
+"magic kopfbau, münchen": null,
 "mahatma-gandhi-platz, münchen": {
 "address": "Mahatma-Gandhi-Platz, Freiham-Nord, Freiham, Aubing-Lochhausen-Langwied, München, Bayern, 81248, Deutschland",
 "lat": 48.14119,
