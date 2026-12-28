@@ -17,8 +17,9 @@ const state = {
   disabledSources: LS.get("disabledSources", []),
   cat: LS.get("cat", null),
   favs: LS.get("favs", []),
-  range: LS.get("range", "week"),
-  view: "list",
+  range: ["week", "upcoming", "all"].includes(LS.get("range", "week")) ? LS.get("range", "week") : "week",
+  day: null, // "JJJJ-MM-TT" eines Tages der Woche, oder null = ganze Woche
+  view: "list", // list | map | fav
   q: "",
   status: {},
   limit: 150,
@@ -35,6 +36,31 @@ const el = (tag, attrs = {}, ...kids) => {
   for (const c of kids.flat()) if (c != null && c !== false) n.append(c);
   return n;
 };
+
+// Sanfte Farben je Kategorie: Hintergrund (bg), Schrift (ink) und Mittelton (mid).
+const PALETTE = {
+  "wirtschaft": { bg: "#DCEEDD", ink: "#2C6A3E", mid: "#6FAF7F" },
+  "politik": { bg: "#DDE4F1", ink: "#384C78", mid: "#7E93C2" },
+  "wissenschaft": { bg: "#D2ECEC", ink: "#1D666D", mid: "#5FB3B5" },
+  "kultur": { bg: "#E9E0F6", ink: "#61429B", mid: "#A98BD6" },
+  "china": { bg: "#FBDCD4", ink: "#A93A2B", mid: "#E58A76" },
+  "theater": { bg: "#F7DDEA", ink: "#932D64", mid: "#D98AB4" },
+  "musik-modern": { bg: "#FDE5CC", ink: "#9A5417", mid: "#EBA968" },
+  "musik-klassisch": { bg: "#F2EBCD", ink: "#6F5D12", mid: "#C9B15B" },
+  "gruppen": { bg: "#E7E5DE", ink: "#55524A", mid: "#A8A496" },
+};
+function mixHex(hex, other, t) {
+  const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const a = p(hex), b = p(other);
+  return "#" + a.map((v, i) => Math.round(v + (b[i] - v) * t).toString(16).padStart(2, "0")).join("");
+}
+function colors(c) {
+  if (!c) return { bg: "#E7E5DE", ink: "#55524A", mid: "#A8A496" };
+  if (PALETTE[c.id]) return PALETTE[c.id];
+  const base = /^#[0-9a-f]{6}$/i.test(c.color || "") ? c.color : "#5b6b7f";
+  return { bg: mixHex(base, "#ffffff", 0.8), ink: mixHex(base, "#000000", 0.25), mid: mixHex(base, "#ffffff", 0.3) };
+}
+const catStyle = (c) => { const k = colors(c); return `--c:${k.mid};--cmid:${k.mid};--cbg:${k.bg};--cink:${k.ink}`; };
 
 const allCats = () => [...state.baseCats, ...state.customCats];
 const catById = (id) => allCats().find((c) => c.id === id);
@@ -81,19 +107,31 @@ function catOf(e) {
 // ---------- Filtern ----------
 function startOfToday() { const d = new Date(); d.setHours(0, 0, 0, 0); return d; }
 
-function filtered() {
+const isoDay = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+function weekDays() {
+  const t0 = startOfToday();
+  return Array.from({ length: 7 }, (_, i) => new Date(t0.getFullYear(), t0.getMonth(), t0.getDate() + i));
+}
+const onDay = (e, d) => e._start < new Date(d.getTime() + DAY) && e._end >= d;
+
+// opts.ignoreCat: ohne Kategorie-Filter (für die Zahlen auf den Kacheln)
+// opts.day: Tag statt state.day (für die Zahlen unter den Tages-Knöpfen)
+function filtered(opts = {}) {
   const t0 = startOfToday();
   const t7 = new Date(t0.getTime() + 7 * DAY);
   const q = state.q.trim().toLowerCase();
+  const dayIso = opts.day !== undefined ? opts.day : state.day;
+  const day = state.view !== "fav" && state.range === "week" && dayIso ? parseDate(dayIso) : null;
   return state.events.filter((e) => {
     if (e._end < t0) return false;
     if (state.disabledSources.includes(e.source)) return false;
-    if (state.cat && catOf(e) !== state.cat) return false;
+    if (!opts.ignoreCat && state.cat && catOf(e) !== state.cat) return false;
     if (q && !q.split(/\s+/).every((w) => e._hay.includes(w))) return false;
+    if (state.view === "fav") return state.favs.includes(e.id);
+    if (day) return onDay(e, day);
     switch (state.range) {
       case "week": return e._start < t7;
       case "upcoming": return e._start >= t7;
-      case "fav": return state.favs.includes(e.id);
       default: return true;
     }
   }).sort((a, b) => a._start - b._start);
@@ -115,16 +153,56 @@ function when(e) {
   return s + " Uhr";
 }
 
+const SHORT = { "wirtschaft": "Wirtschaft & Finanzen", "wissenschaft": "Wissenschaft & Technik", "musik-klassisch": "Klassik", "gruppen": "Vereine & Clubs" };
+const shortName = (c) => SHORT[c.id] || c.name;
+
 function renderChips() {
   const box = $("#chips");
   if (state.cat && !catById(state.cat)) state.cat = null;
   const pick = (id) => { state.cat = id; LS.set("cat", id); resetAndRender(); };
+  const base = filtered({ ignoreCat: true });
+  const counts = {};
+  for (const e of base) { const id = catOf(e); counts[id] = (counts[id] || 0) + 1; }
   box.replaceChildren(
-    el("button", { class: "chip", "aria-pressed": String(!state.cat), onclick: () => pick(null) }, "Alle"),
-    ...allCats().map((c) => el("button", {
-      class: "chip", style: `--c:${c.color}`, "aria-pressed": String(state.cat === c.id),
-      onclick: () => pick(state.cat === c.id ? null : c.id),
-    }, el("span", { class: "dot" }), c.name)));
+    el("button", { class: "tile all", "aria-pressed": String(!state.cat), onclick: () => pick(null) },
+      el("span", { class: "tn" }, "Alle"), el("span", { class: "tc" }, String(base.length))),
+    ...allCats().map((c) => {
+      const n = counts[c.id] || 0;
+      return el("button", {
+        class: `tile${n ? "" : " zero"}`, style: catStyle(c), "aria-pressed": String(state.cat === c.id),
+        "aria-label": `${c.name}: ${n} Termine`,
+        onclick: () => pick(state.cat === c.id ? null : c.id),
+      }, el("span", { class: "tn" }, shortName(c)), el("span", { class: "tc" }, String(n)));
+    }));
+}
+
+const fmtWd = new Intl.DateTimeFormat("de-DE", { weekday: "short" });
+function renderDays() {
+  const box = $("#days");
+  box.hidden = state.view === "fav" || state.range !== "week";
+  if (box.hidden) return;
+  const today = isoDay(startOfToday());
+  if (state.day && !weekDays().some((d) => isoDay(d) === state.day)) state.day = today;
+  box.replaceChildren(...weekDays().map((d) => {
+    const iso = isoDay(d);
+    const n = filtered({ day: iso }).length;
+    const on = state.day === iso;
+    return el("button", {
+      class: `day-btn${on ? " on" : ""}${n ? "" : " empty"}`, "aria-pressed": String(on),
+      "aria-label": `${fmtDay.format(d)}: ${n} Termine`,
+      onclick: () => { state.day = on ? null : iso; resetAndRender(); },
+    }, el("span", { class: "wd" }, iso === today ? "Heute" : fmtWd.format(d).replace(".", "")),
+      el("span", { class: "num" }, String(d.getDate())),
+      el("span", { class: "n" }, n ? String(n) : ""));
+  }));
+}
+
+function listTitle() {
+  if (state.view === "fav") return "Meine Favoriten";
+  if (state.range === "upcoming") return "Demnächst";
+  if (state.range === "all") return "Alle Termine";
+  if (state.day) return fmtDay.format(parseDate(state.day));
+  return "Ganze Woche";
 }
 
 function card(e) {
@@ -138,16 +216,16 @@ function card(e) {
   }
   const info = [e.cost && e.cost !== "unklar" ? `Kosten: ${e.cost}` : "Kosten: unklar",
     e.access && e.access !== "unklar" ? `Zugang: ${e.access}` : null, e.online ? "auch online" : null].filter(Boolean).join(" · ");
-  return el("article", { class: "card", style: `--c:${cs[0]?.color || "var(--line)"}` },
+  return el("article", { class: "card", style: cs[0] ? catStyle(cs[0]) : "" },
+    cs[0] ? el("div", { class: "cat" }, cs[0].name) : null,
     el("h3", {}, e.title),
     el("div", { class: "meta" },
-      el("div", {}, "🗓 ", when(e)),
-      el("div", {}, "📍 ", place || "Ort unklar", e.region && e.region !== "München" ? ` (${e.region})` : ""),
+      el("div", {}, when(e)),
+      el("div", {}, place || "Ort unklar", e.region && e.region !== "München" ? ` (${e.region})` : ""),
       el("div", {}, info)),
-    desc ? el("p", { class: "desc" }, desc) : null,
-    el("div", { class: "tags" }, cs.map((c) => el("span", { class: "tag", style: `--c:${c.color}` }, c.name))),
+    desc ? el("p", { class: "desc", onclick: (ev) => ev.currentTarget.classList.toggle("open") }, desc) : null,
     el("div", { class: "actions" },
-      el("button", { class: `fav${fav ? " on" : ""}`, onclick: () => toggleFav(e.id), "aria-label": "Favorit" }, fav ? "★ Gemerkt" : "☆ Merken"),
+      el("button", { class: `fav${fav ? " on" : ""}`, onclick: () => toggleFav(e.id), "aria-pressed": String(fav) }, fav ? "★ Gemerkt" : "☆ Merken"),
       el("button", { onclick: () => downloadIcs(e) }, "＋ Kalender"),
       e.venue?.lat ? el("button", { onclick: () => showOnMap(e) }, "Karte") : null,
       e.url ? el("a", { href: e.url, target: "_blank", rel: "noopener" }, "Website ↗") : null));
@@ -155,13 +233,18 @@ function card(e) {
 
 function resetAndRender() { state.limit = 150; render(); }
 function render() {
+  renderDays();
   renderChips();
   const list = filtered();
   $("#count").textContent = `${list.length} Termin${list.length === 1 ? "" : "e"}`;
-  document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.range === state.range));
+  $("#listTitle").textContent = listTitle();
+  $("#eyebrow").textContent = state.view === "fav" ? "Gemerkt" : { week: "Diese Woche", upcoming: "Demnächst", all: "Alle Termine" }[state.range];
+  document.querySelectorAll(".range").forEach((b) => b.classList.toggle("active", b.dataset.range === state.range));
+  document.querySelector(".ranges").hidden = state.view === "fav";
+  document.querySelectorAll(".tabbtn[data-tab]").forEach((b) => b.classList.toggle("active", b.dataset.tab === state.view));
   const box = $("#listView");
   if (!list.length) {
-    box.replaceChildren(el("p", { class: "empty" }, state.range === "fav" ? "Noch keine Favoriten. Tippe bei einem Termin auf „Merken“." : "Keine Termine für diese Auswahl."));
+    box.replaceChildren(el("p", { class: "empty" }, state.view === "fav" ? "Noch keine Favoriten. Tippe bei einem Termin auf „Merken“." : "Keine Termine für diese Auswahl."));
   } else {
     const t0 = startOfToday();
     const shown = list.slice(0, state.limit);
@@ -172,7 +255,8 @@ function render() {
     for (const e of single) {
       const d = e._start < t0 ? t0 : e._start;
       const key = fmtDay.format(d);
-      if (key !== last) { out.push(el("h2", { class: "day" }, key)); last = key; }
+      if (key !== last && !(state.day && state.range === "week" && state.view !== "fav")) out.push(el("h2", { class: "day" }, key));
+      last = key;
       out.push(card(e));
     }
     if (ongoing.length) {
@@ -237,7 +321,7 @@ function renderMap(list) {
   const pts = [];
   for (const e of list) {
     if (!e.venue?.lat) continue;
-    const c = catById(catOf(e))?.color || "#16324f";
+    const c = colors(catById(catOf(e))).ink;
     const m = L.circleMarker([e.venue.lat, e.venue.lng], { radius: 8, color: "#fff", weight: 2, fillColor: c, fillOpacity: .9 });
     const pop = el("div", {}, el("strong", {}, e.title), el("br"), when(e), el("br"), e.venue.name);
     m.bindPopup(pop); m.addTo(layer); m._eid = e.id; pts.push([e.venue.lat, e.venue.lng]);
@@ -246,8 +330,7 @@ function renderMap(list) {
 }
 function setView(v) {
   state.view = v;
-  document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === v));
-  $("#listView").hidden = v !== "list";
+  $("#listView").hidden = v === "map";
   $("#mapView").hidden = v !== "map";
   render();
 }
@@ -272,7 +355,7 @@ function srcStatus(s) {
 }
 
 function renderSettings() {
-  $("#catList").replaceChildren(...allCats().map((c) => el("li", { style: `--c:${c.color}` },
+  $("#catList").replaceChildren(...allCats().map((c) => el("li", { style: catStyle(c) },
     el("span", { class: "dot" }), el("span", { class: "grow" }, c.name, c.keywords?.length && !c.builtin ? el("span", { class: "muted small" }, ` · ${c.keywords.join(", ")}`) : ""),
     c.builtin ? el("span", { class: "muted small" }, "Standard") : el("button", { onclick: () => {
       state.customCats = state.customCats.filter((x) => x.id !== c.id); LS.set("customCats", state.customCats); renderSettings(); render();
@@ -315,16 +398,21 @@ $("#srcForm").addEventListener("submit", (ev) => {
 });
 
 // ---------- Bedienung ----------
-document.querySelectorAll(".tab").forEach((b) => b.addEventListener("click", () => { state.range = b.dataset.range; LS.set("range", state.range); resetAndRender(); window.scrollTo(0, 0); }));
-document.querySelectorAll(".seg-btn").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+document.querySelectorAll(".range").forEach((b) => b.addEventListener("click", () => {
+  state.range = b.dataset.range; LS.set("range", state.range);
+  if (state.range === "week") state.day = isoDay(startOfToday());
+  resetAndRender();
+}));
+document.querySelectorAll(".tabbtn[data-tab]").forEach((b) => b.addEventListener("click", () => { setView(b.dataset.tab); window.scrollTo(0, 0); }));
 $("#search").addEventListener("input", (e) => { state.q = e.target.value; resetAndRender(); });
 $("#settingsBtn").addEventListener("click", () => { renderSettings(); $("#settings").showModal(); });
 $("#refreshBtn").addEventListener("click", async () => {
-  const b = $("#refreshBtn"); b.disabled = true; b.textContent = "…";
+  const b = $("#refreshBtn"); b.disabled = true; b.style.opacity = ".4";
   try { await load(true); render(); } catch (err) { alert("Neu laden fehlgeschlagen: " + err.message); }
-  b.disabled = false; b.textContent = "↻";
+  b.disabled = false; b.style.opacity = "";
 });
 
+state.day = isoDay(startOfToday());
 load().then(render).catch((err) => {
   $("#listView").replaceChildren(el("p", { class: "empty" }, "Termine konnten nicht geladen werden. " + err.message));
 });
