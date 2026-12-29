@@ -917,6 +917,7 @@
 "lat": 48.11143,
 "lng": 11.5709
 },
+"canela art studio, münchen": null,
 "caos cafe, münchen": {
 "address": "Caos, 3, Christophstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80538, Deutschland",
 "lat": 48.14132,
@@ -4082,6 +4083,11 @@
 "lat": 48.15781,
 "lng": 11.50919
 },
+"schlossstraße 2, 85221 dachau": {
+"address": "Schloss Dachau Restaurant Cafe, 2, Schloßstraße, Obermoosschwaige, Webling, Dachau, Landkreis Dachau, Bayern, 85221, Deutschland",
+"lat": 48.25822,
+"lng": 11.43327
+},
 "schloß nymphenburg 1, 80638 münchen": {
 "address": "Schloss Nymphenburg, 1, Chevauleger Brücke, Nymphenburg, Neuhausen-Nymphenburg, München, Bayern, 80638, Deutschland",
 "lat": 48.15826,
@@ -4336,6 +4342,11 @@
 "address": "St. Paulus, 21, Sebastian-Bauer-Straße, Perlach, Ramersdorf-Perlach, München, Bayern, 81737, Deutschland",
 "lat": 48.09736,
 "lng": 11.62972
+},
+"st. stephan, münchen": {
+"address": "St. Stephan, 51, Zillertalstraße, Kriegersiedlung, Sendling-Westpark, München, Bayern, 81373, Deutschland",
+"lat": 48.11828,
+"lng": 11.52927
 },
 "st. vinzenz, münchen": {
 "address": "Sankt Vinzenz, 16, Klarastraße, St. Vinzenz-Viertel, Neuhausen-Nymphenburg, München, Bayern, 80636, Deutschland",

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:21:45+01:00",
- "total": 1912,
+ "generated": "2026-12-29T13:47:23+01:00",
+ "total": 1919,
  "sources": [
   {
    "id": "bachtrack",
@@ -59,14 +59,6 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "dachau",
-   "name": "Dachau",
-   "found": 2,
-   "events": 0,
-   "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
-  },
-  {
    "id": "debattierclub",
    "name": "Debattierclub München",
    "found": 0,
@@ -117,10 +109,10 @@
   {
    "id": "fes",
    "name": "Friedrich-Ebert-Stiftung BayernForum",
-   "found": 31,
+   "found": 0,
    "events": 0,
    "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
+   "error": "keine Termine erkannt"
   },
   {
    "id": "fnst",
@@ -189,14 +181,6 @@
   {
    "id": "hwk",
    "name": "Handwerkskammer für München und Oberbayern",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "keine Termine erkannt"
-  },
-  {
-   "id": "ifo",
-   "name": "ifo Institut",
    "found": 0,
    "events": 0,
    "ok": false,
@@ -293,7 +277,7 @@
   {
    "id": "starnberg",
    "name": "Starnberg",
-   "found": 5,
+   "found": 4,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -341,8 +325,8 @@
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 59,
-   "events": 56,
+   "found": 58,
+   "events": 55,
    "ok": true,
    "error": null
   },
@@ -373,7 +357,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 214,
+   "found": 215,
    "events": 150,
    "ok": true,
    "error": null
@@ -407,6 +391,14 @@
    "name": "ChinaForum Bayern e.V.",
    "found": 4,
    "events": 2,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "dachau",
+   "name": "Dachau",
+   "found": 3,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -509,8 +501,16 @@
   {
    "id": "hofspielhaus",
    "name": "Hofspielhaus",
-   "found": 66,
-   "events": 66,
+   "found": 73,
+   "events": 73,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "ifo",
+   "name": "ifo Institut",
+   "found": 10,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -518,7 +518,7 @@
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
    "found": 114,
-   "events": 100,
+   "events": 101,
    "ok": true,
    "error": null
   },
@@ -573,8 +573,8 @@
   {
    "id": "meetup",
    "name": "Meetup München",
-   "found": 12,
-   "events": 10,
+   "found": 11,
+   "events": 9,
    "ok": true,
    "error": null
   },
@@ -589,8 +589,8 @@
   {
    "id": "metropoltheater",
    "name": "Metropoltheater",
-   "found": 42,
-   "events": 42,
+   "found": 41,
+   "events": 41,
    "ok": true,
    "error": null
   },
@@ -725,7 +725,7 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 505,
+   "found": 506,
    "events": 128,
    "ok": true,
    "error": null
@@ -733,8 +733,8 @@
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 7,
-   "events": 7,
+   "found": 6,
+   "events": 6,
    "ok": true,
    "error": null
   },
@@ -774,7 +774,7 @@
    "id": "stmwi",
    "name": "Bayerisches Wirtschaftsministerium",
    "found": 25,
-   "events": 3,
+   "events": 4,
    "ok": true,
    "error": null
   },
@@ -782,7 +782,7 @@
    "id": "tams",
    "name": "TamS Theater",
    "found": 18,
-   "events": 18,
+   "events": 17,
    "ok": true,
    "error": null
   },
@@ -790,7 +790,7 @@
    "id": "theater-fraunhofer",
    "name": "Theater im Fraunhofer",
    "found": 80,
-   "events": 67,
+   "events": 68,
    "ok": true,
    "error": null
   },
