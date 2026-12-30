@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T13:47:23+01:00",
- "total": 1919,
+ "generated": "2026-12-30T13:03:41+01:00",
+ "total": 1925,
  "sources": [
   {
    "id": "bachtrack",
@@ -46,14 +46,6 @@
    "id": "bundesbank",
    "name": "Deutsche Bundesbank (Termine)",
    "found": 10,
-   "events": 0,
-   "ok": false,
-   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
-  },
-  {
-   "id": "cap-lmu",
-   "name": "CAP an der LMU",
-   "found": 14,
    "events": 0,
    "ok": false,
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
@@ -109,10 +101,10 @@
   {
    "id": "fes",
    "name": "Friedrich-Ebert-Stiftung BayernForum",
-   "found": 0,
+   "found": 31,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
    "id": "fnst",
@@ -161,14 +153,6 @@
    "events": 0,
    "ok": false,
    "error": "keine Termine erkannt"
-  },
-  {
-   "id": "hochx",
-   "name": "HochX Theater und Live Art",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='theater-hochx.de', port=443): Read timed out. (read timeout=40)"
   },
   {
    "id": "hss",
@@ -318,15 +302,15 @@
    "id": "apb-tutzing",
    "name": "Akademie für Politische Bildung Tutzing",
    "found": 72,
-   "events": 71,
+   "events": 72,
    "ok": true,
    "error": null
   },
   {
    "id": "backstage",
    "name": "Backstage",
-   "found": 58,
-   "events": 55,
+   "found": 55,
+   "events": 48,
    "ok": true,
    "error": null
   },
@@ -357,7 +341,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 215,
+   "found": 216,
    "events": 150,
    "ok": true,
    "error": null
@@ -382,6 +366,14 @@
    "id": "bvmid",
    "name": "BVMID",
    "found": 1,
+   "events": 1,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "cap-lmu",
+   "name": "CAP an der LMU",
+   "found": 14,
    "events": 1,
    "ok": true,
    "error": null
@@ -477,8 +469,8 @@
   {
    "id": "gasteig",
    "name": "Gasteig HP8 / Isarphilharmonie",
-   "found": 8,
-   "events": 8,
+   "found": 6,
+   "events": 6,
    "ok": true,
    "error": null
   },
@@ -495,6 +487,14 @@
    "name": "Hochschule für Politik (TUM)",
    "found": 6,
    "events": 1,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "hochx",
+   "name": "HochX Theater und Live Art",
+   "found": 20,
+   "events": 19,
    "ok": true,
    "error": null
   },
@@ -517,8 +517,8 @@
   {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 114,
-   "events": 101,
+   "found": 113,
+   "events": 100,
    "ok": true,
    "error": null
   },
@@ -533,7 +533,7 @@
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 107,
+   "found": 106,
    "events": 100,
    "ok": true,
    "error": null
@@ -573,7 +573,7 @@
   {
    "id": "meetup",
    "name": "Meetup München",
-   "found": 11,
+   "found": 12,
    "events": 9,
    "ok": true,
    "error": null
@@ -589,8 +589,8 @@
   {
    "id": "metropoltheater",
    "name": "Metropoltheater",
-   "found": 41,
-   "events": 41,
+   "found": 40,
+   "events": 40,
    "ok": true,
    "error": null
   },
@@ -717,7 +717,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 588,
+   "found": 582,
    "events": 32,
    "ok": true,
    "error": null
@@ -725,16 +725,16 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 506,
-   "events": 128,
+   "found": 505,
+   "events": 130,
    "ok": true,
    "error": null
   },
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 6,
-   "events": 6,
+   "found": 4,
+   "events": 4,
    "ok": true,
    "error": null
   },
@@ -750,7 +750,7 @@
    "id": "songkick",
    "name": "Songkick München",
    "found": 50,
-   "events": 46,
+   "events": 44,
    "ok": true,
    "error": null
   },
@@ -782,7 +782,7 @@
    "id": "tams",
    "name": "TamS Theater",
    "found": 18,
-   "events": 17,
+   "events": 16,
    "ok": true,
    "error": null
   },
@@ -814,7 +814,7 @@
    "id": "unterfahrt",
    "name": "Jazzclub Unterfahrt",
    "found": 15,
-   "events": 10,
+   "events": 11,
    "ok": true,
    "error": null
   },
@@ -861,8 +861,8 @@
   {
    "id": "volkstheater",
    "name": "Münchner Volkstheater",
-   "found": 99,
-   "events": 97,
+   "found": 97,
+   "events": 95,
    "ok": true,
    "error": null
   },

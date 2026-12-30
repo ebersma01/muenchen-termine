@@ -2744,6 +2744,11 @@
 "mariensäule am marienplatz, münchen": null,
 "markuskirche, münchen": null,
 "marriott hotel city west, münchen": null,
+"marsstraße 22, 80335 münchen": {
+"address": "22, Marsstraße, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80335, Deutschland",
+"lat": 48.14354,
+"lng": 11.55787
+},
 "marsstraße 43, 80335 münchen": {
 "address": "Circus Krone, 43, Marsstraße, Marsfeld, Maxvorstadt, München, Bayern, 80335, Deutschland",
 "lat": 48.14509,
@@ -3584,6 +3589,12 @@
 "lat": 48.13064,
 "lng": 11.57269
 },
+"ory bar, münchen": {
+"address": "Ory Bar, 1, Neuturmstraße, Graggenauerviertel, Altstadt-Lehel, München, Bayern, 80331, Deutschland",
+"lat": 48.1371,
+"lng": 11.58078
+},
+"ostbahnhof – ausgang orleansplatz, münchen": null,
 "otium concept, münchen": null,
 "otto-meitinger-str. 2, münchen": {
 "address": "2, Otto-Meitinger-Straße, Freiham-Nord, Freiham, Aubing-Lochhausen-Langwied, München, Bayern, 81248, Deutschland",
@@ -4930,6 +4941,11 @@
 "address": "with loaf, 125, Rosenheimer Straße, Haidhausen-Süd, Haidhausen, Au-Haidhausen, München, Bayern, 81667, Deutschland",
 "lat": 48.12571,
 "lng": 11.59897
+},
+"wittelsbacher brücke, münchen": {
+"address": "Wittelsbacherbrücke, Dreimühlen, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 81543, Deutschland",
+"lat": 48.12248,
+"lng": 11.56823
 },
 "wittelsbacherplatz, münchen": {
 "address": "Wittelsbacherplatz, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80333, Deutschland",
