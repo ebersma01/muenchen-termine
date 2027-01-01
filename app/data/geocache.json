@@ -29,6 +29,11 @@
 "lng": 11.6396
 },
 "1000 satellites weißes quartier, münchen": null,
+"14.00 uhr, münchen": {
+"address": "Irma-Uhrbach-Straße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81739, Deutschland",
+"lat": 48.08711,
+"lng": 11.6396
+},
 "15.00 uhr, münchen": {
 "address": "Irma-Uhrbach-Straße, Neuperlach, Ramersdorf-Perlach, München, Bayern, 81739, Deutschland",
 "lat": 48.08711,
@@ -234,6 +239,11 @@
 "address": "Innovations- und Gründerzentrum Biotechnologie (IZB), 19a, Am Klopferspitz, Martinsried, Planegg, Landkreis München, Bayern, 82152, Deutschland",
 "lat": 48.10759,
 "lng": 11.45867
+},
+"am olympiapark 1, 80809 münchen": {
+"address": "BMW Welt, 1, Am Olympiapark, Am Riesenfeld, Milbertshofen-Am Hart, München, Bayern, 80809, Deutschland",
+"lat": 48.17722,
+"lng": 11.55638
 },
 "am sportpark 8, 82061 neuried": {
 "address": "TSV Neuried, 8, Am Sportpark, Neuried, Landkreis München, Bayern, 82061, Deutschland",
@@ -1565,6 +1575,7 @@
 "lat": 48.13156,
 "lng": 11.59084
 },
+"gastspiel, münchen": null,
 "gate – garchinger technologie- und gründerzentrum gmbh, garching bei münchen": null,
 "gebrüder keller, münchen": {
 "address": "Gebr. Keller & Erben, 1, Klenzestraße, Gärtnerplatz, Altstadt-Lehel, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
@@ -1890,6 +1901,11 @@
 "address": "Utopia, 132, Heßstraße, Schwabing-West, St. Benno-Viertel, München, Bayern, 80797, Deutschland",
 "lat": 48.15828,
 "lng": 11.55458
+},
+"heßstraße 89, 80797 münchen, munich, munich": {
+"address": "89, Heßstraße, Maßmannbergl, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80797, Deutschland",
+"lat": 48.15403,
+"lng": 11.55769
 },
 "hff - hochschule für fernsehen und film, münchen": {
 "address": "Hochschule für Fernsehen und Film München, 1, Bernd-Eichinger-Platz, Kunstareal, Maxvorstadt, München, Bayern, 80333, Deutschland",
