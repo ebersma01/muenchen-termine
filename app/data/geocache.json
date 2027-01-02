@@ -632,6 +632,11 @@
 "lat": 48.16029,
 "lng": 11.56918
 },
+"baumstraße 8b, 80469 münchen": {
+"address": "8b, Baumstraße, Glockenbach, Isarvorstadt, Ludwigsvorstadt-Isarvorstadt, München, Bayern, 80469, Deutschland",
+"lat": 48.12696,
+"lng": 11.57064
+},
 "bayerische staatsbibliothek, münchen": {
 "address": "Bayerische Staatsbibliothek, 16, Ludwigstraße, Schönfeldvorstadt, Maxvorstadt, München, Bayern, 80539, Deutschland",
 "lat": 48.1474,
@@ -4479,6 +4484,11 @@
 "address": "StudiTum, 43, Gabelsbergerstraße, Kunstareal, St. Benno-Viertel, Maxvorstadt, München, Bayern, 80333, Deutschland",
 "lat": 48.14776,
 "lng": 11.56695
+},
+"städtische sporthalle, säbener straße 49, 81547 münchen": {
+"address": "Städtische Sporthalle, 49, Säbener Straße, Neuharlaching, Untergiesing-Harlaching, Giesing, München, Bayern, 81547, Deutschland",
+"lat": 48.10285,
+"lng": 11.57343
 },
 "städtisches bertolt-brecht-gymnasium, münchen": {
 "address": "Städtisches Bertolt-Brecht-Gymnasium, 6, Peslmüllerstraße, Waldkolonie Pasing, Pasing, Pasing-Obermenzing, München, Bayern, 81243, Deutschland",

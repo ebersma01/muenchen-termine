@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T13:58:21+01:00",
- "total": 1974,
+ "generated": "2027-01-02T12:39:58+01:00",
+ "total": 1942,
  "sources": [
   {
    "id": "bachtrack",
@@ -144,7 +144,7 @@
    "found": 0,
    "events": 0,
    "ok": false,
-   "error": "keine Termine erkannt"
+   "error": "Error: Page.content: Unable to retrieve content because the page is navigating and changing the content."
   },
   {
    "id": "helmholtz",
@@ -283,14 +283,6 @@
    "error": "Termine gefunden, aber keiner passt (Zeitraum/Ort/Kategorie)"
   },
   {
-   "id": "unibw",
-   "name": "Universität der Bundeswehr München",
-   "found": 0,
-   "events": 0,
-   "ok": false,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.unibw.de', port=443): Max retries exceeded with url: /home/events-search (Caused by ConnectTimeoutError(<HTTPSConnection(host='www"
-  },
-  {
    "id": "wirtschaftsbeirat",
    "name": "Wirtschaftsbeirat Bayern",
    "found": 0,
@@ -365,7 +357,7 @@
   {
    "id": "bergson",
    "name": "Bergson Kunstkraftwerk",
-   "found": 214,
+   "found": 211,
    "events": 150,
    "ok": true,
    "error": null
@@ -421,16 +413,16 @@
   {
    "id": "deutsches-museum",
    "name": "Deutsches Museum",
-   "found": 12,
-   "events": 7,
+   "found": 10,
+   "events": 6,
    "ok": true,
    "error": null
   },
   {
    "id": "deutsches-theater",
    "name": "Deutsches Theater München",
-   "found": 114,
-   "events": 88,
+   "found": 113,
+   "events": 87,
    "ok": true,
    "error": null
   },
@@ -533,8 +525,8 @@
   {
    "id": "kammerspiele",
    "name": "Münchner Kammerspiele",
-   "found": 111,
-   "events": 98,
+   "found": 109,
+   "events": 97,
    "ok": true,
    "error": null
   },
@@ -549,8 +541,8 @@
   {
    "id": "komoedie",
    "name": "Komödie im Bayerischen Hof",
-   "found": 103,
-   "events": 98,
+   "found": 102,
+   "events": 97,
    "ok": true,
    "error": null
   },
@@ -590,7 +582,7 @@
    "id": "meetup",
    "name": "Meetup München",
    "found": 12,
-   "events": 9,
+   "events": 8,
    "ok": true,
    "error": null
   },
@@ -653,8 +645,8 @@
   {
    "id": "munich-startup",
    "name": "Munich Startup",
-   "found": 81,
-   "events": 66,
+   "found": 42,
+   "events": 38,
    "ok": true,
    "error": null
   },
@@ -686,7 +678,7 @@
    "id": "olympiapark",
    "name": "Olympiapark",
    "found": 18,
-   "events": 15,
+   "events": 16,
    "ok": true,
    "error": null
   },
@@ -710,7 +702,7 @@
    "id": "pinakotheken",
    "name": "Pinakotheken",
    "found": 5,
-   "events": 2,
+   "events": 1,
    "ok": true,
    "error": null
   },
@@ -725,7 +717,7 @@
   {
    "id": "prinzregententheater",
    "name": "Theaterakademie August Everding / Prinzregententheater",
-   "found": 570,
+   "found": 564,
    "events": 32,
    "ok": true,
    "error": null
@@ -733,7 +725,7 @@
   {
    "id": "rausgegangen",
    "name": "Rausgegangen München",
-   "found": 502,
+   "found": 500,
    "events": 124,
    "ok": true,
    "error": null
@@ -741,8 +733,8 @@
   {
    "id": "residenztheater",
    "name": "Residenztheater",
-   "found": 71,
-   "events": 71,
+   "found": 68,
+   "events": 68,
    "ok": true,
    "error": null
   },
@@ -766,7 +758,7 @@
    "id": "stadt-muenchen",
    "name": "Stadt München, Bürgerversammlungen",
    "found": 30,
-   "events": 13,
+   "events": 14,
    "ok": true,
    "error": null
   },
@@ -807,6 +799,14 @@
    "name": "TU München",
    "found": 15,
    "events": 11,
+   "ok": true,
+   "error": null
+  },
+  {
+   "id": "unibw",
+   "name": "Universität der Bundeswehr München",
+   "found": 4,
+   "events": 3,
    "ok": true,
    "error": null
   },
